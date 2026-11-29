@@ -565,6 +565,7 @@ ul.decade-thumbs { display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 0.75rem 
 .collection-search input:hover { border-color: #a3a3a3; }
 .collection-search input:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px rgb(37 99 235 / 0.25); }
 .collection-search .button { cursor: pointer; }
+.not-found-more { margin-top: 2rem; }
 .hub-section { margin-top: 3.5rem; }
 .hub-section h2 { font-size: 1.35rem; margin: 0 0 1rem; }
 /* Two columns, then three, with Items across two: rows come out full for the five ways in. */
