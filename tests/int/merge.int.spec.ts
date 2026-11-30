@@ -127,6 +127,26 @@ describe('mergePeople', () => {
     expect((await main(pub.id)).people).toEqual([expect.objectContaining({ person: keep.id })])
   })
 
+  it('merges into a published item whose parts are not all checked, without publishing anything new', async () => {
+    const settings = await payload.findGlobal({ slug: 'settings', depth: 0 })
+    await payload.updateGlobal({ slug: 'settings', data: { allowUnreviewedPublishing: false } })
+    try {
+      const keep = await person('PartKeep')
+      const gone = await person('PartGone')
+      const pub = await item([{ person: gone.id, role: 'creator' }], { review: ALL_CHECKED, rights: 'In copyright' })
+      await payload.update({ collection: 'items', id: pub.id, data: { _status: 'published' }, user: editor, overrideAccess: false })
+      // Published earlier, then one part unticked by a maintenance script: the review rule would now refuse a publish.
+      await payload.update({ collection: 'items', id: pub.id, data: { review: { ...ALL_CHECKED, linksChecked: false }, _status: 'published' }, context: { maintenance: true } })
+
+      await mergePeople(payload, editor, keep.id, [gone.id])
+      const main = (await payload.findByID({ collection: 'items', id: pub.id, draft: false, depth: 0 })) as Item
+      expect(main._status).toBe('published')
+      expect(main.people).toEqual([expect.objectContaining({ person: keep.id })])
+    } finally {
+      await payload.updateGlobal({ slug: 'settings', data: { allowUnreviewedPublishing: !!settings.allowUnreviewedPublishing } })
+    }
+  })
+
   it('rolls the whole merge back when a late step fails', async () => {
     const keep = await person('RollKeep')
     const gone = await person('RollGone')

@@ -1,37 +1,60 @@
 'use server'
 
-import { APIError } from 'payload'
 import { revalidatePath } from 'next/cache'
 import { redirect } from 'next/navigation'
 
-import { markNotDuplicates, mergePeople } from '@/lib/mergePeople'
+import { approve, decline, propose, undo } from '@/lib/mergeRequests'
 import { getViewer } from '@/lib/viewer'
 import type { User } from '@/payload-types'
 
-/** One form per cluster: keep one record, and either merge the checked ones into it or mark them different. */
+const done = (message: string) => {
+  revalidatePath('/review/people')
+  revalidatePath('/people')
+  redirect(`/review/people?status=${encodeURIComponent(message)}`)
+}
+const failed = (err: unknown) => `Not done: ${err instanceof Error ? err.message : 'unexpected error'}`
+
+/**
+ * One form per group of possible duplicates: keep one record, and either merge the ticked ones into
+ * it or mark them as different people. A contributor's choice becomes a proposal for an editor; an
+ * editor's takes effect at once. Either way it is logged and can be undone.
+ */
 export async function reviewCluster(formData: FormData) {
   const { payload, user } = await getViewer()
   const ids = (key: string) => formData.getAll(key).map(Number).filter(Number.isInteger)
   const intent = formData.get('intent')
   const keep = Number(formData.get('keep'))
-  const chosen = ids('selected')
   let message: string
   try {
-    if (!user) throw new APIError('Sign in to review duplicates.', 401)
-    if (intent === 'merge') {
-      if (!Number.isInteger(keep)) throw new APIError('Choose the record to keep.', 400)
-      const { merged, itemsUpdated } = await mergePeople(payload, user as User, keep, chosen)
-      message = `Merged ${merged.join('; ')} — ${itemsUpdated} item${itemsUpdated === 1 ? '' : 's'} updated.`
-    } else if (intent === 'different') {
-      const group = [...new Set([...(Number.isInteger(keep) ? [keep] : []), ...chosen])]
-      await markNotDuplicates(payload, user as User, group)
-      message = `Marked ${group.length} records as different people.`
-    } else {
-      throw new APIError('Unknown action.', 400)
-    }
+    if (intent !== 'merge' && intent !== 'different') throw new Error('Unknown action.')
+    const result = await propose(payload, user as User | null, {
+      kind: intent,
+      keep: Number.isInteger(keep) ? keep : null,
+      people: ids('selected'),
+      evidence: String(formData.get('evidence') ?? ''),
+    })
+    message = result.message
   } catch (err) {
-    message = `Not done: ${err instanceof Error ? err.message : 'unexpected error'}`
+    message = failed(err)
   }
-  revalidatePath('/review/people')
-  redirect(`/review/people?status=${encodeURIComponent(message)}`)
+  done(message)
+}
+
+/** An editor decides a student's proposal, or undoes an earlier decision. */
+export async function decideProposal(formData: FormData) {
+  const { payload, user } = await getViewer()
+  const id = Number(formData.get('id'))
+  const intent = formData.get('intent')
+  const note = String(formData.get('note') ?? '')
+  let message: string
+  try {
+    if (!Number.isInteger(id)) throw new Error('Unknown proposal.')
+    if (intent === 'approve') message = await approve(payload, user as User | null, id, note)
+    else if (intent === 'decline') message = await decline(payload, user as User | null, id, note)
+    else if (intent === 'undo') message = await undo(payload, user as User | null, id)
+    else throw new Error('Unknown action.')
+  } catch (err) {
+    message = failed(err)
+  }
+  done(message)
 }

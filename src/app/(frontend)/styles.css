@@ -698,6 +698,17 @@ ul.set-decades { margin: -0.5rem 0 1.75rem; }
 .cluster input[type='radio'], .cluster input[type='checkbox'] { width: 1.15rem; height: 1.15rem; accent-color: var(--ink); }
 .cluster-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1rem; }
 .cluster textarea { width: 100%; font: inherit; padding: 0.6rem 0.8rem; border: 1px solid var(--rule-strong); border-radius: 10px; margin-top: 0.35rem; background: var(--bg); }
+.cluster label { display: block; margin-top: 1rem; font-weight: 500; }
+.badge-ok { background: var(--panel); color: var(--ink); border: 1px solid var(--rule-strong); }
+/* Review duplicates and Approve changes: proposals, decisions and the editors' queue. */
+.merge-request-list { list-style: none; padding: 0; margin: 0 0 2rem; }
+.merge-request { border: 1px solid var(--rule); border-radius: var(--radius); padding: 1rem 1.25rem; margin: 0 0 1rem; background: var(--surface); }
+.merge-request p { margin: 0 0 0.4rem; }
+.merge-request .badge { margin: 0; }
+.merge-evidence { color: var(--ink-soft); }
+.merge-decision label, .queue-item label { display: block; margin-top: 0.5rem; font-size: 0.9rem; }
+.merge-decision input[type='text'] { width: 100%; font: inherit; padding: 0.5rem 0.75rem; border: 1px solid var(--rule-strong); border-radius: 10px; background: var(--bg); }
+.staff-note { font-size: 0.9rem; color: var(--ink-soft); border-left: 3px solid var(--rule-strong); padding-left: 0.75rem; }
 
 /* Annotations */
 .annotation-mark { background: #fef3c7; color: inherit; border-bottom: 2px solid #b38600; padding: 0 0.05em; scroll-margin-top: 6rem; border-radius: 2px; }

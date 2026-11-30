@@ -73,6 +73,7 @@ export interface Config {
     annotations: Annotation;
     events: Event;
     people: Person;
+    'merge-requests': MergeRequest;
     places: Place;
     subjects: Subject;
     genres: Genre;
@@ -95,6 +96,7 @@ export interface Config {
     annotations: AnnotationsSelect<false> | AnnotationsSelect<true>;
     events: EventsSelect<false> | EventsSelect<true>;
     people: PeopleSelect<false> | PeopleSelect<true>;
+    'merge-requests': MergeRequestsSelect<false> | MergeRequestsSelect<true>;
     places: PlacesSelect<false> | PlacesSelect<true>;
     subjects: SubjectsSelect<false> | SubjectsSelect<true>;
     genres: GenresSelect<false> | GenresSelect<true>;
@@ -312,6 +314,15 @@ export interface Item {
      */
     reviewedBy?: (number | null) | User;
     reviewedAt?: string | null;
+    /**
+     * Ticked automatically when a contributor (student worker) saves. Cleared when an editor approves: by publishing, or under Approve changes on the website.
+     */
+    awaitingApproval?: boolean | null;
+    /**
+     * The editor who last approved this item: by publishing it, or under Approve changes. Staff only for now.
+     */
+    approvedBy?: (number | null) | User;
+    approvedAt?: string | null;
     /**
      * Staff only.
      */
@@ -893,6 +904,53 @@ export interface Annotation {
   createdAt: string;
 }
 /**
+ * Proposals and decisions from Review duplicates on the website: who proposed, who approved, and what an approved merge changed, so it can be undone there.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "merge-requests".
+ */
+export interface MergeRequest {
+  id: number;
+  summary?: string | null;
+  kind: 'merge' | 'different';
+  /**
+   * The record and name to keep.
+   */
+  keep?: (number | null) | Person;
+  people?: (number | Person)[] | null;
+  /**
+   * Why: the documents or facts that show it.
+   */
+  evidence?: string | null;
+  status: 'pending' | 'approved' | 'declined' | 'undone';
+  proposedBy?: (number | null) | User;
+  decidedBy?: (number | null) | User;
+  decidedAt?: string | null;
+  decisionNote?: string | null;
+  undoneBy?: (number | null) | User;
+  undoneAt?: string | null;
+  proposal?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  snapshot?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * Exhibits, talks and conferences. Shown as upcoming until their last day, then as past events.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1083,6 +1141,10 @@ export interface PayloadLockedDocument {
         value: number | Person;
       } | null)
     | ({
+        relationTo: 'merge-requests';
+        value: number | MergeRequest;
+      } | null)
+    | ({
         relationTo: 'places';
         value: number | Place;
       } | null)
@@ -1237,6 +1299,9 @@ export interface ItemsSelect<T extends boolean = true> {
         status?: T;
         reviewedBy?: T;
         reviewedAt?: T;
+        awaitingApproval?: T;
+        approvedBy?: T;
+        approvedAt?: T;
         notes?: T;
       };
   ai?:
@@ -1429,6 +1494,28 @@ export interface PeopleSelect<T extends boolean = true> {
   updatedAt?: T;
   createdAt?: T;
   _status?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "merge-requests_select".
+ */
+export interface MergeRequestsSelect<T extends boolean = true> {
+  summary?: T;
+  kind?: T;
+  keep?: T;
+  people?: T;
+  evidence?: T;
+  status?: T;
+  proposedBy?: T;
+  decidedBy?: T;
+  decidedAt?: T;
+  decisionNote?: T;
+  undoneBy?: T;
+  undoneAt?: T;
+  proposal?: T;
+  snapshot?: T;
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

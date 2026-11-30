@@ -58,7 +58,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                   Signed in as {(user as User).name}. Drafts are shown.
                 </span>
                 <span className="staff-links">
-                  {canReview && <Link href="/review/people">Review duplicates</Link>}
+                  {canReview && <Link href="/review/changes">Approve changes</Link>}
+                  {/* Student workers (contributors) propose merges here; editors decide. */}
+                  <Link href="/review/people">Review duplicates</Link>
                   {canReview && <Link href="/review/annotations">Review annotations</Link>}
                   <Link href="/admin">Admin</Link>
                   <SignOutButton />

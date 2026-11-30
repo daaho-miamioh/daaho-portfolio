@@ -31,6 +31,9 @@ export const publishGate: CollectionBeforeChangeHook = async ({ context, data, o
   // A maintenance script correcting the form of an item that is already published (e.g. the
   // Mini MAP corrections, D-020 in the metadata pipeline) keeps it published; it publishes nothing new.
   if (context?.maintenance === true && !req.user && originalDoc?._status === 'published') return data
+  // Housekeeping by the site itself (repointing an item at a merged person, or undoing that) keeps an
+  // already published item published. It publishes no new content, so the review rule does not apply.
+  if (context?.housekeeping === true && originalDoc?._status === 'published') return data
   if (req.user && !hasRole(req, 'admin', 'editor')) {
     throw new APIError('Contributors can save drafts but cannot publish. Ask an editor to publish.', 403)
   }
@@ -48,6 +51,30 @@ export const publishGate: CollectionBeforeChangeHook = async ({ context, data, o
     !rights && 'add a rights statement (on the item, or a default in Site settings)',
   ].filter(Boolean)
   if (missing.length) throw new APIError(`Before publishing: ${missing.join(' and ')}.`, 400)
+  return data
+}
+
+/**
+ * The review step for student workers (decided 2026-11-30): a contributor's save puts the item in
+ * the editors' queue (Approve changes); an editor or admin who publishes it, or approves it there,
+ * is recorded as its approver. Saves made by the system for its own housekeeping (merging people,
+ * for example) pass `housekeeping` and change nothing here. Nobody can set the approver by hand.
+ */
+export const stampApproval: CollectionBeforeChangeHook = ({ context, data, originalDoc, req }) => {
+  const before = originalDoc?.review ?? {}
+  const review = { ...before, ...(data.review ?? {}) }
+  review.approvedBy = idOf(before.approvedBy)
+  review.approvedAt = before.approvedAt ?? null
+  if (req.user && context?.housekeeping !== true) {
+    if (hasRole(req, 'contributor')) {
+      review.awaitingApproval = true
+    } else if (hasRole(req, 'admin', 'editor') && (data._status === 'published' || context?.approve === true)) {
+      review.approvedBy = req.user.id
+      review.approvedAt = new Date().toISOString()
+      review.awaitingApproval = false
+    }
+  }
+  data.review = review
   return data
 }
 

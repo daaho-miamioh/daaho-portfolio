@@ -9,6 +9,7 @@ import {
   derivePublic,
   hideUnchecked,
   publishGate,
+  stampApproval,
   stampChecks,
   stampTranslation,
   syncVisibility,
@@ -51,7 +52,7 @@ export const Items: CollectionConfig = {
   versions: { drafts: true, maxPerDoc: 25 },
   access: { read: publishedOrLoggedIn, create: loggedIn, update: loggedIn, delete: editors },
   hooks: {
-    beforeChange: [publishGate, stampChecks, stampTranslation, deriveDateSort, derivePublic],
+    beforeChange: [publishGate, stampApproval, stampChecks, stampTranslation, deriveDateSort, derivePublic],
     afterChange: [syncVisibility],
     afterDelete: [syncVisibilityOnDelete],
     afterRead: [hideUnchecked],
@@ -355,6 +356,25 @@ export const Items: CollectionConfig = {
           admin: { description: 'Fills in with your name when you tick a check. Choose someone else if they did the checking.' },
         },
         { name: 'reviewedAt', type: 'date', label: 'Last checked', admin: { readOnly: true } },
+        {
+          name: 'awaitingApproval',
+          type: 'checkbox',
+          label: 'Waiting for approval',
+          access: { read: staffOnly },
+          admin: {
+            description:
+              'Ticked automatically when a contributor (student worker) saves. Cleared when an editor approves: by publishing, or under Approve changes on the website.',
+          },
+        },
+        {
+          name: 'approvedBy',
+          type: 'relationship',
+          relationTo: 'users',
+          label: 'Approved by',
+          access: { read: staffOnly },
+          admin: { readOnly: true, description: 'The editor who last approved this item: by publishing it, or under Approve changes. Staff only for now.' },
+        },
+        { name: 'approvedAt', type: 'date', label: 'Approved', access: { read: staffOnly }, admin: { readOnly: true } },
         { name: 'notes', type: 'textarea', access: { read: staffOnly }, admin: { description: 'Staff only.' } },
       ],
     },

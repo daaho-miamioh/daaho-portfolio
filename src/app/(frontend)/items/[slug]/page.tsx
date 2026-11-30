@@ -149,6 +149,7 @@ export default async function ItemPage({ params }: Params) {
     related.map((r) => [r.item.id, `Shared: ${r.shared.map((s) => names.get(`${s.kind as Kind}:${s.id}`)).filter(Boolean).join('; ')}`]),
   )
   const reviewer = typeof item.review?.reviewedBy === 'object' ? (item.review?.reviewedBy as User | null) : null
+  const approver = typeof item.review?.approvedBy === 'object' ? (item.review?.approvedBy as User | null) : null
   // Staff read the whole record; this lists what the public cannot see yet.
   const hidden = user ? hiddenParts(item) : []
   const parts = [
@@ -461,6 +462,15 @@ export default async function ItemPage({ params }: Params) {
                 )
               )}
             </p>
+            {/* Who did what, for staff only until the project decides what the public sees (2026-11-30). */}
+            {user && (
+              <p className="staff-note">
+                Staff only: {item.review?.awaitingApproval ? 'changes waiting for an editor\u2019s approval. ' : ''}
+                {approver?.name
+                  ? `Last approved by ${approver.name}${item.review?.approvedAt ? `, ${new Date(item.review.approvedAt).toLocaleDateString('en-US', { dateStyle: 'long' })}` : ''}.`
+                  : 'No editor has approved it on the website yet.'}
+              </p>
+            )}
           </aside>
 
           <ContextEvents events={context.events} regions={item.regions ?? []} year={context.year} staff={context.staff} />
