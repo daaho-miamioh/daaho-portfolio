@@ -64,7 +64,12 @@ export function TranscriptEditor({
       setEditing(false)
       setMessage({
         kind: 'ok',
-        text: asDraft && status === 'published' ? 'Saved as a draft. An editor will publish your correction.' : 'Saved. The change is in the activity log.',
+        text:
+          role === 'contributor'
+            ? 'Saved for review. It is not public until an editor approves it.'
+            : asDraft && status === 'published'
+              ? 'Saved as a draft. An editor will publish your correction.'
+              : 'Saved. The change is in the activity log.',
       })
       router.refresh()
     } catch {
@@ -97,7 +102,11 @@ export function TranscriptEditor({
           <p className="join-hint">
             Follow the Transcription Policy: keep the original spelling and add corrections in [brackets], mark unreadable words
             [illegible], and keep the [page N] markers. Your name is recorded with the change.
-            {asDraft && status === 'published' ? ' Your correction is saved as a draft for an editor to publish.' : ''}
+            {role === 'contributor'
+              ? ' Your correction waits for an editor\u2019s approval before it is public.'
+              : asDraft && status === 'published'
+                ? ' Your correction is saved as a draft for an editor to publish.'
+                : ''}
           </p>
           <label htmlFor="transcript-editor-text" className="visually-hidden">
             Transcript
