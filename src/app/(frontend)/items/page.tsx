@@ -57,6 +57,20 @@ export default async function ItemsPage({ searchParams }: { searchParams: Promis
   const sets = (await loadSets(viewer)).filter((s) => s.count > 0)
   const inSet = sets.find((s) => s.set.slug === filters.set)
   if (inSet) resolved.set = inSet.set.id
+  // People whose name or any recorded spelling matches the search; the public sees only public people.
+  if (filters.q) {
+    const named = await payload.find({
+      collection: 'people',
+      where: { or: [{ name: { like: filters.q } }, { 'aliases.value': { like: filters.q } }] },
+      pagination: false,
+      limit: 500,
+      depth: 0,
+      draft,
+      select: { name: true },
+      ...access,
+    })
+    resolved.people = named.docs.map((p) => p.id)
+  }
 
   const res = await payload.find({
     collection: 'items',

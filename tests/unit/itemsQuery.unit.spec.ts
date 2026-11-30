@@ -28,6 +28,36 @@ describe('buildItemsWhere', () => {
     })
   })
 
+  it('also finds items naming a person whose name or any spelling matched', () => {
+    expect(buildItemsWhere({ q: 'Huang C. W.' }, { people: [7, 9] })).toEqual({
+      and: [
+        {
+          or: [
+            { title: { like: 'Huang C. W.' } },
+            { description: { like: 'Huang C. W.' } },
+            { transcript: { like: 'Huang C. W.' } },
+            { 'translation.text': { like: 'Huang C. W.' } },
+            { 'people.person': { in: [7, 9] } },
+          ],
+        },
+      ],
+    })
+  })
+
+  it('for the public, finds a person only on items whose people have been checked', () => {
+    expect(buildItemsWhere({ q: 'Huang' }, { people: [7] }, true)).toEqual({
+      and: [
+        {
+          or: [
+            { publicText: { like: 'Huang' } },
+            { and: [{ 'people.person': { in: [7] } }, { 'review.linksChecked': { equals: true } }] },
+          ],
+        },
+      ],
+    })
+    expect(buildItemsWhere({ q: 'Huang' }, {}, true)).toEqual({ and: [{ or: [{ publicText: { like: 'Huang' } }] }] })
+  })
+
   it('turns a decade into a date range, and "undated" into a missing date', () => {
     expect(buildItemsWhere({ decade: '1930s' }, {})).toEqual({
       and: [{ dateSort: { greater_than_equal: '1930-01-01' } }, { dateSort: { less_than: '1940-01-01' } }],

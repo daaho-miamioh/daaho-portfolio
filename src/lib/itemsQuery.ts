@@ -1,7 +1,8 @@
 import type { Where } from 'payload'
 
 export type ItemFilters = { q?: string; set?: string; decade?: string; place?: string; subject?: string; genre?: string }
-export type ResolvedIds = { set?: number; place?: number; subject?: number; genre?: number }
+/** `people`: the people whose name or any recorded spelling matches the search words. */
+export type ResolvedIds = { set?: number; place?: number; subject?: number; genre?: number; people?: number[] }
 
 const DECADE = /^(\d{3})0s?$/
 
@@ -39,10 +40,15 @@ export function buildItemsWhere(f: ItemFilters, ids: ResolvedIds, publicView = f
   const and: Where[] = []
   if (f.q) {
     // `like` is case-insensitive and requires every word, wherever it appears in the field.
+    // A search also finds the items that name a matching person, under any spelling kept for them
+    // (merging duplicates keeps every spelling). For the public, only items whose people are checked.
+    const byName: Where[] = ids.people?.length
+      ? [publicView ? { and: [{ 'people.person': { in: ids.people } }, { 'review.linksChecked': { equals: true } }] } : { 'people.person': { in: ids.people } }]
+      : []
     and.push(
       publicView
-        ? { publicText: { like: f.q } }
-        : { or: [{ title: { like: f.q } }, { description: { like: f.q } }, { transcript: { like: f.q } }, { 'translation.text': { like: f.q } }] },
+        ? { or: [{ publicText: { like: f.q } }, ...byName] }
+        : { or: [{ title: { like: f.q } }, { description: { like: f.q } }, { transcript: { like: f.q } }, { 'translation.text': { like: f.q } }, ...byName] },
     )
   }
   if (f.set) and.push({ set: { equals: ids.set ?? -1 } })
