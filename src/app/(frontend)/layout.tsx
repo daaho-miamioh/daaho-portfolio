@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from 'next/font/google'
 import Link from 'next/link'
 import React from 'react'
 
+import { ChineseScriptToggle } from '@/components/ChineseScriptToggle'
 import { SignOutButton } from '@/components/SignOutButton'
 import { MainNav, SectionNav } from '@/components/SiteNav'
 import { SECTIONS } from '@/lib/sections'
@@ -47,7 +48,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               <span className="site-title-short">DAAHO</span>
               <span className="site-title-long">Documenting Asian American Histories in Ohio</span>
             </Link>
-            <MainNav submit={submit} />
+            <div className="header-end">
+              <MainNav submit={submit} />
+              <ChineseScriptToggle />
+            </div>
           </div>
           {/* Everyone signed in sees drafts on the website, so everyone signed in gets the bar that says so. */}
           {user && (

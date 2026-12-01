@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 
 import { ANNOTATION_CATEGORIES } from '@/lib/annotationCategories'
+import { originalText } from '@/lib/chineseScript'
 
 declare global {
   interface Window {
@@ -43,8 +44,11 @@ function selectionIn(container: HTMLElement): { quote: string; start: number; re
       if (n === range.endContainer) end = pos + range.endOffset
       else if (range.comparePoint(n, 0) === 1) end = pos
     }
-    parts.push(n.data)
-    pos += n.data.length
+    // As stored, not as shown: the reader may be viewing Chinese converted to the other script.
+    // A conversion keeps the length, so offsets within the node still hold.
+    const stored = originalText(n)
+    parts.push(stored)
+    pos += stored.length
   }
   if (start < 0) return null
   if (end < 0) end = pos

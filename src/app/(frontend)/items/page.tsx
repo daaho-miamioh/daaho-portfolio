@@ -1,8 +1,10 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import type { Where } from 'payload'
 
 import { ItemGrid } from '@/components/ItemCard'
 import { Pagination } from '@/components/Pagination'
+import { scriptVariants } from '@/lib/chineseVariants'
 import { buildItemsWhere, dateField, decadeOptions, filterHref, readFilters, type ResolvedIds } from '@/lib/itemsQuery'
 import { loadSets } from '@/lib/sets'
 import { getViewer } from '@/lib/viewer'
@@ -61,7 +63,7 @@ export default async function ItemsPage({ searchParams }: { searchParams: Promis
   if (filters.q) {
     const named = await payload.find({
       collection: 'people',
-      where: { or: [{ name: { like: filters.q } }, { 'aliases.value': { like: filters.q } }] },
+      where: { or: scriptVariants(filters.q).flatMap((q): Where[] => [{ name: { like: q } }, { 'aliases.value': { like: q } }]) },
       pagination: false,
       limit: 500,
       depth: 0,

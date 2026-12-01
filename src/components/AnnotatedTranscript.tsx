@@ -47,6 +47,7 @@ export function AnnotatedTranscript({
   text,
   annotations,
   lang,
+  chinese,
   seekable,
   id,
   pageFigures,
@@ -54,6 +55,8 @@ export function AnnotatedTranscript({
   text: string
   annotations: Annotation[]
   lang?: string
+  /** The reader may see its Chinese in Traditional or Simplified characters (lib/chineseScript.ts). */
+  chinese?: boolean
   seekable?: boolean
   /** For the visitors' note form (SuggestAnnotation), which reads selections inside it. */
   id?: string
@@ -89,13 +92,14 @@ export function AnnotatedTranscript({
       </mark>
     )
   }
+  const zh = chinese ? '' : undefined
   const pages = pageFigures && pageFigures.length > 1 ? splitPages(text) : null
   const byPage = pages && pages.length === pageFigures!.length ? piecesByPage(segments, pages) : null
 
   return (
     <>
       {byPage ? (
-        <div className="paged" lang={lang} id={id} data-view="pages">
+        <div className="paged" lang={lang} data-chinese={zh} id={id} data-view="pages">
           {byPage.map((pieces, k) => (
             <div className="paged-row" key={k}>
               <div className="paged-scan" data-skip="">
@@ -106,7 +110,7 @@ export function AnnotatedTranscript({
           ))}
         </div>
       ) : (
-        <div className="transcript-body" lang={lang} id={id}>
+        <div className="transcript-body" lang={lang} data-chinese={zh} id={id}>
           {segments.map((s, i) => piece({ ...s, first: true, last: true }, String(i), i))}
         </div>
       )}
@@ -121,7 +125,11 @@ export function AnnotatedTranscript({
               return (
                 <li key={id} id={`annotation-${n}`}>
                   <p className="annotation-quote">
-                    &ldquo;<span lang={lang}>{a.quote}</span>&rdquo;{' '}
+                    &ldquo;
+                    <span lang={lang} data-chinese={zh}>
+                      {a.quote}
+                    </span>
+                    &rdquo;{' '}
                     <span className="annotation-category">{CATEGORY[a.category] ?? a.category}</span>
                   </p>
                   <p className="annotation-body">{a.body}</p>

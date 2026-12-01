@@ -58,6 +58,12 @@ describe('buildItemsWhere', () => {
     expect(buildItemsWhere({ q: 'Huang' }, {}, true)).toEqual({ and: [{ or: [{ publicText: { like: 'Huang' } }] }] })
   })
 
+  it('finds Chinese in either script', () => {
+    expect(buildItemsWhere({ q: '清华' }, {}, true)).toEqual({
+      and: [{ or: [{ publicText: { like: '清华' } }, { publicText: { like: '清華' } }] }],
+    })
+  })
+
   it('turns a decade into a date range, and "undated" into a missing date', () => {
     expect(buildItemsWhere({ decade: '1930s' }, {})).toEqual({
       and: [{ dateSort: { greater_than_equal: '1930-01-01' } }, { dateSort: { less_than: '1940-01-01' } }],

@@ -13,7 +13,7 @@ import { RecordingPlayer } from '@/components/RecordingPlayer'
 import { ItemGrid } from '@/components/ItemCard'
 import { eventsForItem, yearOf } from '@/lib/context'
 import { displayDate } from '@/lib/dates'
-import { langAttr } from '@/lib/lang'
+import { convertsChinese, langAttr } from '@/lib/lang'
 import { asMedia, src, srcSet } from '@/lib/media'
 import { relatedItems, toLinkable, type Kind } from '@/lib/related'
 import { hiddenParts } from '@/lib/publicView'
@@ -536,6 +536,7 @@ export default async function ItemPage({ params }: Params) {
                 text={item.transcript}
                 annotations={annotations.approved}
                 lang={langAttr(item.language)}
+                chinese={convertsChinese(item.language)}
                 seekable={!!audio}
                 id="transcript-text"
                 pageFigures={paged ? pages.map((p, i) => figure(p, i, '(min-width: 960px) 45vw, 100vw', false)) : undefined}

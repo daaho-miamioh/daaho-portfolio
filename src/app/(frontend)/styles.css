@@ -113,6 +113,16 @@ main.wrap { padding-top: 2.5rem; padding-bottom: 5rem; min-height: 60vh; }
 .brand-logo { width: 2rem; height: 2rem; flex: none; }
 .site-title-short { font-weight: 700; font-size: 1.05rem; letter-spacing: 0.02em; }
 .site-title-long { font-size: 0.85rem; color: var(--ink-soft); padding-left: 0.6rem; border-left: 1px solid var(--rule-strong); }
+.header-end { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem 0.75rem; }
+/* Chinese as written, in Traditional or in Simplified characters; only on pages with Chinese. */
+.script-toggle { display: inline-flex; gap: 0.1rem; padding: 0.15rem; background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 999px; }
+.script-toggle button {
+  font: inherit; font-size: 0.85rem; line-height: 1; min-height: 1.75rem; padding: 0.35rem 0.6rem; color: var(--ink-soft);
+  background: none; border: 0; border-radius: 999px; cursor: pointer; transition: background 0.15s, color 0.15s;
+}
+.script-toggle button:hover { color: var(--ink); background: rgb(0 0 0 / 0.05); }
+.script-toggle button[aria-pressed='true'] { color: var(--on-dark); background: var(--ink); }
+.script-toggle button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .site-header nav > ul { display: flex; flex-wrap: wrap; align-items: center; gap: 0.15rem 0.25rem; }
 .site-header nav a { display: inline-block; color: var(--ink-soft); text-decoration: none; font-size: 0.92rem; font-weight: 500; padding: 0.35rem 0.7rem; border-radius: 999px; transition: background 0.15s, color 0.15s; }
 .site-header nav a:hover { color: var(--ink); background: rgb(0 0 0 / 0.05); }
