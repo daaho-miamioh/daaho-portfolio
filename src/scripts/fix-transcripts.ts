@@ -1,15 +1,19 @@
 /**
- * Correct misreadings in AI transcripts, from data/catalog/transcript-fixes.json.
+ * Correct transcripts with exact replacements, from data/catalog/transcript-fixes.json or the file
+ * named in FIXES (e.g. data/catalog/bracket-fixes.json).
  *
  *   pnpm fix:transcripts                   local database
  *   DRY_RUN=1 pnpm fix:transcripts         list what would change, change nothing
  *   pnpm fix:transcripts:production        the live database
+ *   FIXES=data/catalog/bracket-fixes.json pnpm fix:transcripts:production
  *
  * Each edit is an exact replacement and must match as many times as it says, or the item is left
- * alone and reported. The AI's text stays in the item's version history, and a staff note says what
- * was corrected. The transcript is not marked checked: that waits for someone to read it through.
+ * alone and reported. The earlier text stays in the item's version history, and a staff note says
+ * what was changed (the file's staffNote, if it has one). A published item stays published. The
+ * transcript's "checked" box is left as it was.
  *
- * Safe to run again: an edit already made is skipped.
+ * Safe to run again: an edit already made is skipped. An edit whose new text contains its old text
+ * would match again after it is made, so it is refused: give it more of the surrounding text.
  */
 import fs from 'fs'
 import path from 'path'
@@ -18,11 +22,12 @@ import { getPayload } from 'payload'
 import config from '@payload-config'
 import type { Item } from '@/payload-types'
 
-const FIXES = path.resolve('data/catalog/transcript-fixes.json')
+const FIXES = path.resolve(process.env.FIXES ?? 'data/catalog/transcript-fixes.json')
 const DRY_RUN = !!process.env.DRY_RUN
 
 type Edit = { page?: number; from: string; to: string; count?: number; why?: string }
-type Fixes = { checkedOn: string; items: { itemId: string; edits: Edit[] }[] }
+/** staffNote may use {date} (checkedOn) and {changes} (the edits made). */
+type Fixes = { checkedOn: string; staffNote?: string; items: { itemId: string; edits: Edit[] }[] }
 
 function describeDatabase(): string {
   try {
@@ -39,6 +44,7 @@ const occurrences = (text: string, s: string) => text.split(s).length - 1
 function apply(text: string, edits: Edit[]): { text: string; made: Edit[] } | { error: string } {
   const made: Edit[] = []
   for (const e of edits) {
+    if (e.to.includes(e.from)) return { error: `"${e.from}" is inside its own replacement, so a second run would add it again` }
     const want = e.count ?? 1
     const found = occurrences(text, e.from)
     if (found === 0 && text.includes(e.to)) continue
@@ -79,7 +85,9 @@ async function main() {
     if (!result.made.length || DRY_RUN) continue
 
     const changes = result.made.map((e) => `“${e.from}” → “${e.to}”`).join('; ')
-    const note = `Transcript corrected against the scan on ${fixes.checkedOn}: ${changes}. The AI's text is in Versions. It still needs reading through before it is checked.`
+    const note = fixes.staffNote
+      ? fixes.staffNote.replace('{date}', fixes.checkedOn).replace('{changes}', changes)
+      : `Transcript corrected against the scan on ${fixes.checkedOn}: ${changes}. The AI's text is in Versions. It still needs reading through before it is checked.`
     await payload
       .update({
         collection: 'items',
@@ -89,6 +97,8 @@ async function main() {
         draft: item._status !== 'published',
         depth: 0,
         overrideAccess: true,
+        // A correction to an item that is already published publishes nothing new (see publishGate).
+        context: { maintenance: true },
       })
       .catch((err: Error) => failed.push(`${itemId}: ${err.message}`))
   }

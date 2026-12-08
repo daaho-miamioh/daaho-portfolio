@@ -1,0 +1,50 @@
+{
+  "note": "Brackets made consistent (PI meeting 2026-11-12). An old place or institution name keeps its original spelling and is followed by the current name in brackets on its first mention in each transcript, e.g. Tsing Hua College [Tsinghua University]. Brackets that held a note instead of a name are removed. Not changed, because they need a person: Malaya and The Congo (no one current name), Imperial University in AAMU-0078 (which one is unclear), people's full and Chinese names, and Otto [identifying information missing] in AAMU-0066.",
+  "checkedOn": "2026-12-08",
+  "staffNote": "Brackets made consistent on {date} (PI meeting 2026-11-12): {changes}. The earlier text is in Versions.",
+  "items": [
+    { "itemId": "AAMU-0020", "edits": [
+      { "from": "Singapore, Calcutta, and Bombay.", "to": "Singapore, Calcutta [Kolkata], and Bombay [Mumbai].", "why": "old name, current name on first mention" } ] },
+    { "itemId": "AAMU-0031", "edits": [
+      { "from": "Mr. [Mister] Huang [romanized Chinese name].", "to": "Mr. [Mister] Huang.", "why": "a bracket holds a name, not a note that the name is romanized" },
+      { "from": "[underlined: Mr. Leo Shen] [Mister; romanized Chinese name]", "to": "[underlined: Mr. Leo Shen] [Mister]", "why": "a bracket holds a name, not a note that the name is romanized" },
+      { "from": "[underlined: C. H. Hsieh] [romanized Chinese name]", "to": "[underlined: C. H. Hsieh]", "why": "a bracket holds a name, not a note that the name is romanized" } ] },
+    { "itemId": "AAMU-0032", "edits": [
+      { "from": "Tsing Hua [Tsinghua] College. At", "to": "Tsing Hua College [Tsinghua University]. At", "why": "old name, current name on first mention" } ] },
+    { "itemId": "AAMU-0033", "edits": [
+      { "from": "TSING HUA COLLEGE\nPEKING\n", "to": "TSING HUA COLLEGE [Tsinghua University]\nPEKING [Beijing]\n", "why": "old name, current name on first mention" } ] },
+    { "itemId": "AAMU-0034", "edits": [
+      { "from": "Tsina Hua [Tsinghua University] College.\nPeking", "to": "Tsing Hua College [Tsinghua University].\nPeking", "why": "the scan reads Tsing Hua College; current name follows the full name" },
+      { "from": "Graduates from Tsina Hua [Tsinghua University] College apparently", "to": "Graduates from Tsing Hua College apparently", "why": "the scan reads Tsing Hua College; current name only on first mention" } ] },
+    { "itemId": "AAMU-0037", "edits": [
+      { "from": "Tsing Hua [Qinghua] College, and I", "to": "Tsing Hua College [Tsinghua University], and I", "why": "old name, current name on first mention" } ] },
+    { "itemId": "AAMU-0038", "edits": [
+      { "from": "Tsing Hua [Tsinghua] College,\nPeking [Beijing]", "to": "Tsing Hua College [Tsinghua University],\nPeking [Beijing]", "why": "old name, current name on first mention" } ] },
+    { "itemId": "AAMU-0042", "edits": [
+      { "from": "from Tsing Hua College who tells me that Mr. Y. P. Kao", "to": "from Tsing Hua College [Tsinghua University] who tells me that Mr. Y. P. Kao", "why": "old name, current name on first mention" } ] },
+    { "itemId": "AAMU-0043", "edits": [
+      { "from": "Tsing Hua [Qinghua] College last year", "to": "Tsing Hua College [Tsinghua University] last year", "why": "old name, current name on first mention" } ] },
+    { "itemId": "AAMU-0044", "edits": [
+      { "from": "from the Tsing Hua College before.", "to": "from the Tsing Hua College [Tsinghua University] before.", "why": "old name, current name on first mention" } ] },
+    { "itemId": "AAMU-0045", "edits": [
+      { "from": "students from Tsing Hua who entered American", "to": "students from Tsing Hua [Tsinghua University] who entered American", "why": "old name, current name on first mention" } ] },
+    { "itemId": "AAMU-0047", "edits": [
+      { "from": "H.H. [H. H. Chang, Chang Hsin-hai, Hugh Ho Chang] Chang", "to": "H.H. Chang [Chang Hsin-hai, Hugh Ho Chang]", "why": "other names follow the full name (Transcription Policy, Names)" } ] },
+    { "itemId": "AAMU-0069", "edits": [
+      { "from": "In the Thai [Thailand] secondary", "to": "In the Thai secondary", "why": "Thai is an adjective here, not an abbreviation" },
+      { "from": "era of Thai [Thailand] education", "to": "era of Thai education", "why": "Thai is an adjective here, not an abbreviation" } ] },
+    { "itemId": "AAMU-0088", "edits": [
+      { "from": "Pakistan, Tanganyika, Turkey 16.", "to": "Pakistan, Tanganyika [Tanzania], Turkey 16.", "why": "old name, current name on first mention" } ] },
+    { "itemId": "AAMU-0089", "edits": [
+      { "from": "Mr. Ferdinand Tanganyika (4AS)", "to": "Mr. Ferdinand Tanganyika [Tanzania] (4AS)", "why": "old name, current name on first mention" },
+      { "from": "Mr. Roger Dahomey (3AS)", "to": "Mr. Roger Dahomey [Benin] (3AS)", "why": "old name, current name on first mention" } ] },
+    { "itemId": "AAMU-0098", "edits": [
+      { "from": "(4AS) Formosa 309 West Vine", "to": "(4AS) Formosa [Taiwan] 309 West Vine", "why": "old name, current name on first mention" },
+      { "from": "(Spec.) Ceylon 725 East Chestnut", "to": "(Spec.) Ceylon [Sri Lanka] 725 East Chestnut", "why": "old name, current name on first mention" } ] },
+    { "itemId": "BC-0688", "edits": [
+      { "from": "Bangkok, Siam. I should", "to": "Bangkok, Siam [Thailand]. I should", "why": "old name, current name on first mention" } ] },
+    { "itemId": "BC-0695", "edits": [
+      { "from": "the Minister from Siam\nSiamese Legation", "to": "the Minister from Siam [Thailand]\nSiamese Legation", "why": "old name, current name on first mention" },
+      { "from": "Prasob Subhavasti [romanized name],", "to": "Prasob Subhavasti,", "why": "a bracket holds a name, not a note that the name is romanized" } ] }
+  ]
+}
