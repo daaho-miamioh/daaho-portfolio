@@ -1,0 +1,394 @@
+{
+  "checkedOn": "2026-12-08",
+  "note": "Names given in their original language on first mention in each transcript (PI meeting 2026-12-03; form confirmed 2026-12-08): Traditional, then Simplified (once if the same), then the common romanizations. Places get the most common name. Also misreadings checked against the scans: AAMU-0031 (signature, has, borther, succesful), AAMU-0060 (Huang, not Hsiang; 1925; whole sentence), AAMU-0064 and AAMU-0068 (C., not O.), AAMU-0065 (find, saving, favour, absolute necessity, signature).",
+  "staffNote": "Names given in Chinese on first mention (PI meeting 2026-12-03) and misreadings corrected against the scan on {date}: {changes}. The earlier text is in Versions.",
+  "items": [
+    {
+      "itemId": "AAMU-0030",
+      "edits": [
+        {
+          "from": "黃競武 [Chin-Wu Huang] CHIN-WU HUANG",
+          "to": "黃競武 [黄竞武, Huang Jingwu] CHIN-WU HUANG"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0031",
+      "edits": [
+        {
+          "from": "for Mr. [Mister] Huang. As",
+          "to": "for Mr. [Mister] Huang [黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]. As"
+        },
+        {
+          "from": "Putung Middle School near Shanghai.",
+          "to": "Putung Middle School [浦東中學, 浦东中学] near Shanghai [上海]."
+        },
+        {
+          "from": "[underlined: C. H. Hsieh]",
+          "to": "[underlined: C. H. Chuang]"
+        },
+        {
+          "from": "His brother was sent [handwritten] ^has^ to America two years ago. He just graduated",
+          "to": "His borther [brother] was sent to America two years ago. He [handwritten] ^has^ just graduated"
+        },
+        {
+          "from": "was very successful.",
+          "to": "was very succesful [successful]."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0033",
+      "edits": [
+        {
+          "from": "that Mr. [Mister] Huang is well settled",
+          "to": "that Mr. [Mister] Huang [黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu] is well settled"
+        },
+        {
+          "from": "北京清華學校\nTSING HUA COLLEGE [Tsinghua University]\nPEKING [Beijing]",
+          "to": "北京清華學校 [清華大學, 清华大学, Tsinghua University]\nTSING HUA COLLEGE\nPEKING [北京, Beijing]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0035",
+      "edits": [
+        {
+          "from": "[handwritten] Huang. Eng",
+          "to": "[handwritten] Huang [黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]. Eng"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0036",
+      "edits": [
+        {
+          "from": "Mr. [Mister] Chin-Wu Huang\nMiami University",
+          "to": "Mr. [Mister] Chin-Wu Huang [黃競武, 黄竞武, Huang Jingwu]\nMiami University"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0038",
+      "edits": [
+        {
+          "from": "Mr. Huang arrived on time",
+          "to": "Mr. Huang [黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu] arrived on time"
+        },
+        {
+          "from": "Tsing Hua College [Tsinghua University],\nPeking [Beijing]",
+          "to": "Tsing Hua College [清華大學, 清华大学, Tsinghua University],\nPeking [北京, Beijing]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0041",
+      "edits": [
+        {
+          "from": "Mr. [Mister] C. H. Huang, 3 Elliott Hall",
+          "to": "Mr. [Mister] C. H. Huang [黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu], 3 Elliott Hall"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0045",
+      "edits": [
+        {
+          "from": "Mr. [Mister] Ching Wu Huang,",
+          "to": "Mr. [Mister] Ching Wu Huang [黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu],"
+        },
+        {
+          "from": "from Tsing Hua [Tsinghua University] who",
+          "to": "from Tsing Hua [清華大學, 清华大学, Tsinghua University] who"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0061",
+      "edits": [
+        {
+          "from": "[handwritten] Huang, ching W.",
+          "to": "[handwritten] Huang, ching W. [黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0062",
+      "edits": [
+        {
+          "from": "Mr. [Mister] Ching M. Huang\nAntioch",
+          "to": "Mr. [Mister] Ching M. Huang [黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]\nAntioch"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0063",
+      "edits": [
+        {
+          "from": "Mr. Ching W. Huang\n103 Grove",
+          "to": "Mr. Ching W. Huang [黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]\n103 Grove"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0064",
+      "edits": [
+        {
+          "from": "just received from Huang together",
+          "to": "just received from Huang [黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu] together"
+        },
+        {
+          "from": "Dr. [Doctor] O. O. Munns",
+          "to": "Dr. [Doctor] C. O. Munns"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0047",
+      "edits": [
+        {
+          "from": "H.H. Chang [Chang Hsin-hai, Hugh Ho Chang]",
+          "to": "H.H. Chang [張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]"
+        },
+        {
+          "from": "university in Shanghai in which",
+          "to": "university in Shanghai [上海] in which"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0048",
+      "edits": [
+        {
+          "from": "[handwritten] [illegible]\nH.H.Chang",
+          "to": "[handwritten] [illegible]\nH.H.Chang [張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0049",
+      "edits": [
+        {
+          "from": "Dr. [Doctor] H. H. Chang 326 West Walnut",
+          "to": "Dr. [Doctor] H. H. Chang [張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai] 326 West Walnut"
+        },
+        {
+          "from": "university in Shanghai. There",
+          "to": "university in Shanghai [上海]. There"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0051",
+      "edits": [
+        {
+          "from": "[handwritten] [illegible]\n\nH.H.Chang",
+          "to": "[handwritten] [illegible]\n\nH.H.Chang [張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0052",
+      "edits": [
+        {
+          "from": "[handwritten] [illegible]\n\nH. H.Chang",
+          "to": "[handwritten] [illegible]\n\nH. H.Chang [張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0053",
+      "edits": [
+        {
+          "from": "Mr. [Mister] H. H. Chang\nIrvington",
+          "to": "Mr. [Mister] H. H. Chang [張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]\nIrvington"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0054",
+      "edits": [
+        {
+          "from": "Mr. H. H. Chang\nCedarLawn",
+          "to": "Mr. H. H. Chang [張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]\nCedarLawn"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0055",
+      "edits": [
+        {
+          "from": "[handwritten] H. H. Chang\n\nH.H. Chang",
+          "to": "[handwritten] H. H. Chang [張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]\n\nH.H. Chang"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0056",
+      "edits": [
+        {
+          "from": "Mr. [Mister] H. H. Chang\nChinese Embassy",
+          "to": "Mr. [Mister] H. H. Chang [張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]\nChinese Embassy"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0032",
+      "edits": [
+        {
+          "from": "from Tsing Hua College [Tsinghua University]. At",
+          "to": "from Tsing Hua College [清華大學, 清华大学, Tsinghua University]. At"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0034",
+      "edits": [
+        {
+          "from": "Tsing Hua College [Tsinghua University].\nPeking [Beijing]",
+          "to": "Tsing Hua College [清華大學, 清华大学, Tsinghua University].\nPeking [北京, Beijing]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0037",
+      "edits": [
+        {
+          "from": "Tsing Hua College [Tsinghua University], and I",
+          "to": "Tsing Hua College [清華大學, 清华大学, Tsinghua University], and I"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0042",
+      "edits": [
+        {
+          "from": "from Tsing Hua College [Tsinghua University] who",
+          "to": "from Tsing Hua College [清華大學, 清华大学, Tsinghua University] who"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0043",
+      "edits": [
+        {
+          "from": "Tsing Hua College [Tsinghua University] last year",
+          "to": "Tsing Hua College [清華大學, 清华大学, Tsinghua University] last year"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0044",
+      "edits": [
+        {
+          "from": "the Tsing Hua College [Tsinghua University] before",
+          "to": "the Tsing Hua College [清華大學, 清华大学, Tsinghua University] before"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0016",
+      "edits": [
+        {
+          "from": "land at Shanghai though",
+          "to": "land at Shanghai [上海] though"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0003",
+      "edits": [
+        {
+          "from": "North Point, Hong Kong Undergraduate",
+          "to": "North Point, Hong Kong [香港] Undergraduate"
+        },
+        {
+          "from": "National Taiwan University (Taipei, Taiwan) Major: Library Science",
+          "to": "National Taiwan University [國立臺灣大學, 国立台湾大学] (Taipei [臺北, 台北], Taiwan [臺灣, 台湾]) Major: Library Science"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0088",
+      "edits": [
+        {
+          "from": "Hong Kong, Iran 2.",
+          "to": "Hong Kong [香港], Iran 2."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0089",
+      "edits": [
+        {
+          "from": "Yui Hay Hong Kong (4FA)",
+          "to": "Yui Hay Hong Kong [香港] (4FA)"
+        },
+        {
+          "from": "Pai-Hwa Taiwan (Grad)",
+          "to": "Pai-Hwa Taiwan [臺灣, 台湾] (Grad)"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0098",
+      "edits": [
+        {
+          "from": "Ping (4AS) Hong Kong 236 Hamilton",
+          "to": "Ping (4AS) Hong Kong [香港] 236 Hamilton"
+        },
+        {
+          "from": "Formosa [Taiwan]",
+          "to": "Formosa [臺灣, 台湾, Taiwan]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0060",
+      "edits": [
+        {
+          "from": "[handwritten] Oct. [October] 15 - 1923.",
+          "to": "[handwritten] Oct. [October] 15 - 1925."
+        },
+        {
+          "from": "I trust that Mr. Hsiang (Chinese) who called in Sept. [September] - as he promised [illegible] settle balance his account. But he failed to do so, so I am sending bill to you, as requested, and pray if you can see that he will pay if you write him.",
+          "to": "I thot [thought] that Mr. Huang [黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu] (chinaman) would call in Sept. [September] - as he promised and settle balance of his account. But he failed to do so; so I am sending bill to you as requested by you. I think that he will pay if you write him."
+        },
+        {
+          "from": "13O EAST HIGH STREET",
+          "to": "130 EAST HIGH STREET"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0068",
+      "edits": [
+        {
+          "from": "Mr. [Mister] O. Ito",
+          "to": "Mr. [Mister] C. Ito"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0065",
+      "edits": [
+        {
+          "from": "as I [illegible] a necessity of earning some money for the traveling expense, I am now",
+          "to": "as I find a necessity of saving some money for the traveling expense. I am now"
+        },
+        {
+          "from": "if you will furnish me with",
+          "to": "if you will favour me with"
+        },
+        {
+          "from": "As it is absolute [absolutely] necessary that I should have a reference if I need",
+          "to": "As it is absolute necessity that I should have a reference, if I need"
+        },
+        {
+          "from": "C. Ito\n\n[handwritten] [illegible]",
+          "to": "C. Ito\n\n(Chonosuke Ito)"
+        }
+      ]
+    }
+  ]
+}

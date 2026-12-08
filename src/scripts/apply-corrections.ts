@@ -13,6 +13,8 @@
  *   people:   [{ itemId, replace, with, role? }] point an item's link from one person record to
  *             another (both by exact name), e.g. a letter catalogued with the wrong sender
  *   aliases:  [{ person, add }] add a spelling found in a document to a person record
+ *   rename:   [{ person, to }] correct a person record whose name was misread when it was made
+ *             (the slug follows); skipped if a record named `to` already exists: use `people`
  *
  * Every write keeps the item's status: a published item stays published, a draft stays a draft.
  * Review checks are left as they are, since these corrections change form, not substance. The
@@ -24,6 +26,7 @@ import path from 'node:path'
 import config from '@payload-config'
 import { getPayload, type Payload } from 'payload'
 
+import { slugify } from '@/lib/slug'
 import type { Item } from '@/payload-types'
 
 const PLAN = process.env.PLAN
@@ -37,6 +40,7 @@ type Plan = {
   genres?: { itemId: string; add: string; rule?: string }[]
   people?: { itemId: string; replace: string; with: string; role?: string; rule?: string }[]
   aliases?: { person: string; add: string; rule?: string }[]
+  rename?: { person: string; to: string; rule?: string }[]
 }
 type LogEntry = { kind: string; target: string; field?: string; before?: unknown; after?: unknown; note?: string }
 
@@ -183,6 +187,22 @@ async function main() {
     if (aliases.some((a) => a.value === add)) continue
     if (!DRY_RUN) await payload.update({ collection: 'people', id: found[0].id, data: { aliases: [...aliases, { value: add }] }, overrideAccess: true })
     log.push({ kind: 'person', target: person, field: 'aliases', before: null, after: add, note: rule ?? '' })
+  }
+
+  // 6. Person records named from a misreading. The old name is not kept as an alias: it was never
+  // a spelling anyone used.
+  for (const { person, to, rule } of plan.rename ?? []) {
+    const found = await personByName(person)
+    const taken = await personByName(to)
+    const slug = slugify(to)
+    const slugTaken = (await payload.find({ collection: 'people', where: { slug: { equals: slug } }, depth: 0, limit: 1, overrideAccess: true })).docs.length > 0
+    if (found.length !== 1 || taken.length) {
+      log.push({ kind: 'person', target: person, field: 'name', note: `skipped: ${found.length !== 1 ? `matches ${found.length} records` : `"${to}" already exists; use people`}` })
+      continue
+    }
+    const data = slugTaken ? { name: to } : { name: to, slug }
+    if (!DRY_RUN) await payload.update({ collection: 'people', id: found[0].id, data, overrideAccess: true })
+    log.push({ kind: 'person', target: person, field: 'name', before: person, after: to, note: `${rule ?? ''}${slugTaken ? ' (slug kept: taken)' : ''}`.trim() })
   }
 
   const summary = log.reduce<Record<string, number>>((acc, e) => ((acc[`${e.kind}${e.field ? `.${e.field}` : ''}`] = (acc[`${e.kind}${e.field ? `.${e.field}` : ''}`] ?? 0) + 1), acc), {})
