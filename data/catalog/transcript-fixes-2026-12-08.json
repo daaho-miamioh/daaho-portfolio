@@ -1,0 +1,10 @@
+{
+  "note": "Misreadings corrected against the scan on 2026-12-08. Run with FIXES=data/catalog/transcript-fixes-2026-12-08.json.",
+  "checkedOn": "2026-12-08",
+  "items": [
+    { "itemId": "AAMU-0034", "edits": [
+      { "page": 1, "from": "January 13, 1933.", "to": "January 13, 1925.", "why": "year misread; the scan and the item date read 1925" },
+      { "page": 1, "from": "Professor C. H. Chiang", "to": "Professor C. H. Chuang", "count": 2, "why": "name misread (address on page 1, running head on page 2)" },
+      { "page": 1, "from": "My dear Professor Chiang:", "to": "My dear Professor Chuang:", "why": "name misread" } ] }
+  ]
+}
