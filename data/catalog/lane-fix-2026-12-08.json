@@ -1,0 +1,16 @@
+{
+  "checkedOn": "2026-12-08",
+  "note": "AAMU-0016 page 2: the scan reads \"O. E. Lane\", not \"O. C. Wang\" (found by the second reading, checked against the scan).",
+  "staffNote": "Misreading corrected against the scan on {date}: {changes}. The earlier text is in Versions.",
+  "items": [
+    {
+      "itemId": "AAMU-0016",
+      "edits": [
+        {
+          "from": "Tommy Tomizawa and O. C. Wang.",
+          "to": "Tommy Tomizawa and O. E. Lane."
+        }
+      ]
+    }
+  ]
+}

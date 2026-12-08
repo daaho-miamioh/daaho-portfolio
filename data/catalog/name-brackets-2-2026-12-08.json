@@ -1,0 +1,69 @@
+{
+  "checkedOn": "2026-12-08",
+  "note": "Chinese names on first mention (PI meeting 2026-12-03), from web research checked on 2026-12-08 (pipeline docs/source/name_research_2026-12-08.md). C. H. Chuang = 莊澤宣: Tsinghua University History Museum lists his Miami B.Ed. of 1919. Leo Shen = 沈履: Tsinghua 1918, Chicago, Columbia, principal of 浦东中学 from 1923. Y. P. Kao = 高蔭棠: Williams College Alumni Register, 'Kao, Yin Tang 26'; the 1924 letter has 'Y. P.'. Minhsin A. Chang = 張明昕: Colorado College, The Tiger 1924-25, and the Tsinghua 1924 class list. The last three are probable identifications (approved by the user 2026-12-08).",
+  "staffNote": "Names given in Chinese on first mention (PI meeting 2026-12-03), from research checked on {date}: {changes}. 莊澤宣 is documented as a Miami graduate (1919); 沈履, 高蔭棠 and 張明昕 are probable identifications from Tsinghua, Williams and Colorado College records. The earlier text is in Versions.",
+  "items": [
+    {
+      "itemId": "AAMU-0031",
+      "edits": [
+        {
+          "from": "[underlined: Mr. Leo Shen] [Mister],",
+          "to": "[underlined: Mr. Leo Shen] [Mister] [沈履, Shen Lü],"
+        },
+        {
+          "from": "[underlined: C. H. Chuang]",
+          "to": "[underlined: C. H. Chuang] [莊澤宣, 庄泽宣, Chai-Hsuan Chuang, Zhuang Zexuan]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0033",
+      "edits": [
+        {
+          "from": "[underlined: C. H. Chuang]",
+          "to": "[underlined: C. H. Chuang] [莊澤宣, 庄泽宣, Chai-Hsuan Chuang, Zhuang Zexuan]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0034",
+      "edits": [
+        {
+          "from": "Professor C. H. Chuang.\n",
+          "to": "Professor C. H. Chuang [莊澤宣, 庄泽宣, Chai-Hsuan Chuang, Zhuang Zexuan].\n"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0038",
+      "edits": [
+        {
+          "from": "Mr. C. H. Chuang,\n",
+          "to": "Mr. C. H. Chuang [莊澤宣, 庄泽宣, Chai-Hsuan Chuang, Zhuang Zexuan],\n"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0042",
+      "edits": [
+        {
+          "from": "Mr. Y. P. Kao has been admitted",
+          "to": "Mr. Y. P. Kao [高蔭棠, 高荫棠, Yin Tang Kao, Gao Yintang] has been admitted"
+        },
+        {
+          "from": "Mr. Minhsin A. Chang has been admitted",
+          "to": "Mr. Minhsin A. Chang [張明昕, 张明昕, Zhang Mingxin] has been admitted"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0045",
+      "edits": [
+        {
+          "from": "given Mr. Kao.",
+          "to": "given Mr. Kao [高蔭棠, 高荫棠, Yin Tang Kao, Gao Yintang]."
+        }
+      ]
+    }
+  ]
+}

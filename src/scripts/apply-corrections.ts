@@ -12,9 +12,14 @@
  *   genres:   [{ itemId, add }] add an AAT genre, creating the term (with its AAT URI) if needed
  *   people:   [{ itemId, replace, with, role? }] point an item's link from one person record to
  *             another (both by exact name), e.g. a letter catalogued with the wrong sender
+ *   unlink:   [{ itemId, person }] take a person off an item, e.g. a second record for someone the
+ *             item already links under the right name; the record itself is kept
  *   aliases:  [{ person, add }] add a spelling found in a document to a person record
  *   rename:   [{ person, to }] correct a person record whose name was misread when it was made
  *             (the slug follows); skipped if a record named `to` already exists: use `people`
+ *   dropAliases: [{ person, remove }] take a misreading off a person record's spellings
+ *   deletePeople: [{ person }] delete a record made from a misreading, once `people` has moved
+ *             every item to the right record; skipped while any item, published or draft, links it
  *
  * Every write keeps the item's status: a published item stays published, a draft stays a draft.
  * Review checks are left as they are, since these corrections change form, not substance. The
@@ -39,8 +44,11 @@ type Plan = {
   subjects?: { from: string; to: string }[]
   genres?: { itemId: string; add: string; rule?: string }[]
   people?: { itemId: string; replace: string; with: string; role?: string; rule?: string }[]
+  unlink?: { itemId: string; person: string; rule?: string }[]
   aliases?: { person: string; add: string; rule?: string }[]
   rename?: { person: string; to: string; rule?: string }[]
+  dropAliases?: { person: string; remove: string; rule?: string }[]
+  deletePeople?: { person: string; rule?: string }[]
 }
 type LogEntry = { kind: string; target: string; field?: string; before?: unknown; after?: unknown; note?: string }
 
@@ -176,6 +184,20 @@ async function main() {
     log.push({ kind: 'item', target: itemId, field: 'people', before: replace, after: to, note: rule ?? '' })
   }
 
+  // A person taken off an item; the record stays (deletePeople removes it once nothing links it).
+  for (const { itemId, person, rule } of plan.unlink ?? []) {
+    const item = await itemById(payload, itemId)
+    const found = await personByName(person)
+    if (!item || found.length !== 1) {
+      log.push({ kind: 'item', target: itemId, field: 'people', note: `unlink skipped: ${!item ? 'item not found' : `"${person}" matches ${found.length} records`}` })
+      continue
+    }
+    const rows = (item.people ?? []).filter((row) => (typeof row.person === 'object' && row.person ? row.person.id : row.person) !== found[0].id)
+    if (rows.length === (item.people ?? []).length) continue
+    await save(payload, item, { people: rows })
+    log.push({ kind: 'item', target: itemId, field: 'people', before: person, after: null, note: rule ?? '' })
+  }
+
   // 5. Spellings of a person's name found in the documents.
   for (const { person, add, rule } of plan.aliases ?? []) {
     const found = await personByName(person)
@@ -203,6 +225,42 @@ async function main() {
     const data = slugTaken ? { name: to } : { name: to, slug }
     if (!DRY_RUN) await payload.update({ collection: 'people', id: found[0].id, data, overrideAccess: true })
     log.push({ kind: 'person', target: person, field: 'name', before: person, after: to, note: `${rule ?? ''}${slugTaken ? ' (slug kept: taken)' : ''}`.trim() })
+  }
+
+  // 7. Spellings that came from a misreading. Search finds a person by every alias, so a spelling no
+  // document uses only leads to the wrong place.
+  for (const { person, remove, rule } of plan.dropAliases ?? []) {
+    const found = await personByName(person)
+    if (found.length !== 1) {
+      log.push({ kind: 'person', target: person, field: 'aliases', note: `skipped: matches ${found.length} records` })
+      continue
+    }
+    const aliases = found[0].aliases ?? []
+    const kept = aliases.filter((a) => a.value !== remove)
+    if (kept.length === aliases.length) continue
+    if (!DRY_RUN) await payload.update({ collection: 'people', id: found[0].id, data: { aliases: kept }, overrideAccess: true })
+    log.push({ kind: 'person', target: person, field: 'aliases', before: remove, after: null, note: rule ?? '' })
+  }
+
+  // 8. Records left with no item after their items were moved to the right person. Deleting is
+  // permanent (the record's own versions go with it; old item versions keep an empty person row).
+  for (const { person, rule } of plan.deletePeople ?? []) {
+    const found = await personByName(person)
+    if (found.length !== 1) {
+      log.push({ kind: 'person', target: person, note: `delete skipped: matches ${found.length} records` })
+      continue
+    }
+    const linked = new Set<string>()
+    for (const draft of [false, true]) {
+      const { docs } = await payload.find({ collection: 'items', where: { 'people.person': { equals: found[0].id } }, draft, depth: 0, limit: 100, overrideAccess: true })
+      for (const d of docs as Item[]) linked.add(d.itemId)
+    }
+    if (linked.size) {
+      log.push({ kind: 'person', target: person, note: `delete skipped: linked from ${[...linked].join(', ')}` })
+      continue
+    }
+    if (!DRY_RUN) await payload.delete({ collection: 'people', id: found[0].id, overrideAccess: true })
+    log.push({ kind: 'person', target: person, before: { id: found[0].id, name: found[0].name, aliases: (found[0].aliases ?? []).map((a) => a.value) }, after: null, note: `deleted${rule ? `: ${rule}` : ''}` })
   }
 
   const summary = log.reduce<Record<string, number>>((acc, e) => ((acc[`${e.kind}${e.field ? `.${e.field}` : ''}`] = (acc[`${e.kind}${e.field ? `.${e.field}` : ''}`] ?? 0) + 1), acc), {})
