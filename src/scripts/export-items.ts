@@ -43,6 +43,7 @@ async function main() {
     people: (it.people ?? []).map((p) => ({
       name: named(p.person),
       kind: p.person && typeof p.person === 'object' ? (p.person.kind ?? null) : null,
+      aliases: p.person && typeof p.person === 'object' ? (p.person.aliases ?? []).map((a) => a.value) : [],
       role: p.role,
     })),
     places: (it.places ?? []).map(named),

@@ -1,0 +1,18 @@
+{
+  "note": "Checked transcripts brought in line with the Transcription Policy on 2026-12-08: a misspelling keeps the original and adds the correction in brackets, an abbreviation adds its expansion, and written documents mark what cannot be read as [illegible] only (pipeline D-021). Only whole-word [unclear] markers are changed; none of them held a partial reading. Run with FIXES=data/catalog/policy-fixes-2026-12-08.json.",
+  "checkedOn": "2026-12-08",
+  "staffNote": "Brought in line with the Transcription Policy on {date}: {changes}. The earlier text is in Versions.",
+  "items": [
+    { "itemId": "AAMU-0064", "edits": [
+      { "from": "Sincerely yours,\n\nEncl.", "to": "Sincerely yours,\n\nEncl. [Enclosure]", "why": "abbreviation followed by its expansion" } ] },
+    { "itemId": "AAMU-0065", "edits": [
+      { "from": "As it is absolute necessary", "to": "As it is absolute [absolutely] necessary", "why": "misspelling kept, correction in brackets" },
+      { "from": "as I [unclear] a necessity", "to": "as I [illegible] a necessity", "why": "[illegible] only on written documents (D-021)" },
+      { "from": "C. Ito\n\n[handwritten] [unclear]", "to": "C. Ito\n\n[handwritten] [illegible]", "why": "[illegible] only on written documents (D-021)" } ] },
+    { "itemId": "AAMU-0061", "edits": [
+      { "from": "[page 1]\n[handwritten] [unclear]\n", "to": "[page 1]\n[handwritten] [illegible]\n", "why": "[illegible] only on written documents (D-021)" },
+      { "from": "I am [unclear] in.", "to": "I am [illegible] in.", "why": "[illegible] only on written documents (D-021)" } ] },
+    { "itemId": "AAMU-0060", "edits": [
+      { "from": "promised [unclear] settle", "to": "promised [illegible] settle", "why": "[illegible] only on written documents (D-021)" } ] }
+  ]
+}

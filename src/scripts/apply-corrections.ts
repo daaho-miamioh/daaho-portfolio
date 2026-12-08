@@ -10,6 +10,9 @@
  *   subjects: [{ from, to }]  rename a term; if `to` already exists, move every item to it and
  *                             delete `from`
  *   genres:   [{ itemId, add }] add an AAT genre, creating the term (with its AAT URI) if needed
+ *   people:   [{ itemId, replace, with, role? }] point an item's link from one person record to
+ *             another (both by exact name), e.g. a letter catalogued with the wrong sender
+ *   aliases:  [{ person, add }] add a spelling found in a document to a person record
  *
  * Every write keeps the item's status: a published item stays published, a draft stays a draft.
  * Review checks are left as they are, since these corrections change form, not substance. The
@@ -32,6 +35,8 @@ type Plan = {
   items?: { itemId: string; set: Record<string, string>; rules?: string[] }[]
   subjects?: { from: string; to: string }[]
   genres?: { itemId: string; add: string; rule?: string }[]
+  people?: { itemId: string; replace: string; with: string; role?: string; rule?: string }[]
+  aliases?: { person: string; add: string; rule?: string }[]
 }
 type LogEntry = { kind: string; target: string; field?: string; before?: unknown; after?: unknown; note?: string }
 
@@ -135,6 +140,49 @@ async function main() {
     if (genre && before.includes(genre.id)) continue
     await save(payload, item, { genres: [...before, ...(genre ? [genre.id] : [])] })
     log.push({ kind: 'item', target: itemId, field: 'genres', before: null, after: add, note: rule ?? '' })
+  }
+
+  // 4. Which person an item is linked to. Both records must exist; nothing is created or merged.
+  const personByName = async (name: string) =>
+    (await payload.find({ collection: 'people', where: { name: { equals: name } }, depth: 0, limit: 2, overrideAccess: true })).docs as {
+      id: number
+      name: string
+      aliases?: { value: string }[] | null
+    }[]
+  for (const { itemId, replace, with: to, role, rule } of plan.people ?? []) {
+    const item = await itemById(payload, itemId)
+    const [from] = await personByName(replace)
+    const target = await personByName(to)
+    if (!item || !from || target.length !== 1) {
+      log.push({ kind: 'item', target: itemId, field: 'people', note: `skipped: ${!item ? 'item not found' : !from ? `"${replace}" not found` : `"${to}" matches ${target.length} records`}` })
+      continue
+    }
+    let changed = 0
+    const rows = (item.people ?? []).map((row) => {
+      const id = typeof row.person === 'object' && row.person ? row.person.id : row.person
+      if (id !== from.id || (role && row.role !== role)) return row
+      changed++
+      return { ...row, person: target[0].id }
+    })
+    if (!changed) {
+      log.push({ kind: 'item', target: itemId, field: 'people', note: `"${replace}" is not linked${role ? ` as ${role}` : ''}; skipped` })
+      continue
+    }
+    await save(payload, item, { people: rows })
+    log.push({ kind: 'item', target: itemId, field: 'people', before: replace, after: to, note: rule ?? '' })
+  }
+
+  // 5. Spellings of a person's name found in the documents.
+  for (const { person, add, rule } of plan.aliases ?? []) {
+    const found = await personByName(person)
+    if (found.length !== 1) {
+      log.push({ kind: 'person', target: person, field: 'aliases', note: `skipped: matches ${found.length} records` })
+      continue
+    }
+    const aliases = found[0].aliases ?? []
+    if (aliases.some((a) => a.value === add)) continue
+    if (!DRY_RUN) await payload.update({ collection: 'people', id: found[0].id, data: { aliases: [...aliases, { value: add }] }, overrideAccess: true })
+    log.push({ kind: 'person', target: person, field: 'aliases', before: null, after: add, note: rule ?? '' })
   }
 
   const summary = log.reduce<Record<string, number>>((acc, e) => ((acc[`${e.kind}${e.field ? `.${e.field}` : ''}`] = (acc[`${e.kind}${e.field ? `.${e.field}` : ''}`] ?? 0) + 1), acc), {})

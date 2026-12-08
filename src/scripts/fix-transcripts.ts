@@ -12,8 +12,8 @@
  * what was changed (the file's staffNote, if it has one). A published item stays published. The
  * transcript's "checked" box is left as it was.
  *
- * Safe to run again: an edit already made is skipped. An edit whose new text contains its old text
- * would match again after it is made, so it is refused: give it more of the surrounding text.
+ * Safe to run again: an edit already made is skipped, including one whose new text contains its
+ * old text (it counts as made once the new text is there).
  */
 import fs from 'fs'
 import path from 'path'
@@ -44,10 +44,12 @@ const occurrences = (text: string, s: string) => text.split(s).length - 1
 function apply(text: string, edits: Edit[]): { text: string; made: Edit[] } | { error: string } {
   const made: Edit[] = []
   for (const e of edits) {
-    if (e.to.includes(e.from)) return { error: `"${e.from}" is inside its own replacement, so a second run would add it again` }
     const want = e.count ?? 1
+    // Already made: the old text is gone and the new is there; or, when the new text contains the
+    // old (an expansion added after a word, "Encl." → "Encl. [Enclosure]"), the new is there.
+    const alreadyMade = e.to.includes(e.from) ? occurrences(text, e.to) >= want : occurrences(text, e.from) === 0 && text.includes(e.to)
+    if (alreadyMade) continue
     const found = occurrences(text, e.from)
-    if (found === 0 && text.includes(e.to)) continue
     if (found !== want) return { error: `"${e.from}" found ${found} times, expected ${want}` }
     text = text.split(e.from).join(e.to)
     made.push(e)

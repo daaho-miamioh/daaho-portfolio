@@ -1,10 +1,23 @@
 {
-  "note": "Misreadings corrected against the scan on 2026-12-08. Run with FIXES=data/catalog/transcript-fixes-2026-12-08.json.",
+  "note": "Misreadings corrected against the scan on 2026-12-08: the user's AAMU-0034 finds, and what scripts/catalog_crosscheck.py in the metadata pipeline flagged (a transcript disagreeing with its catalog record). Run with FIXES=data/catalog/transcript-fixes-2026-12-08.json.",
   "checkedOn": "2026-12-08",
+  "staffNote": "Transcript corrected against the scan on {date}: {changes}. The earlier text is in Versions.",
   "items": [
     { "itemId": "AAMU-0034", "edits": [
       { "page": 1, "from": "January 13, 1933.", "to": "January 13, 1925.", "why": "year misread; the scan and the item date read 1925" },
       { "page": 1, "from": "Professor C. H. Chiang", "to": "Professor C. H. Chuang", "count": 2, "why": "name misread (address on page 1, running head on page 2)" },
-      { "page": 1, "from": "My dear Professor Chiang:", "to": "My dear Professor Chuang:", "why": "name misread" } ] }
+      { "page": 1, "from": "My dear Professor Chiang:", "to": "My dear Professor Chuang:", "why": "name misread" } ] },
+    { "itemId": "AAMU-0053", "edits": [
+      { "page": 1, "from": "October 4, 1940", "to": "October 4, 1946", "why": "year misread; the scan and the item date read 1946" } ] },
+    { "itemId": "BC-0695", "edits": [
+      { "page": 1, "from": "Prasob Subhavasti,", "to": "Prasob Sukhvashti,", "why": "name misread; the scan and the title read Sukhvashti" } ] },
+    { "itemId": "AAMU-0007", "edits": [
+      { "page": 1, "from": "October 30, 1943", "to": "October 29, 1943", "why": "day misread; the scan and the item date read 29" },
+      { "page": 1, "from": "Dr. [Doctor] Walter J. Fisher", "to": "Dr. [Doctor] Edgar J. Fisher", "why": "name misread; the scan reads Edgar J. Fisher" },
+      { "page": 1, "from": "1 East 54th Street", "to": "2 West 45th Street", "why": "address misread; the scan reads 2 West 45th Street" } ] },
+    { "itemId": "AAMU-0068", "edits": [
+      { "page": 1, "from": "May 10, 1926", "to": "May 11, 1926", "why": "day misread; the scan and the item date read 11 (in Jinming's list, not saved on the site)" } ] },
+    { "itemId": "AAMU-0070", "edits": [
+      { "page": 1, "from": "February 10, 1934", "to": "February 16, 1934", "why": "day misread; the scan and the item date read 16" } ] }
   ]
 }
