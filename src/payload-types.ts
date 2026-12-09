@@ -74,6 +74,7 @@ export interface Config {
     events: Event;
     people: Person;
     'merge-requests': MergeRequest;
+    'transcript-checks': TranscriptCheck;
     places: Place;
     subjects: Subject;
     genres: Genre;
@@ -97,6 +98,7 @@ export interface Config {
     events: EventsSelect<false> | EventsSelect<true>;
     people: PeopleSelect<false> | PeopleSelect<true>;
     'merge-requests': MergeRequestsSelect<false> | MergeRequestsSelect<true>;
+    'transcript-checks': TranscriptChecksSelect<false> | TranscriptChecksSelect<true>;
     places: PlacesSelect<false> | PlacesSelect<true>;
     subjects: SubjectsSelect<false> | SubjectsSelect<true>;
     genres: GenresSelect<false> | GenresSelect<true>;
@@ -951,6 +953,36 @@ export interface MergeRequest {
   createdAt: string;
 }
 /**
+ * Where a second AI reading or the catalog record disagrees with a transcript. Shown to signed-in staff as marks on the item page until the transcript is checked. Imported from the pipeline; not edited here.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "transcript-checks".
+ */
+export interface TranscriptCheck {
+  id: number;
+  item?: (number | null) | Item;
+  /**
+   * What found these places.
+   */
+  source?: string | null;
+  madeAt?: string | null;
+  /**
+   * Places when imported.
+   */
+  count?: number | null;
+  marks?:
+    | {
+        [k: string]: unknown;
+      }
+    | unknown[]
+    | string
+    | number
+    | boolean
+    | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * Exhibits, talks and conferences. Shown as upcoming until their last day, then as past events.
  *
  * This interface was referenced by `Config`'s JSON-Schema
@@ -1143,6 +1175,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'merge-requests';
         value: number | MergeRequest;
+      } | null)
+    | ({
+        relationTo: 'transcript-checks';
+        value: number | TranscriptCheck;
       } | null)
     | ({
         relationTo: 'places';
@@ -1514,6 +1550,19 @@ export interface MergeRequestsSelect<T extends boolean = true> {
   undoneAt?: T;
   proposal?: T;
   snapshot?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "transcript-checks_select".
+ */
+export interface TranscriptChecksSelect<T extends boolean = true> {
+  item?: T;
+  source?: T;
+  madeAt?: T;
+  count?: T;
+  marks?: T;
   updatedAt?: T;
   createdAt?: T;
 }

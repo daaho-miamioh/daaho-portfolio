@@ -17,6 +17,7 @@ import * as migration_20261101_030939_access_requests from './20261101_030939_ac
 import * as migration_20261110_204753_item_recording from './20261110_204753_item_recording';
 import * as migration_20261118_190721_annotation_suggestions from './20261118_190721_annotation_suggestions';
 import * as migration_20261130_215332_review_step from './20261130_215332_review_step';
+import * as migration_20261209_072244_transcript_checks from './20261209_072244_transcript_checks';
 
 export const migrations = [
   {
@@ -112,6 +113,11 @@ export const migrations = [
   {
     up: migration_20261130_215332_review_step.up,
     down: migration_20261130_215332_review_step.down,
-    name: '20261130_215332_review_step'
+    name: '20261130_215332_review_step',
+  },
+  {
+    up: migration_20261209_072244_transcript_checks.up,
+    down: migration_20261209_072244_transcript_checks.down,
+    name: '20261209_072244_transcript_checks'
   },
 ];

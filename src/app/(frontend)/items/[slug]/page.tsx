@@ -15,6 +15,7 @@ import { eventsForItem, yearOf } from '@/lib/context'
 import { displayDate } from '@/lib/dates'
 import { convertsChinese, langAttr } from '@/lib/lang'
 import { asMedia, src, srcSet } from '@/lib/media'
+import { placeChecks } from '@/lib/checkMarks'
 import { relatedItems, toLinkable, type Kind } from '@/lib/related'
 import { hiddenParts } from '@/lib/publicView'
 import { recaptchaSiteKey } from '@/lib/recaptcha'
@@ -111,6 +112,19 @@ async function loadAnnotations(item: Item) {
   return { approved, pending }
 }
 
+/**
+ * The places to check in the transcript, for signed-in staff while it is not yet checked: where a
+ * second AI reading or the catalog record disagrees with it (collection transcript-checks).
+ */
+async function loadChecks(item: Item) {
+  const { payload, user } = await getViewer()
+  if (!user || !item.transcript || item.review?.transcriptChecked) return []
+  const doc = (
+    await payload.find({ collection: 'transcript-checks', where: { item: { equals: item.id } }, limit: 1, depth: 0, overrideAccess: false, user })
+  ).docs[0]
+  return placeChecks(item.transcript, doc?.marks)
+}
+
 /** Stories that draw on this item. */
 async function loadStories(item: Item) {
   const { payload, draft, access } = await getViewer()
@@ -123,6 +137,7 @@ export default async function ItemPage({ params }: Params) {
   const related = await loadRelated(item)
   const context = await loadContext(item)
   const annotations = await loadAnnotations(item)
+  const checks = await loadChecks(item)
   const stories = await loadStories(item)
   const { payload, user } = await getViewer()
   const settings = await payload.findGlobal({ slug: 'settings', depth: 0 })
@@ -528,6 +543,18 @@ export default async function ItemPage({ params }: Params) {
               <strong>About the English translation:</strong> {translationStatus.long}
             </p>
           )}
+          {checks.length > 0 && (
+            <p className="notice notice-staff check-legend">
+              <strong>
+                {checks.length} {checks.length === 1 ? 'place' : 'places'} to check
+              </strong>{' '}
+              {checks.length === 1 ? 'is' : 'are'} marked <mark className="check-mark check-mark-sample">like this</mark>, where a
+              second AI reading or the catalog record disagrees with the transcript. Read the whole transcript against the scan
+              once, as always, and look closely at each mark: point at it, or move to it with Tab, to see the other reading. The
+              scan decides; either reading may be wrong. Only signed-in staff see the marks, and they go once the transcript is
+              checked.
+            </p>
+          )}
           {paged && <TranscriptView targetId="transcript-text" pageCount={pages.length} />}
           <div className="transcript-columns">
             <div className="transcript-col">
@@ -540,6 +567,7 @@ export default async function ItemPage({ params }: Params) {
                 seekable={!!audio}
                 id="transcript-text"
                 pageFigures={paged ? pages.map((p, i) => figure(p, i, '(min-width: 960px) 45vw, 100vw', false)) : undefined}
+                checks={checks}
               />
               {/* Visitors may suggest notes on a published transcript; editors approve them first. */}
               {item._status === 'published' && (recaptchaSiteKey() || process.env.NODE_ENV !== 'production') && (

@@ -27,23 +27,30 @@ function sharedPrefixLength(a: string, b: string) {
   return n
 }
 
-export function locate(text: string, anchor: Anchor): Range | null {
+/**
+ * With `minContext`, a passage counts as found only where at least that many characters of its
+ * recorded context still agree, so a short quote ("the") is not pinned to some other "the" once
+ * its own has been corrected away.
+ */
+export function locate(text: string, anchor: Anchor, minContext = 0): Range | null {
   const { quote } = anchor
   if (!quote || !text) return null
   const start = anchor.start ?? -1
-  if (start >= 0 && text.slice(start, start + quote.length) === quote) return { start, end: start + quote.length }
+  const agreement = (at: number) =>
+    sharedSuffixLength(text.slice(Math.max(0, at - CONTEXT), at), anchor.prefix ?? '') +
+    sharedPrefixLength(text.slice(at + quote.length, at + quote.length + CONTEXT), anchor.suffix ?? '')
+  if (start >= 0 && text.slice(start, start + quote.length) === quote && (!minContext || agreement(start) >= minContext))
+    return { start, end: start + quote.length }
 
-  let best: { at: number; score: number } | null = null
+  let best: { at: number; score: number; context: number } | null = null
   for (let at = text.indexOf(quote); at !== -1; at = text.indexOf(quote, at + 1)) {
-    const before = text.slice(Math.max(0, at - CONTEXT), at)
-    const after = text.slice(at + quote.length, at + quote.length + CONTEXT)
     // Context agreement decides; distance from the old offset only breaks ties.
-    const score =
-      sharedSuffixLength(before, anchor.prefix ?? '') + sharedPrefixLength(after, anchor.suffix ?? '') -
-      (start >= 0 ? Math.abs(at - start) / 1e6 : 0)
-    if (!best || score > best.score) best = { at, score }
+    const context = agreement(at)
+    const score = context - (start >= 0 ? Math.abs(at - start) / 1e6 : 0)
+    if (!best || score > best.score) best = { at, score, context }
   }
-  return best ? { start: best.at, end: best.at + quote.length } : null
+  if (!best || best.context < minContext) return null
+  return { start: best.at, end: best.at + quote.length }
 }
 
 export type Segment = { text: string; id?: number }

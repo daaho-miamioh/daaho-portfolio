@@ -725,6 +725,19 @@ ul.set-decades { margin: -0.5rem 0 1.75rem; }
 .annotation-mark sup { font-family: var(--mono); font-size: 0.7em; margin-left: 0.1em; }
 .annotation-mark sup a { color: var(--accent); text-decoration: none; font-weight: 700; }
 .annotation-mark sup a:hover, .annotation-mark sup a:focus-visible { text-decoration: underline; }
+/* Places to check (signed-in staff only, lib/checkMarks.ts): dashed and orange, so they are not taken
+   for the yellow annotation marks the public sees. The other reading shows on hover and focus. */
+.check-mark { background: #ffedd5; color: inherit; border-bottom: 2px dashed #c2410c; padding: 0 0.05em; border-radius: 2px; position: relative; cursor: help; }
+.check-mark:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.check-mark:hover::after, .check-mark:focus::after {
+  content: attr(data-note); position: absolute; left: 0; top: calc(100% + 4px); z-index: 20;
+  width: max-content; max-width: min(28rem, 80vw); padding: 0.4rem 0.55rem; border-radius: var(--radius-sm);
+  background: var(--dark); color: var(--on-dark); font: 400 0.85rem/1.4 var(--sans); white-space: normal; text-align: left;
+  box-shadow: var(--shadow-lift); pointer-events: none;
+}
+.check-mark-sample { cursor: default; }
+.check-mark-sample::after { display: none; }
+.check-legend { margin-top: 1rem; }
 .annotations { margin-top: 2rem; }
 .annotations ol { padding-left: 1.5rem; }
 .annotations li { margin-bottom: 1.1rem; scroll-margin-top: 6rem; }

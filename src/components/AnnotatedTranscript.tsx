@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 
 import { ANNOTATION_CATEGORIES } from '@/collections/Annotations'
 import { locate, segment } from '@/lib/anchors'
+import type { PlacedCheck } from '@/lib/checkMarks'
 import { piecesByPage, splitPages, type Piece } from '@/lib/transcriptPages'
 import type { Annotation } from '@/payload-types'
 
@@ -34,6 +35,37 @@ function withTimes(text: string, key: number): ReactNode[] {
 }
 
 /**
+ * Text with the places to check in it marked (signed-in staff only, lib/checkMarks.ts). `at` is
+ * where the text starts in the transcript. A place cut by a page break or a note is marked in each
+ * part; its note for screen readers goes on the last part. That note is data-skip, so selections
+ * and offsets still count the stored transcript exactly.
+ */
+function withChecks(text: string, at: number, checks: PlacedCheck[], plain: (s: string, k: number) => ReactNode): ReactNode[] {
+  const out: ReactNode[] = []
+  let cursor = 0
+  for (const c of checks) {
+    const a = Math.max(c.start - at, 0)
+    const b = Math.min(c.end - at, text.length)
+    if (a >= b || a < cursor) continue
+    if (a > cursor) out.push(plain(text.slice(cursor, a), at + cursor))
+    out.push(
+      <mark key={`check-${at + a}`} className="check-mark" data-note={c.note} tabIndex={0}>
+        {text.slice(a, b)}
+        {c.end - at <= text.length && (
+          <span className="visually-hidden" data-skip="">
+            {' '}
+            (to check: {c.note})
+          </span>
+        )}
+      </mark>,
+    )
+    cursor = b
+  }
+  if (cursor < text.length) out.push(plain(text.slice(cursor), at + cursor))
+  return out
+}
+
+/**
  * A transcript with its approved annotations: each annotated passage is highlighted and numbered,
  * and the notes follow in an ordered list, linked both ways. Pass approved annotations only. With
  * `seekable`, the times in it play the recording on the page from that point.
@@ -42,6 +74,9 @@ function withTimes(text: string, key: number): ReactNode[] {
  * scans are marked data-skip and the text runs in order, so selections and offsets still count the
  * stored transcript exactly. `data-view="text"` on the same element (TranscriptView) hides the
  * scans and shows the text as one block.
+ *
+ * With `checks` (signed-in staff, transcript not yet checked), the places a second AI reading or the
+ * catalog record disagrees with the text are marked too.
  */
 export function AnnotatedTranscript({
   text,
@@ -51,6 +86,7 @@ export function AnnotatedTranscript({
   seekable,
   id,
   pageFigures,
+  checks = [],
 }: {
   text: string
   annotations: Annotation[]
@@ -61,6 +97,7 @@ export function AnnotatedTranscript({
   /** For the visitors' note form (SuggestAnnotation), which reads selections inside it. */
   id?: string
   pageFigures?: ReactNode[]
+  checks?: PlacedCheck[]
 }) {
   const ranges = new Map<number, { start: number; end: number }>()
   for (const a of annotations) {
@@ -76,12 +113,14 @@ export function AnnotatedTranscript({
   const loose = new Set([...unplaced, ...annotations.filter((a) => !ranges.has(a.id)).map((a) => a.id)])
 
   // A passage cut by a page break keeps its anchor on its first part and its number on its last.
-  const piece = (p: Piece, key: string, i: number) => {
-    if (p.id == null) return <span key={key}>{seekable ? withTimes(p.text, i) : p.text}</span>
+  // `at`: where the piece starts in the transcript, for the places to check.
+  const timed = (s: string, k: number) => (seekable ? <span key={`t-${k}`}>{withTimes(s, k)}</span> : s)
+  const piece = (p: Piece, key: string, i: number, at: number) => {
+    if (p.id == null) return <span key={key}>{checks.length ? withChecks(p.text, at, checks, timed) : seekable ? withTimes(p.text, i) : p.text}</span>
     const n = number.get(p.id)!
     return (
       <mark key={key} id={p.first ? `annotation-ref-${n}` : undefined} className="annotation-mark">
-        {p.text}
+        {checks.length ? withChecks(p.text, at, checks, (s) => s) : p.text}
         {p.last && (
           <sup data-skip="">
             <a href={`#annotation-${n}`} aria-label={`Annotation ${n}`}>
@@ -95,6 +134,12 @@ export function AnnotatedTranscript({
   const zh = chinese ? '' : undefined
   const pages = pageFigures && pageFigures.length > 1 ? splitPages(text) : null
   const byPage = pages && pages.length === pageFigures!.length ? piecesByPage(segments, pages) : null
+  // Where each piece starts in the transcript, for the places to check. Pieces run in transcript order.
+  const flat = byPage ? byPage.flat() : segments
+  const startOf: number[] = []
+  flat.forEach((p, i) => startOf.push(i ? startOf[i - 1] + flat[i - 1].text.length : 0))
+  const firstOfPage: number[] = []
+  byPage?.forEach((_, k) => firstOfPage.push(k ? firstOfPage[k - 1] + byPage[k - 1].length : 0))
 
   return (
     <>
@@ -105,13 +150,13 @@ export function AnnotatedTranscript({
               <div className="paged-scan" data-skip="">
                 {pageFigures![k]}
               </div>
-              <div className="transcript-body paged-text">{pieces.map((p, i) => piece(p, `${k}-${i}`, i))}</div>
+              <div className="transcript-body paged-text">{pieces.map((p, i) => piece(p, `${k}-${i}`, i, startOf[firstOfPage[k] + i]))}</div>
             </div>
           ))}
         </div>
       ) : (
         <div className="transcript-body" lang={lang} data-chinese={zh} id={id}>
-          {segments.map((s, i) => piece({ ...s, first: true, last: true }, String(i), i))}
+          {segments.map((s, i) => piece({ ...s, first: true, last: true }, String(i), i, startOf[i]))}
         </div>
       )}
       {order.length > 0 && (

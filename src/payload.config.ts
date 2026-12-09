@@ -13,6 +13,7 @@ import { Genres } from './collections/Genres'
 import { Items } from './collections/Items'
 import { Media } from './collections/Media'
 import { MergeRequests } from './collections/MergeRequests'
+import { TranscriptChecks } from './collections/TranscriptChecks'
 import { People } from './collections/People'
 import { Places } from './collections/Places'
 import { ProjectEvents } from './collections/ProjectEvents'
@@ -81,7 +82,7 @@ export default buildConfig({
       afterNavLinks: ['/components/admin/WebsiteLink#WebsiteLink'],
     },
   },
-  collections: [Items, Sets, Stories, Annotations, Events, People, MergeRequests, Places, Subjects, Genres, Media, ProjectEvents, Team, Users, AccessRequests],
+  collections: [Items, Sets, Stories, Annotations, Events, People, MergeRequests, TranscriptChecks, Places, Subjects, Genres, Media, ProjectEvents, Team, Users, AccessRequests],
   globals: [Home, About, Settings],
   editor: lexicalEditor(),
   // Invitations and password resets. Resend on Vercel, the library's mail server later: see src/lib/email.ts.
