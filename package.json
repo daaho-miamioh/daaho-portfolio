@@ -47,6 +47,8 @@
     "export:items:production": "cross-env NODE_ENV=production NODE_OPTIONS=--no-deprecation payload run src/scripts/export-items.ts",
     "apply:corrections": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/apply-corrections.ts",
     "apply:corrections:production": "cross-env NODE_ENV=production NODE_OPTIONS=--no-deprecation payload run src/scripts/apply-corrections.ts",
+    "apply:catalog": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/apply-catalog-fields.ts",
+    "apply:catalog:production": "cross-env NODE_ENV=production NODE_OPTIONS=--no-deprecation payload run src/scripts/apply-catalog-fields.ts",
     "import:checks": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/import-transcript-checks.ts",
     "import:checks:production": "cross-env NODE_ENV=production NODE_OPTIONS=--no-deprecation payload run src/scripts/import-transcript-checks.ts",
     "delete:media": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/delete-media.ts",

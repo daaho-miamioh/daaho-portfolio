@@ -1,0 +1,82 @@
+{
+ "source": "Asian Festival program metadata 20261207.xlsx, sheet Sheet1, from Maria Lee (Columbus Metropolitan Library), 2026-12-07",
+ "note": "Title in Mini MAP form (date after a comma, agreeing with Date Created); Location stays FAST (Ohio--Columbus); Rights not taken from the sheet: stays Copyright Undetermined until the Asian Festival board answers (user, 2026-12-10).",
+ "items": [
+  {
+   "itemId": "AF-1996",
+   "set": "asian-festival-programs",
+   "title": "Columbus Asian Festival program, 25–26 May 1996",
+   "date": "1996-05-25–1996-05-26",
+   "language": "English; Hindi; Chinese; Japanese; Korean; Khmer; Vietnamese; Lao",
+   "archival": {
+    "creator": "Columbus Asian Festival",
+    "dimensions": "28 cm x 21.6 cm",
+    "type": "Image; Text"
+   },
+   "cml": {
+    "identifier": "AsianFestival_1996",
+    "title": "Columbus Asian Festival program 1996",
+    "date": "May 25, 1996- May 26, 1996",
+    "extent": "76 pages",
+    "rights": "In Copyright"
+   }
+  },
+  {
+   "itemId": "AF-2002",
+   "set": "asian-festival-programs",
+   "title": "Columbus Asian Festival program, 25–26 May 2002",
+   "date": "2002-05-25–2002-05-26",
+   "language": "English; Japanese; Chinese",
+   "archival": {
+    "creator": "Columbus Asian Festival",
+    "dimensions": "28 cm x 21.6 cm",
+    "type": "Image; Text"
+   },
+   "cml": {
+    "identifier": "AsianFestival_2002",
+    "title": "Columbus Asian Festival program  2002",
+    "date": "May 25, 2002- May 26, 2002",
+    "extent": "64 pages",
+    "rights": "In Copyright"
+   }
+  },
+  {
+   "itemId": "AF-2008",
+   "set": "asian-festival-programs",
+   "title": "Columbus Asian Festival program, 24–25 May 2008",
+   "date": "2008-05-24–2008-05-25",
+   "language": "English; Chinese",
+   "archival": {
+    "creator": "Columbus Asian Festival",
+    "dimensions": "28 cm x 21.6 cm",
+    "type": "Image; Text"
+   },
+   "cml": {
+    "identifier": "AsianFestival_2008",
+    "title": "Columbus Asian Festival program 2008",
+    "date": "May 24, 2008- May 25, 2008",
+    "extent": "78 pages",
+    "rights": "In Copyright"
+   }
+  },
+  {
+   "itemId": "AF-2019",
+   "set": "asian-festival-programs",
+   "title": "Columbus Asian Festival program, 11–26 May 2019",
+   "date": "2019-05-11–2019-05-26",
+   "language": "English; Chinese",
+   "archival": {
+    "creator": "Columbus Asian Festival",
+    "dimensions": "28 cm x 21.6 cm",
+    "type": "Image; Text"
+   },
+   "cml": {
+    "identifier": "AsianFestival_2019",
+    "title": "Columbus Asian Festival program 2019",
+    "date": "May 11, 2019- May 26, 2019",
+    "extent": "88 pages",
+    "rights": "In Copyright"
+   }
+  }
+ ]
+}
