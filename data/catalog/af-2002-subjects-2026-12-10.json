@@ -1,0 +1,9 @@
+{
+ "source": "Meng Qu, 2026-12-10: add the FAST heading for the essays reflecting on 11 September 2001 (pp. 21, 23, 39), the reason CML suggested this issue. Added to the pipeline's approved list vocab/fast_subjects.txt with its FAST id, fst01112794.",
+ "items": [
+  {
+   "itemId": "AF-2002",
+   "subjects": ["Asian Americans", "Ethnic festivals", "Performing arts", "Asian Americans--Social life and customs", "September 11 Terrorist Attacks (2001)"]
+  }
+ ]
+}

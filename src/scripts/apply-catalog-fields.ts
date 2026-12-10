@@ -1,12 +1,14 @@
 /**
  * Write catalog fields from a partner's metadata into draft items: title, date, language, the
- * collection on this site, and the archival creator, dimensions and type.
+ * collection on this site, subjects, and the archival creator, dimensions and type.
  *
  *   CATALOG=data/catalog/asianfest-cml-2026-12-07.json DRY_RUN=1 pnpm apply:catalog   report only
  *   CATALOG=... pnpm apply:catalog:production                                        the live site
  *
- * The file holds { items: [{ itemId, set?, title?, date?, language?, archival?: { creator?,
- * dimensions?, type? } }] }; `set` is the collection's slug. Fields left out are not touched.
+ * The file holds { items: [{ itemId, set?, title?, date?, language?, subjects?, archival?: { creator?,
+ * dimensions?, type? } }] }; `set` is the collection's slug. `subjects` replaces the item's subjects
+ * with these headings, in this order, creating a term that is not on the site yet, as the pipeline
+ * import does; give only headings on the pipeline's approved FAST list. Fields left out are not touched.
  *
  * Drafts only, like a pipeline refresh: an item that is published, or has any review box ticked, is
  * left as it is, so this never overwrites what an editor has checked. The change is made on the
@@ -25,6 +27,7 @@ type Entry = {
   title?: string
   date?: string
   language?: string
+  subjects?: string[]
   archival?: { creator?: string; dimensions?: string; type?: string }
 }
 
@@ -94,6 +97,20 @@ async function main() {
       if (doc.set !== set.id) {
         changes.push(`    collection: ${JSON.stringify(doc.set ?? null)} -> ${set.id} (${e.set})`)
         data.set = set.id
+      }
+    }
+    if (e.subjects) {
+      const ids: number[] = []
+      for (const name of e.subjects) {
+        let term = (await payload.find({ collection: 'subjects', where: { name: { equals: name } }, depth: 0, limit: 1, overrideAccess: true })).docs[0]
+        if (!term && !DRY_RUN) term = await payload.create({ collection: 'subjects', data: { name }, overrideAccess: true })
+        if (!term) changes.push(`    (new subject term: ${name})`)
+        else ids.push(term.id)
+      }
+      const before = ((doc.subjects as (number | { id: number })[] | null) ?? []).map((t) => (typeof t === 'object' ? t.id : t))
+      if (DRY_RUN ? ids.length !== e.subjects.length || before.join() !== ids.join() : before.join() !== ids.join()) {
+        changes.push(`    subjects: ${JSON.stringify(before)} -> ${JSON.stringify(e.subjects)}`)
+        data.subjects = ids
       }
     }
     if (e.archival) {
