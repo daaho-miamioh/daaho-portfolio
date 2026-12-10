@@ -1,0 +1,9 @@
+{
+  "source": "Victor Wong recordings are Cincinnati Museum Center records (PI, via Meng, 2026-11-24). Tape 0023 was set by hand on 2026-11-25; these are the sides added 2026-12-10.",
+  "items": [
+    { "itemId": "SR_150_0028_A_VW", "archival": { "repository": "Cincinnati Museum Center" } },
+    { "itemId": "SR_150_0028_B_VW", "archival": { "repository": "Cincinnati Museum Center" } },
+    { "itemId": "SR_150_0111_A_VW", "archival": { "repository": "Cincinnati Museum Center" } },
+    { "itemId": "SR_150_0111_B_VW", "archival": { "repository": "Cincinnati Museum Center" } }
+  ]
+}

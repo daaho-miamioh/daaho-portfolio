@@ -1,12 +1,12 @@
 /**
  * Write catalog fields from a partner's metadata into draft items: title, date, language, the
- * collection on this site, subjects, and the archival creator, dimensions and type.
+ * collection on this site, subjects, and the archival creator, dimensions, type and repository.
  *
  *   CATALOG=data/catalog/asianfest-cml-2026-12-07.json DRY_RUN=1 pnpm apply:catalog   report only
  *   CATALOG=... pnpm apply:catalog:production                                        the live site
  *
  * The file holds { items: [{ itemId, set?, title?, date?, language?, subjects?, archival?: { creator?,
- * dimensions?, type? } }] }; `set` is the collection's slug. `subjects` replaces the item's subjects
+ * dimensions?, type?, repository? } }] }; `set` is the collection's slug. `subjects` replaces the item's subjects
  * with these headings, in this order, creating a term that is not on the site yet, as the pipeline
  * import does; give only headings on the pipeline's approved FAST list. Fields left out are not touched.
  *
@@ -28,7 +28,7 @@ type Entry = {
   date?: string
   language?: string
   subjects?: string[]
-  archival?: { creator?: string; dimensions?: string; type?: string }
+  archival?: { creator?: string; dimensions?: string; type?: string; repository?: string }
 }
 
 type Doc = {

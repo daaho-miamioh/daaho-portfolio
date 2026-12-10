@@ -4,6 +4,8 @@
  *   pnpm import:recordings                 # local database
  *   pnpm import:recordings:production      # the live site, from this machine
  *   DRY_RUN=1 pnpm import:recordings       # report only, touches nothing
+ *   ONLY=SR_150_0028_A_VW,SR_150_0028_B_VW pnpm import:recordings   # just these items; the others
+ *                                          # are not refreshed, so edits made on the site stay
  *
  * Reads <PIPELINE_DIR>/out_audio/<ID>/item.json and the files beside it: the listening copy and the
  * label photograph. PIPELINE_DIR defaults to ../daaho-metadata-pipeline.
@@ -31,6 +33,7 @@ import type { Item } from '@/payload-types'
 
 const PIPELINE_DIR = path.resolve(process.env.PIPELINE_DIR ?? '../daaho-metadata-pipeline')
 const DRY_RUN = !!process.env.DRY_RUN
+const ONLY = new Set((process.env.ONLY ?? '').split(',').map((s) => s.trim()).filter(Boolean))
 
 type Recording = {
   schema: string
@@ -71,6 +74,7 @@ function loadRecordings(): { dir: string; rec: Recording }[] {
     .filter((dir) => fs.existsSync(path.join(dir, 'item.json')))
     .map((dir) => ({ dir, rec: JSON.parse(fs.readFileSync(path.join(dir, 'item.json'), 'utf8')) as Recording }))
     .filter(({ rec }) => rec.schema === 'daaho-recording/1')
+    .filter(({ rec }) => !ONLY.size || ONLY.has(rec.itemId))
     .sort((a, b) => a.rec.itemId.localeCompare(b.rec.itemId))
 }
 
@@ -98,6 +102,8 @@ async function findOne(payload: Payload, collection: 'places' | 'subjects' | 'ge
 
 async function main() {
   const recordings = loadRecordings()
+  const unknown = [...ONLY].filter((id) => !recordings.some((r) => r.rec.itemId === id))
+  if (unknown.length) throw new Error(`ONLY names recordings the pipeline has not made: ${unknown.join(', ')}`)
   console.log(`Database: ${describeDatabase()}`)
   console.log(`Pipeline: ${PIPELINE_DIR}`)
   console.log(`Recordings: ${recordings.map((r) => r.rec.itemId).join(', ') || 'none'}`)
