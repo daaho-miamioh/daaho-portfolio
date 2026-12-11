@@ -42,9 +42,10 @@ export function StoryCard({ story }: { story: Story }) {
   )
 }
 
-export function StoryGrid({ stories }: { stories: Story[] }) {
+/** `home`: the home page's four, laid out one, two or four to a row so none is left alone on a row. */
+export function StoryGrid({ stories, home = false }: { stories: Story[]; home?: boolean }) {
   return (
-    <ul className="story-grid" role="list">
+    <ul className={home ? 'story-grid story-grid-home' : 'story-grid'} role="list">
       {stories.map((s) => (
         <StoryCard key={s.id} story={s} />
       ))}

@@ -764,6 +764,11 @@ ul.set-decades { margin: -0.5rem 0 1.75rem; }
 /* ul.: the list reset (ul[role='list']) would otherwise take the margin away. */
 ul.story-grid { display: grid; column-gap: 1.25rem; row-gap: 0; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); margin-top: 2.5rem; }
 .section-head + ul.story-grid { margin-top: 0; }
+/* The home page's four: one column, two by two, or four in a row; never three, which would leave the fourth
+   alone on a second row. Four from the width at which each card is still about as wide as on the stories page. */
+ul.story-grid-home { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 38rem) { ul.story-grid-home { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 72rem) { ul.story-grid-home { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 /* Each card takes six rows of the grid (portrait, decades, name, dates, summary, documents) and shares them
    with the cards beside it, so names, dates and summaries line up across a row whatever each card holds.
    The spacing is in margins, not row gaps: a gap would stay open around a row a card leaves empty. */

@@ -39,7 +39,9 @@ export default async function HomePage() {
   const placeCount = { totalDocs: placesSeen.size }
 
   const events = await loadProjectEvents(payload, viewer)
-  const stories = (await payload.find({ collection: 'stories', limit: 3, depth: 1, draft, sort: '-publishedAt', ...access })).docs as Story[]
+  // Four, to fill the row on a wide screen; the title breaks ties, as several stories share a publication date.
+  const stories = (await payload.find({ collection: 'stories', limit: 4, depth: 1, draft, sort: ['-publishedAt', 'title'], ...access }))
+    .docs as Story[]
   const recentPast = events.past.slice(0, events.upcoming.length ? 2 : 3)
   const slides = (home.slides ?? []).flatMap((s) => {
     const m = asMedia(s.image)
@@ -138,7 +140,7 @@ export default async function HomePage() {
               All stories <span aria-hidden="true">→</span>
             </Link>
           </div>
-          <StoryGrid stories={stories} />
+          <StoryGrid stories={stories} home />
         </section>
       )}
 
