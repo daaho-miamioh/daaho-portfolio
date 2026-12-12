@@ -1,0 +1,27 @@
+{
+  "checkedOn": "2026-12-12",
+  "note": "Two misreadings by the AI, checked against the scans after the 2026-12-11 bracket clean-up. The ads print 蔡師傳 (a misprint for 蔡師傅); the AI had corrected it silently, where the transcription policy (R6) keeps the source's spelling and gives the correction in brackets. AF-2008 p. 66 also prints 主理, which the AI read as 主管. The misprints 影帶租任 (AF-1996 p. 60) and 管業 (AF-2008 p. 66) are what the scans print, and their brackets already follow R6.",
+  "staffNote": "Misreadings corrected against the scan on {date}: {changes}. The earlier text is in Versions.",
+  "items": [
+    {
+      "itemId": "AF-2002",
+      "edits": [
+        {
+          "page": 23,
+          "from": "[underlined: 蔡師傅親自主廚] [Chef Cai personally oversees the kitchen]",
+          "to": "[underlined: 蔡師傳親自主廚] [蔡師傅親自主廚; Chef Cai personally oversees the kitchen]"
+        }
+      ]
+    },
+    {
+      "itemId": "AF-2008",
+      "edits": [
+        {
+          "page": 66,
+          "from": "蔡師傅親自主管 [Chef Cai personally oversees operations]",
+          "to": "蔡師傳親自主理 [蔡師傅親自主理; Chef Cai personally takes charge]"
+        }
+      ]
+    }
+  ]
+}

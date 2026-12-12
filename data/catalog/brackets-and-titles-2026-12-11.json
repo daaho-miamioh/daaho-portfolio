@@ -1,0 +1,899 @@
+{
+  "checkedOn": "2026-12-11",
+  "note": "PI meeting 2026-12-11: personal titles are not expanded (D-025), and a Chinese name or place in a bracket gives the English forms first and the Chinese last, in Traditional characters only (the site converts to Simplified for readers who choose it). Replaces the [Traditional, Simplified, English] order of 2026-12-08.",
+  "staffNote": "Brackets brought in line with the transcription policy on {date} (PI meeting 2026-12-11): {changes}. The earlier text is in Versions.",
+  "items": [
+    {
+      "itemId": "AAMU-0003",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        },
+        {
+          "from": "Prof. [Professor]",
+          "to": "Prof."
+        },
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "[國立臺灣大學, 国立台湾大学]",
+          "to": "[國立臺灣大學]"
+        },
+        {
+          "from": "[臺北, 台北]",
+          "to": "[臺北]"
+        },
+        {
+          "from": "[臺灣, 台湾]",
+          "to": "[臺灣]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0004",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0006",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr.",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0007",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0011",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr.",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0014",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        },
+        {
+          "from": "Mrs. [Missus]",
+          "to": "Mrs."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0018",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr.",
+          "count": 2
+        },
+        {
+          "from": "Mrs. [Missus]",
+          "to": "Mrs."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0019",
+      "edits": [
+        {
+          "from": "Mr [Mister]",
+          "to": "Mr",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0021",
+      "edits": [
+        {
+          "from": "Mrs. [Mistress]",
+          "to": "Mrs.",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0024",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0027",
+      "edits": [
+        {
+          "from": "DR. [Doctor]",
+          "to": "DR."
+        },
+        {
+          "from": "Mrs. [Mistress]",
+          "to": "Mrs.",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0029",
+      "edits": [
+        {
+          "from": "Mrs. [Mistress]",
+          "to": "Mrs."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0030",
+      "edits": [
+        {
+          "from": "武 [黄竞武, Huang Jingwu]",
+          "to": "武 [Huang Jingwu]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0031",
+      "edits": [
+        {
+          "from": "[underlined: Mr. Leo Shen] [Mister]",
+          "to": "[underlined: Mr. Leo Shen]"
+        },
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        },
+        {
+          "from": "[黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]",
+          "to": "[Chin-Wu Huang, Huang Jingwu, 黃競武]"
+        },
+        {
+          "from": "[沈履, Shen Lü]",
+          "to": "[Shen Lü, 沈履]"
+        },
+        {
+          "from": "[浦東中學, 浦东中学]",
+          "to": "[浦東中學]"
+        },
+        {
+          "from": "[莊澤宣, 庄泽宣, Chai-Hsuan Chuang, Zhuang Zexuan]",
+          "to": "[Chai-Hsuan Chuang, Zhuang Zexuan, 莊澤宣]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0032",
+      "edits": [
+        {
+          "from": "[清華大學, 清华大学, Tsinghua University]",
+          "to": "[Tsinghua University, 清華大學]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0033",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        },
+        {
+          "from": "[清華大學, 清华大学, Tsinghua University]",
+          "to": "[Tsinghua University, 清華大學]"
+        },
+        {
+          "from": "[北京, Beijing]",
+          "to": "[Beijing, 北京]"
+        },
+        {
+          "from": "[黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]",
+          "to": "[Chin-Wu Huang, Huang Jingwu, 黃競武]"
+        },
+        {
+          "from": "[莊澤宣, 庄泽宣, Chai-Hsuan Chuang, Zhuang Zexuan]",
+          "to": "[Chai-Hsuan Chuang, Zhuang Zexuan, 莊澤宣]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0034",
+      "edits": [
+        {
+          "from": "[莊澤宣, 庄泽宣, Chai-Hsuan Chuang, Zhuang Zexuan]",
+          "to": "[Chai-Hsuan Chuang, Zhuang Zexuan, 莊澤宣]"
+        },
+        {
+          "from": "[清華大學, 清华大学, Tsinghua University]",
+          "to": "[Tsinghua University, 清華大學]"
+        },
+        {
+          "from": "[北京, Beijing]",
+          "to": "[Beijing, 北京]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0035",
+      "edits": [
+        {
+          "from": "[黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]",
+          "to": "[Chin-Wu Huang, Huang Jingwu, 黃競武]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0036",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr.",
+          "count": 2
+        },
+        {
+          "from": "Mrs. [Mistress]",
+          "to": "Mrs."
+        },
+        {
+          "from": "[黃競武, 黄竞武, Huang Jingwu]",
+          "to": "[Huang Jingwu, 黃競武]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0037",
+      "edits": [
+        {
+          "from": "[清華大學, 清华大学, Tsinghua University]",
+          "to": "[Tsinghua University, 清華大學]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0038",
+      "edits": [
+        {
+          "from": "[莊澤宣, 庄泽宣, Chai-Hsuan Chuang, Zhuang Zexuan]",
+          "to": "[Chai-Hsuan Chuang, Zhuang Zexuan, 莊澤宣]"
+        },
+        {
+          "from": "[清華大學, 清华大学, Tsinghua University]",
+          "to": "[Tsinghua University, 清華大學]"
+        },
+        {
+          "from": "[北京, Beijing]",
+          "to": "[Beijing, 北京]"
+        },
+        {
+          "from": "[黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]",
+          "to": "[Chin-Wu Huang, Huang Jingwu, 黃競武]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0041",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr.",
+          "count": 2
+        },
+        {
+          "from": "[黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]",
+          "to": "[Chin-Wu Huang, Huang Jingwu, 黃競武]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0042",
+      "edits": [
+        {
+          "from": "[清華大學, 清华大学, Tsinghua University]",
+          "to": "[Tsinghua University, 清華大學]"
+        },
+        {
+          "from": "[高蔭棠, 高荫棠, Yin Tang Kao, Gao Yintang]",
+          "to": "[Yin Tang Kao, Gao Yintang, 高蔭棠]"
+        },
+        {
+          "from": "[張明昕, 张明昕, Zhang Mingxin]",
+          "to": "[Zhang Mingxin, 張明昕]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0043",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr.",
+          "count": 2
+        },
+        {
+          "from": "[清華大學, 清华大学, Tsinghua University]",
+          "to": "[Tsinghua University, 清華大學]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0044",
+      "edits": [
+        {
+          "from": "[清華大學, 清华大学, Tsinghua University]",
+          "to": "[Tsinghua University, 清華大學]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0045",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        },
+        {
+          "from": "[黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]",
+          "to": "[Chin-Wu Huang, Huang Jingwu, 黃競武]"
+        },
+        {
+          "from": "[清華大學, 清华大学, Tsinghua University]",
+          "to": "[Tsinghua University, 清華大學]"
+        },
+        {
+          "from": "[高蔭棠, 高荫棠, Yin Tang Kao, Gao Yintang]",
+          "to": "[Yin Tang Kao, Gao Yintang, 高蔭棠]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0046",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "Mrs. [Mistress]",
+          "to": "Mrs."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0047",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "[張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]",
+          "to": "[Chang Hsin-hai, Zhang Xinhai, 張歆海]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0048",
+      "edits": [
+        {
+          "from": "[張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]",
+          "to": "[Chang Hsin-hai, Zhang Xinhai, 張歆海]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0049",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        },
+        {
+          "from": "[張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]",
+          "to": "[Chang Hsin-hai, Zhang Xinhai, 張歆海]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0051",
+      "edits": [
+        {
+          "from": "[張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]",
+          "to": "[Chang Hsin-hai, Zhang Xinhai, 張歆海]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0052",
+      "edits": [
+        {
+          "from": "[張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]",
+          "to": "[Chang Hsin-hai, Zhang Xinhai, 張歆海]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0053",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr.",
+          "count": 2
+        },
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "[張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]",
+          "to": "[Chang Hsin-hai, Zhang Xinhai, 張歆海]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0054",
+      "edits": [
+        {
+          "from": "[張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]",
+          "to": "[Chang Hsin-hai, Zhang Xinhai, 張歆海]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0055",
+      "edits": [
+        {
+          "from": "[張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]",
+          "to": "[Chang Hsin-hai, Zhang Xinhai, 張歆海]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0056",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        },
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "[張歆海, 张歆海, Chang Hsin-hai, Zhang Xinhai]",
+          "to": "[Chang Hsin-hai, Zhang Xinhai, 張歆海]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0060",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        },
+        {
+          "from": "[黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]",
+          "to": "[Chin-Wu Huang, Huang Jingwu, 黃競武]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0061",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        },
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "Mrs. [Missus]",
+          "to": "Mrs."
+        },
+        {
+          "from": "[黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]",
+          "to": "[Chin-Wu Huang, Huang Jingwu, 黃競武]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0062",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr.",
+          "count": 2
+        },
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "[黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]",
+          "to": "[Chin-Wu Huang, Huang Jingwu, 黃競武]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0063",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "[黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]",
+          "to": "[Chin-Wu Huang, Huang Jingwu, 黃競武]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0064",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "[黃競武, 黄竞武, Chin-Wu Huang, Huang Jingwu]",
+          "to": "[Chin-Wu Huang, Huang Jingwu, 黃競武]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0065",
+      "edits": [
+        {
+          "from": "Mrs. [Missus]",
+          "to": "Mrs."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0067",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        },
+        {
+          "from": "Mrs. [Missus]",
+          "to": "Mrs."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0068",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0070",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0071",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0072",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0073a",
+      "edits": [
+        {
+          "from": "Prof. [Professor]",
+          "to": "Prof."
+        },
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0073c",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0073d",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0073e",
+      "edits": [
+        {
+          "from": "PROF. [Professor]",
+          "to": "PROF."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0074",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        },
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0079",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr.",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0080",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0082",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0083",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0084",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr.",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0085",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0089",
+      "edits": [
+        {
+          "from": "[臺灣, 台湾]",
+          "to": "[臺灣]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0092",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0094",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        },
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0096",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0097",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0098",
+      "edits": [
+        {
+          "from": "[臺灣, 台湾, Taiwan]",
+          "to": "[Taiwan, 臺灣]"
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0100",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0103",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0105",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr.",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "itemId": "AAMU-0106",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0694",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0698",
+      "edits": [
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr.",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0699",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        },
+        {
+          "from": "Dr. [Doctor]",
+          "to": "Dr."
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0711",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0713",
+      "edits": [
+        {
+          "from": "Mr. [Mister]",
+          "to": "Mr."
+        }
+      ]
+    }
+  ]
+}
