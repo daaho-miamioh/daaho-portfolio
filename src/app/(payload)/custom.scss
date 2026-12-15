@@ -14,3 +14,78 @@
     height: 24px;
   }
 }
+
+// The transcript field's Underline and Strike out buttons and its preview (components/FormatButtons).
+// Its "[underlined: " and "]" markers stay in the preview's text, out of sight, as on the site.
+.fmt-marker {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.format-buttons-admin {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+
+  button {
+    cursor: pointer;
+    padding: 0.25rem 0.7rem;
+    font: inherit;
+    color: var(--theme-elevation-800);
+    background: var(--theme-elevation-50);
+    border: 1px solid var(--theme-elevation-250);
+    border-radius: var(--style-radius-s, 4px);
+  }
+
+  button:hover:not(:disabled) {
+    border-color: var(--theme-elevation-500);
+  }
+
+  button:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+}
+
+.format-buttons-hint {
+  color: var(--theme-elevation-600);
+  flex: 1 1 18rem;
+}
+
+.format-buttons-admin .format-buttons-problem {
+  flex-basis: 100%;
+  color: var(--theme-error-500);
+}
+
+.format-preview-admin {
+  margin-top: 0.75rem;
+
+  summary {
+    cursor: pointer;
+    color: var(--theme-elevation-600);
+  }
+
+  .format-preview-text {
+    margin-top: 0.5rem;
+    max-height: 24rem;
+    overflow: auto;
+    white-space: pre-wrap;
+    font-family: var(--font-mono, monospace);
+    font-size: 0.85rem;
+    line-height: 1.7;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--theme-elevation-150);
+    border-radius: var(--style-radius-s, 4px);
+    overflow-wrap: anywhere;
+  }
+}

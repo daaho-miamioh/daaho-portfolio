@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation'
 
 import { FORMATS, PERSON_ROLES, RECORDING_FORMATS } from '@/collections/Items'
 import { AnnotatedTranscript } from '@/components/AnnotatedTranscript'
+import { FormattedText } from '@/components/FormattedText'
 import { SuggestAnnotation } from '@/components/SuggestAnnotation'
 import { TranscriptEditor } from '@/components/TranscriptEditor'
 import { TranscriptView } from '@/components/TranscriptView'
@@ -578,7 +579,7 @@ export default async function ItemPage({ params }: Params) {
               <div className="transcript-col" id="translation">
                 <h3 className="col-label">English translation</h3>
                 <div className="transcript-body translation-body" lang="en">
-                  {translation.text}
+                  <FormattedText text={translation.text ?? ''} />
                 </div>
                 {translation.note && (
                   <p className="translation-note">

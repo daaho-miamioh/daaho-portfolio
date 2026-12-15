@@ -188,7 +188,7 @@ export interface Item {
       }[]
     | null;
   /**
-   * Follows the DAAHO Transcription Policy: [page N] markers, original spelling with [corrections], [illegible], [struck: ...].
+   * Follows the DAAHO Transcription Policy: [page N] markers, original spelling with [corrections], [illegible], [struck: ...] and [underlined: ...]. The buttons write the last two; the site shows them as real strikethrough and underline.
    */
   transcript?: string | null;
   translation?: {

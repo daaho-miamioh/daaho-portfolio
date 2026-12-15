@@ -3,6 +3,8 @@
 import { useRouter } from 'next/navigation'
 import { useState } from 'react'
 
+import { FormatButtons, FormatPreview } from '@/components/FormatButtons'
+
 type Role = 'admin' | 'editor' | 'contributor'
 
 /**
@@ -111,7 +113,9 @@ export function TranscriptEditor({
           <label htmlFor="transcript-editor-text" className="visually-hidden">
             Transcript
           </label>
+          <FormatButtons targetId="transcript-editor-text" disabled={busy} />
           <textarea id="transcript-editor-text" value={text} onChange={(e) => setText(e.target.value)} rows={18} spellCheck={false} />
+          <FormatPreview text={text} />
           {!checked && (
             <label className="transcript-editor-check">
               <input type="checkbox" checked={markChecked} onChange={(e) => setMarkChecked(e.target.checked)} /> I checked the whole
