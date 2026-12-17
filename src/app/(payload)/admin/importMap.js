@@ -1,6 +1,7 @@
 import { TranscriptFormatPreview as TranscriptFormatPreview_9c34fed852a4e584a15b309fe1115fc3 } from '../../../components/admin/TranscriptFormatting'
 import { TranscriptFormatButtons as TranscriptFormatButtons_9c34fed852a4e584a15b309fe1115fc3 } from '../../../components/admin/TranscriptFormatting'
 import { TranscriptAnnotator as TranscriptAnnotator_3314b02050bc36dba2b8094a52a02710 } from '../../../components/admin/TranscriptAnnotator'
+import { ReviewStatusCell as ReviewStatusCell_a795e9aa20cfa03cdf9f36722fb3252b } from '../../../components/admin/ReviewStatusCell'
 import { RscEntryLexicalCell as RscEntryLexicalCell_44fe37237e0ebf4470c9990d8cb7b07e } from '@payloadcms/richtext-lexical/rsc'
 import { RscEntryLexicalField as RscEntryLexicalField_44fe37237e0ebf4470c9990d8cb7b07e } from '@payloadcms/richtext-lexical/rsc'
 import { LexicalDiffComponent as LexicalDiffComponent_44fe37237e0ebf4470c9990d8cb7b07e } from '@payloadcms/richtext-lexical/rsc'
@@ -43,6 +44,7 @@ export const importMap = {
   "/components/admin/TranscriptFormatting#TranscriptFormatPreview": TranscriptFormatPreview_9c34fed852a4e584a15b309fe1115fc3,
   "/components/admin/TranscriptFormatting#TranscriptFormatButtons": TranscriptFormatButtons_9c34fed852a4e584a15b309fe1115fc3,
   "/components/admin/TranscriptAnnotator#TranscriptAnnotator": TranscriptAnnotator_3314b02050bc36dba2b8094a52a02710,
+  "/components/admin/ReviewStatusCell#ReviewStatusCell": ReviewStatusCell_a795e9aa20cfa03cdf9f36722fb3252b,
   "@payloadcms/richtext-lexical/rsc#RscEntryLexicalCell": RscEntryLexicalCell_44fe37237e0ebf4470c9990d8cb7b07e,
   "@payloadcms/richtext-lexical/rsc#RscEntryLexicalField": RscEntryLexicalField_44fe37237e0ebf4470c9990d8cb7b07e,
   "@payloadcms/richtext-lexical/rsc#LexicalDiffComponent": LexicalDiffComponent_44fe37237e0ebf4470c9990d8cb7b07e,

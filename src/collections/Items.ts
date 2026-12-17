@@ -345,7 +345,11 @@ export const Items: CollectionConfig = {
           name: 'status',
           type: 'select',
           defaultValue: 'ai_generated',
-          admin: { readOnly: true, description: 'Follows the checks above.' },
+          admin: {
+            readOnly: true,
+            description: 'Follows the checks above.',
+            components: { Cell: '/components/admin/ReviewStatusCell#ReviewStatusCell' },
+          },
           options: [
             { label: 'AI-generated, not reviewed', value: 'ai_generated' },
             { label: 'In review', value: 'in_review' },
