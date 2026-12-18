@@ -1,0 +1,629 @@
+{
+  "madeAt": "2026-12-18T00:00:00.000Z",
+  "items": [
+    {
+      "itemId": "JACL-1984",
+      "source": "Transcriber's notes, places to check against the scan or the paper (Claude, 2026-12-17; pipeline docs/source/jacl_2026-12-17)",
+      "marks": [
+        {
+          "kind": "illegible marking",
+          "note": "Transcriber's note: library call number, read from a 250 dpi rendering; the July 2015 issue carries the same mark. Confirm the faint 89 and 6.",
+          "quote": "f 305.8956073 J36",
+          "start": 95,
+          "prefix": "n Citizens League\n[handwritten] ",
+          "suffix": "\n\n[underlined: 1983 CINCINNATI-D",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: the PDF's letters look damaged here, but its text layer and the context agree on this reading. Glance at the scan.",
+          "quote": "issued",
+          "start": 795,
+          "prefix": " and the president. The report, ",
+          "suffix": " by the commission was a strong ",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: printed run together (\"notbe\") in the PDF; its text layer has \"not be\".",
+          "quote": "not be",
+          "start": 1050,
+          "prefix": " on the agenda, it likely would ",
+          "suffix": " vetoed.\n\nAnother special guest ",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: one hyphen here, two in the other lines; the B has a stray stroke that may hide a second hyphen.",
+          "quote": "Vidourek -Board member",
+          "start": 2037,
+          "prefix": "Fukumura -- Board member\nJackie ",
+          "suffix": "\nJoseph Cloyd -- Board member\n\n[",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: the underline is only partly visible; the whole heading is marked underlined.",
+          "quote": "A MESSAGE FROM 1984 JACL CINCINNATI CHAPTER PRESIDENT",
+          "start": 2549,
+          "prefix": "e Board.\n\n[page 2]\n[underlined: ",
+          "suffix": "]\n\nAkemashite, omedeto gozaimasu",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: the PDF draws this word garbled (its text layer reads \"chai1erson\"). Check the letters; an overstrike in the original is possible.",
+          "quote": "chairperson",
+          "start": 3700,
+          "prefix": "Frances Tojo, our local Redress ",
+          "suffix": ", can answer any questions you m",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: a short bar under the y may be an underline in the original. Not marked.",
+          "quote": "very",
+          "start": 4446,
+          "prefix": "ater success at IFF -- We had a ",
+          "suffix": " successful 1983 International F",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "illegible marking",
+          "note": "Transcriber's note: signature above the typed name Charles D. Le Croix. It looks like \"Charles D LeCroix\", but only with help from the typed name, so it is left [illegible].",
+          "quote": "[illegible]",
+          "start": 5893,
+          "prefix": "o it.\n\nSincerely,\n[handwritten] ",
+          "suffix": "\nCharles D. Le Croix\nPresident\n\n",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: read as the original's misspelling (not explained by the clipped type); correction added. Check the letters.",
+          "quote": "Caligraphy",
+          "start": 6372,
+          "prefix": "ain very popular as well as the ",
+          "suffix": " [Calligraphy] Booth staffed by ",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: the PDF's letters look damaged here, but its text layer and the context agree on this reading. Glance at the scan.",
+          "quote": "$2000",
+          "start": 6688,
+          "prefix": "receipts from IFF totaled about ",
+          "suffix": ".\n\nLooking back, it is amazing t",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: comma restored. In this passage the PDF cut off the bottom of the type, so commas look like periods. Check comma or period on the scan.",
+          "quote": "home,",
+          "start": 6808,
+          "prefix": "suko LeCroix's idea for a rural ",
+          "suffix": " circa 1850, for the Culture Boo",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: the PDF's letters look damaged here, but its text layer and the context agree on this reading. Glance at the scan.",
+          "quote": "1850",
+          "start": 6820,
+          "prefix": "'s idea for a rural home, circa ",
+          "suffix": ", for the Culture Booth seemed o",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: a plural written with an apostrophe; a family name, so no correction added.",
+          "quote": "LeCroix's",
+          "start": 6935,
+          "prefix": "except for the furnishings. The ",
+          "suffix": " had many furnishings in Japan a",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: read as the original's misspelling (not explained by the clipped type); correction added. Check the letters.",
+          "quote": "perfecture",
+          "start": 7468,
+          "prefix": "monstration and soup from Akita ",
+          "suffix": " [prefecture]), Emiko Namiki (te",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: comma restored. In this passage the PDF cut off the bottom of the type, so commas look like periods. Check comma or period on the scan.",
+          "quote": "Taeko,",
+          "start": 7654,
+          "prefix": "ames). The Flag Ceremony was by ",
+          "suffix": " Aoy and Ryu Tomita. Excellent s",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: comma restored. In this passage the PDF cut off the bottom of the type, so commas look like periods. Check comma or period on the scan.",
+          "quote": "Okura,",
+          "start": 7861,
+          "prefix": "asao Sugiyama, Shelly and Benny ",
+          "suffix": " the Ibarras and Leslie Fugikama",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: the page prints Fugikama; the rest of the newsletter spells the family Fugikawa (45+ times), so the correction is added. Confirm the printed letters.",
+          "quote": "Fugikama [Fugikawa]",
+          "start": 7891,
+          "prefix": "y Okura, the Ibarras and Leslie ",
+          "suffix": " for work on the Merchandise Boo",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: comma restored. In this passage the PDF cut off the bottom of the type, so commas look like periods. Check comma or period on the scan.",
+          "quote": "Gordon Yoshikawa, Gen.",
+          "start": 8071,
+          "prefix": "ssions, please let us know.\n\n-- ",
+          "suffix": " [General] Chair.\n-- Shiro Tanak",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: comma restored. In this passage the PDF cut off the bottom of the type, so commas look like periods. Check comma or period on the scan.",
+          "quote": "Shiro Tanaka, 1983 Pres.",
+          "start": 8114,
+          "prefix": "ikawa, Gen. [General] Chair.\n-- ",
+          "suffix": " [President]\n\n*Chairpersons\n\n[un",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: name not found elsewhere in the newsletter or online; kept as printed. Check the letters.",
+          "quote": "Collopy",
+          "start": 8233,
+          "prefix": " Berkshire\nChigusa Yachi\nDaniel ",
+          "suffix": "\nMio Donley\nKoyama Family\nCharle",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: name not found elsewhere in the newsletter or online; kept as printed. Check the letters.",
+          "quote": "Schliesman",
+          "start": 8892,
+          "prefix": "une Saylor\nDavid & [and] Haruko ",
+          "suffix": "\nPaul Rust\nKikue Sherry\nJudy Suz",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: the same volunteer is printed Wilkinson on p. 3 and Wilkerson on p. 4; neither is found elsewhere. Both kept as printed.",
+          "quote": "Wilkinson",
+          "start": 9205,
+          "prefix": " [and] Marnelle Watanabe\nMaxine ",
+          "suffix": "\nCathy Yoshikawa\n\n--continued\n\n[",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: name not verified elsewhere; kept as printed. Check the letters.",
+          "quote": "Dostie",
+          "start": 9480,
+          "prefix": "\nBetty Ann Breyer\nMike Chow\nAnn ",
+          "suffix": "\nLynn Egan\nGinny Fisher\nMike Fre",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: printed Ginny here and Jinny on p. 5; the newsletter has \"Jinny Fisher\" 25 times and \"Ginny Fisher\" 3 times. Kept as printed.",
+          "quote": "Ginny Fisher",
+          "start": 9497,
+          "prefix": "\nMike Chow\nAnn Dostie\nLynn Egan\n",
+          "suffix": "\nMike Frey\nConnie Glasmeier\nRobe",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: name not verified elsewhere; kept as printed. Check the letters.",
+          "quote": "Kadooka",
+          "start": 9598,
+          "prefix": "ica & [and] Karen Ibarra\nRamona ",
+          "suffix": "\nMarilyn Keels\nDoreen Longbottom",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: the same volunteer is printed Wilkinson on p. 3 and Wilkerson on p. 4; neither is found elsewhere. Both kept as printed.",
+          "quote": "Wilkerson",
+          "start": 9918,
+          "prefix": " Watanabe\nLaura Watanabe\nMaxine ",
+          "suffix": "\nMarvin, Chad, & [and] Nicolle Y",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: name not verified elsewhere; kept as printed. Check the letters.",
+          "quote": "Nicolle",
+          "start": 9950,
+          "prefix": "Wilkerson\nMarvin, Chad, & [and] ",
+          "suffix": " Yoshikawa\n\n[underlined: TOMO NO",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: comma restored. In this passage the PDF cut off the bottom of the type, so commas look like periods. Check comma or period on the scan.",
+          "quote": "Kikue Sherry, 1983 President",
+          "start": 10329,
+          "prefix": " with you. Again, many thanks.\n\n",
+          "suffix": ", Tomo no Kai\n\n[underlined: CINC",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: JACL national conventions were biennial; kept as printed.",
+          "quote": "biannual",
+          "start": 10840,
+          "prefix": "e the national convention.\n\nThe ",
+          "suffix": " convention will be held in Augu",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: the PDF's letters look damaged here, but its text layer and the context agree on this reading. Glance at the scan.",
+          "quote": "graciously",
+          "start": 10989,
+          "prefix": "ograms. Benny and Jo Okura have ",
+          "suffix": " offered to open their home for ",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: a letter-width gap where the second e should be: a letter lost in the PDF, or a light keystroke in the original.",
+          "quote": "cer monial [ceremonial]",
+          "start": 13222,
+          "prefix": "interest in folklore, music and ",
+          "suffix": " dance.\n\nThe body was not neglec",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: name not verified elsewhere; kept as printed. Check the letters.",
+          "quote": "Von Loewenfeldt",
+          "start": 14033,
+          "prefix": "ton, In. [Indiana], and Charles ",
+          "suffix": " Inc. [Incorporated], San Franci",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: no apostrophe on the page; kept as printed.",
+          "quote": "teachers materials",
+          "start": 14384,
+          "prefix": "from Gordon Yoshikawa. Bags for ",
+          "suffix": " were courtesy of AMKO Plastics ",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: \"Fischer\" occurs nowhere else in the newsletter, \"Fisher\" 25+ times, so the correction is added.",
+          "quote": "Fischer [Fisher]",
+          "start": 14616,
+          "prefix": "orkshop's success include Jinny ",
+          "suffix": ", Judy Ibarra, Tak Kariya, Kimiy",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: the e is clearly printed. Same person and phone number as \"Judy Ibarra\" in the next column (Ibarra 54 times in the newsletter).",
+          "quote": "Iberra [Ibarra]",
+          "start": 14932,
+          "prefix": "udy. For information, call Judy ",
+          "suffix": ", 922-4228 as soon as possible. ",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: name not verified elsewhere; kept as printed. Check the letters.",
+          "quote": "Hannaford",
+          "start": 15088,
+          "prefix": "e scholarships: The Rev. Howard ",
+          "suffix": " Memorial Scholarship, the Rufus",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: comma restored. In this passage the PDF cut off the bottom of the type, so commas look like periods. Check comma or period on the scan. The digits are clipped too; the text layer and the other listings agree on 922-4228.",
+          "quote": "Call Judy Ibarra, 922-4228.",
+          "start": 15259,
+          "prefix": "or medicine). All are for $200. ",
+          "suffix": "\n\n[underlined: LANGUAGE BANK]\n\nT",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: the PDF's letters look damaged here, but its text layer and the context agree on this reading. Glance at the scan.",
+          "quote": "721-7668",
+          "start": 15542,
+          "prefix": "ti. If you are interested, call ",
+          "suffix": ". Travelers Aid will compensate ",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: the underline stops at the S; the dots are not underlined.",
+          "quote": "[underlined: OUR SYMPATHIES]...",
+          "start": 16508,
+          "prefix": "rs to follow his kind example.\n\n",
+          "suffix": "\n\nTo the family of Walter FUTAMA",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: the semicolon is printed (probably a typo for a comma). Kept.",
+          "quote": "3 week; or 4 week",
+          "start": 17542,
+          "prefix": "ber 1. You may choose a 2 week, ",
+          "suffix": " option. A 3 or 4-day tour to Ho",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: kept as printed (in a word list).",
+          "quote": "mongerer",
+          "start": 18157,
+          "prefix": "vagabond, drifter, hobo, tramp, ",
+          "suffix": ". Our Board has concented [conse",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: printed 20510, the Senate ZIP code (House offices used 20515). Kept as printed.",
+          "quote": "20510",
+          "start": 20459,
+          "prefix": "se Office Bld.\nWashington, D.C. ",
+          "suffix": "\n\nRep. Willis Gradison (2nd)\n231",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: printed 20510, the Senate ZIP code (House offices used 20515). Kept as printed.",
+          "quote": "20510",
+          "start": 20541,
+          "prefix": "se Office Bld.\nWashington, D.C. ",
+          "suffix": "\n\nRep. William Kindness (8th)*\n2",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: printed 20510, the Senate ZIP code (House offices used 20515). Kept as printed.",
+          "quote": "20510",
+          "start": 20625,
+          "prefix": "se Office Bld.\nWashington, D.C. ",
+          "suffix": "\n\n*on House Juducuary [Judiciary",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: split at a line end (\"sub- / committee\") and joined; it may have been typed sub-committee. The left column prints \"Subcommittee\".",
+          "quote": "subcommittee",
+          "start": 20664,
+          "prefix": "*on House Juducuary [Judiciary] ",
+          "suffix": "\n\nOther legislator's [legislator",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: the underline is only partly visible; the whole heading is marked underlined.",
+          "quote": "DEAR JACL MEMBERS",
+          "start": 21095,
+          "prefix": "wa, Fred Morioka.\n\n[underlined: ",
+          "suffix": "]:\n\nI am honored to have this op",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: the p. 8 mailing panel (return address printed sideways, postal permit upside down) is transcribed from the image, as the PDF text there is garbage. If house style treats it like letterhead, both blocks can be dropped.",
+          "quote": "Japaneese [Japanese] American Citizens League",
+          "start": 21663,
+          "prefix": "AINS OF RICE\nCincinnati Chapter\n",
+          "suffix": "\n10939 Conestoga Ct. [Court] Cin",
+          "source": "transcriber-notes"
+        }
+      ]
+    },
+    {
+      "itemId": "JACL-2015",
+      "source": "Transcriber's notes, places to check against the scan or the paper (Claude, 2026-12-17; pipeline docs/source/jacl_2026-12-17)",
+      "marks": [
+        {
+          "kind": "illegible marking",
+          "note": "Transcriber's note: library call number. A heavy dot at the foot of the 8 may be a decimal point (305.8956073 is the Dewey number for Japanese Americans, and the 1984 issue has the point). Transcribed without it.",
+          "quote": "f 3058956073 J36",
+          "start": 23,
+          "prefix": "[page 1]\n[handwritten] ",
+          "suffix": "\n\nTHE GRAINS OF RICE\n\nCincinnati",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "illegible marking",
+          "note": "Transcriber's note: the emblem's year: only \"…29\" is legible (the JACL emblem reads 1929).",
+          "quote": "[illegible]",
+          "start": 172,
+          "prefix": "rican Citizens League] NATIONAL ",
+          "suffix": " SECURITY THROUGH UNITY\n\nJuly 20",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: only the PDF's redrawn letters survive here; the spelling matches the coalition statement AsAmNews printed on 2015-06-25.",
+          "quote": "Hyunjin Kim [Lee]",
+          "start": 378,
+          "prefix": " Chinese Chamber of Commerce]), ",
+          "suffix": " (CKAA [Cincinnati Korean Americ",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: only the PDF's redrawn letters survive here; the spelling matches the coalition statement AsAmNews printed on 2015-06-25.",
+          "quote": "Luisa [Louisa]",
+          "start": 676,
+          "prefix": "(back row) Raymond Luk (GCCCC), ",
+          "suffix": " Luk GCCCC), Yen Hsieh (ACA [Asi",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: only the PDF's redrawn letters survive here; the spelling matches the coalition statement AsAmNews printed on 2015-06-25.",
+          "quote": "Villareal",
+          "start": 753,
+          "prefix": "ian Community Alliance]), Vicky ",
+          "suffix": " (NFFAA-KY [National Federation ",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: printed Besty; \"Betsy Sato\" 133 times in the newsletter.",
+          "quote": "Besty [Betsy]",
+          "start": 841,
+          "prefix": "rican Association - Kentucky]), ",
+          "suffix": " Sato (JACL), Shiro Tanaka (JACL",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: a backslash is drawn after \"KY)\". It may be a typo or a speck the OCR turned into a character.",
+          "quote": "KY)\\",
+          "start": 1249,
+          "prefix": "Filipino American Association – ",
+          "suffix": "\n(UC) University of Cincinnati\n\n",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: the PDF text layer says Toshia; the printed letters and another issue (Part 2, p. 476) say Toshio.",
+          "quote": "Toshio Kato",
+          "start": 5534,
+          "prefix": "bruary 27, 2015 in Fremont, CA.\n",
+          "suffix": " born January 24, 1927 in Broder",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: the markers before the four class topics are printed as the letter o; they may have been hollow bullets. Kept as o.",
+          "quote": "o creating accounts",
+          "start": 6534,
+          "prefix": "Central Park, Mason, OH 45040.\n\n",
+          "suffix": "\no account security\no updating a",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: only the PDF's redrawn letters survive here; the spelling matches other issues of the newsletter. Glance at the letters.",
+          "quote": "Kagato",
+          "start": 8488,
+          "prefix": "rge Buyo\n\nI was born in 1900 in ",
+          "suffix": ", Japan, near Okayama City, and ",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: only the PDF's redrawn letters survive here; the spelling matches other issues of the newsletter. Glance at the letters.",
+          "quote": "Kojin",
+          "start": 9187,
+          "prefix": "e prospered, he started Okayama ",
+          "suffix": " (orphanage). The purpose or why",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: only the PDF's redrawn letters survive here; the spelling matches other issues of the newsletter. Glance at the letters.",
+          "quote": "Kiichiro",
+          "start": 10241,
+          "prefix": "the U.S. and then there was Mr. ",
+          "suffix": " Kanzaki.\n\nI did get the chance ",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: only the PDF's redrawn letters survive here; the spelling matches other issues of the newsletter. Glance at the letters.",
+          "quote": "Kansengakuin",
+          "start": 10988,
+          "prefix": "\n\nBeing a third-year student at ",
+          "suffix": " University, I had enough schola",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: only the PDF's redrawn letters survive here; the spelling matches other issues of the newsletter. Glance at the letters.",
+          "quote": "Poensing",
+          "start": 14692,
+          "prefix": "had decided to marry Nora Elsie ",
+          "suffix": ".\n\nSo that's how we got married.",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: check the printed digit. The book was first published in 1925; if the page prints 1935, it stays as printed.",
+          "quote": "1935",
+          "start": 21897,
+          "prefix": "ook was published in English in ",
+          "suffix": ", became a best seller and was t",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: only the PDF's redrawn letters survive here; the spelling matches the coalition statement AsAmNews printed on 2015-06-25.",
+          "quote": "Ratee Apana",
+          "start": 23869,
+          "prefix": "sociation of Greater Cincinnati\n",
+          "suffix": ", President\nPat Niskode, Preside",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: only the PDF's redrawn letters survive here; the spelling matches the coalition statement AsAmNews printed on 2015-06-25.",
+          "quote": "Pat Niskode",
+          "start": 23892,
+          "prefix": "ncinnati\nRatee Apana, President\n",
+          "suffix": ", President of India Sister City",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: reading order: this block (top right of p. 7) is placed after the whole statement list. The two uncaptioned photos at top left probably belong with it.",
+          "quote": "A Taste of Asia",
+          "start": 24704,
+          "prefix": "p\nBao Nguyen, Managing Partner\n\n",
+          "suffix": "\n\nACA (Asian Community Alliance)",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: only the PDF's redrawn letters survive here; the spelling matches other issues of the newsletter. Glance at the letters.",
+          "quote": "Gwenwyn",
+          "start": 24977,
+          "prefix": "e American Citizens League\n7761 ",
+          "suffix": " Drive\nCincinnati, OH 45236\n[und",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "other words",
+          "note": "Transcriber's note: the underline shows under \"www.\" and \".org\" only; its middle looks faded. Marked for the whole address.",
+          "quote": "[underlined: www.cincinnatijacl.org]",
+          "start": 25012,
+          "prefix": "nwyn Drive\nCincinnati, OH 45236\n",
+          "suffix": "\n\n(undersigned cont'd [continued",
+          "source": "transcriber-notes"
+        },
+        {
+          "kind": "names & capitalized words",
+          "note": "Transcriber's note: only the PDF's redrawn letters survive here; the spelling matches other issues of the newsletter. Glance at the letters.",
+          "quote": "Tessa Xuan",
+          "start": 25293,
+          "prefix": " Chapter\nMichael Kan, President\n",
+          "suffix": ", Board Member\nNational Federati",
+          "source": "transcriber-notes"
+        }
+      ]
+    }
+  ]
+}
