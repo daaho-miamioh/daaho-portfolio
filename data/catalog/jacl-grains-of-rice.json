@@ -1,0 +1,134 @@
+{
+  "about": "Two issues of The Grains of Rice (Cincinnati Chapter JACL newsletter) chosen by the chapter president, Kazuya Sato. Scans are rendered at 250 dpi from the Cincinnati Museum Center PDFs in data/ (gitignored). Transcripts are in the pipeline repo, docs/source/jacl_2026-12-17, with notes on every departure from the text layer. Import with MANIFEST=data/catalog/jacl-grains-of-rice.json pnpm import:manifest.",
+  "scansDir": "data/Grains of Rice JPG",
+  "set": {
+    "slug": "cincinnati-jacl-grains-of-rice",
+    "title": "The Grains of Rice: Cincinnati JACL newsletter",
+    "shortTitle": "Grains of Rice",
+    "kind": "Newsletters",
+    "color": "slate",
+    "order": 6,
+    "summary": "The newsletter of the Cincinnati Chapter of the Japanese American Citizens League, in issues chosen by the chapter.",
+    "holder": "Cincinnati Museum Center",
+    "url": null,
+    "status": "draft"
+  },
+  "items": [
+    {
+      "itemId": "JACL-1984",
+      "title": "The Grains of Rice, Cincinnati JACL newsletter, 1984",
+      "date": "1984",
+      "language": "English",
+      "format": "document",
+      "description": "The Cincinnati JACL chapter's newsletter reports its December 1983 installation dinner, where historian Roger Daniels spoke on redress and HR 4110, and the chapter's booths at the 1983 International Folk Festival. It also lists the 1984 board, argues for the redress bills, and gives a calendar through the Midwest District Council meeting the chapter hosted on May 4–6.",
+      "scans": [
+        {
+          "file": "JACL-1984_Page_1.jpg"
+        },
+        {
+          "file": "JACL-1984_Page_2.jpg"
+        },
+        {
+          "file": "JACL-1984_Page_3.jpg"
+        },
+        {
+          "file": "JACL-1984_Page_4.jpg"
+        },
+        {
+          "file": "JACL-1984_Page_5.jpg"
+        },
+        {
+          "file": "JACL-1984_Page_6.jpg"
+        },
+        {
+          "file": "JACL-1984_Page_7.jpg"
+        },
+        {
+          "file": "JACL-1984_Page_8.jpg"
+        }
+      ],
+      "transcriptFile": "../../../daaho-metadata-pipeline/docs/source/jacl_2026-12-17/grains-of-rice_1984_transcript.txt",
+      "ai": {
+        "model": "claude-opus-5-5",
+        "promptVersion": "loc15_v7"
+      },
+      "archival": {
+        "creator": "Japanese American Citizens League. Cincinnati Chapter",
+        "digitalCollection": "The Grains of Rice: Cincinnati JACL newsletter",
+        "type": "Text",
+        "extent": "8 pages",
+        "repository": "Cincinnati Museum Center",
+        "callNumber": "f 305.8956073 J36",
+        "series": "The Grains of Rice, scanned volume, Part 1, pp. 1–8"
+      },
+      "notes": "Transcribed on 2026-12-17 by Claude (Anthropic, claude-opus-5-5) from the Cincinnati Museum Center PDF, Part 1, pp. 1–8, to the project transcription rules (loc15_v7); not by the OpenAI pipeline. Checked against the PDF text layer and a Tesseract reading; names checked across the newsletter's own run (Fugikama [Fugikawa], Jinny Fischer [Fisher]). The PDF is Acrobat ClearScan, so a misreading can look printed; the notes in the pipeline repo (docs/source/jacl_2026-12-17) list what to check against the paper. The issue is undated; its contents put it between mid-January and late February 1984. Do not publish yet: Cincinnati Museum Center material whose rights are not recorded, and the title, date, summary and catalog fields are provisional until Kevin Eagles sends the metadata for this issue. It also prints private home addresses and phone numbers (pp. 4–6), which need a decision before publishing.",
+      "issues": [
+        "Undated: mid-January to late February 1984 by its contents (back-page calendar Feb 25 to May 4–6).",
+        "Private home addresses and phone numbers on pp. 4–6: redact before publishing?",
+        "Provisional metadata: replace with Kevin Eagles's record for this issue.",
+        "Rights not recorded."
+      ]
+    },
+    {
+      "itemId": "JACL-2015",
+      "title": "The Grains of Rice, Cincinnati JACL newsletter, July 2015",
+      "date": "2015-07",
+      "language": "English",
+      "format": "document",
+      "description": "This issue centers on the death of Cincinnati Police Officer Sonny Kim, with a photo of Asian American organizations at his June 26, 2015 funeral, Kazuya Sato's President's Column, and the coalition's joint statement in his support. It also reprints George Buyo's memoir \"The Eastward Move\" about his life in the Cincinnati area before World War II.",
+      "scans": [
+        {
+          "file": "JACL-2015_Page_1.jpg",
+          "label": "Part 2, p. 662"
+        },
+        {
+          "file": "JACL-2015_Page_2.jpg",
+          "label": "Part 2, p. 663"
+        },
+        {
+          "file": "JACL-2015_Page_3.jpg",
+          "label": "Part 2, p. 664"
+        },
+        {
+          "file": "JACL-2015_Page_4.jpg",
+          "label": "Part 2, p. 665"
+        },
+        {
+          "file": "JACL-2015_Page_5.jpg",
+          "label": "Part 2, p. 666"
+        },
+        {
+          "file": "JACL-2015_Page_6.jpg",
+          "label": "Part 2, p. 667"
+        },
+        {
+          "file": "JACL-2015_Page_7.jpg",
+          "label": "Part 2, p. 668"
+        },
+        {
+          "file": "JACL-2015_Page_8.jpg",
+          "label": "Part 2, p. 669"
+        }
+      ],
+      "transcriptFile": "../../../daaho-metadata-pipeline/docs/source/jacl_2026-12-17/grains-of-rice_2015_transcript.txt",
+      "ai": {
+        "model": "claude-opus-5-5",
+        "promptVersion": "loc15_v7"
+      },
+      "archival": {
+        "creator": "Japanese American Citizens League. Cincinnati Chapter",
+        "digitalCollection": "The Grains of Rice: Cincinnati JACL newsletter",
+        "type": "Text",
+        "extent": "8 pages",
+        "repository": "Cincinnati Museum Center",
+        "callNumber": "f 305.8956073 J36",
+        "series": "The Grains of Rice, scanned volume, Part 2, pp. 662–669"
+      },
+      "notes": "Transcribed on 2026-12-17 by Claude (Anthropic, claude-opus-5-5) from the Cincinnati Museum Center PDF, Part 2, pp. 662–669, to the project transcription rules (loc15_v7); not by the OpenAI pipeline. Checked against the PDF text layer and a Tesseract reading; Buyo's memoir checked against its first printing (1984) and the coalition signatories against the statement AsAmNews printed on 2015-06-25 (Hyunjin Kim [Lee], Luisa [Louisa] Luk, DeSilva [de Silva], Eastern [Eastman] Business College). The PDF is Acrobat ClearScan, so a misreading can look printed; the notes in the pipeline repo (docs/source/jacl_2026-12-17) list what to check. Do not publish yet: Cincinnati Museum Center material whose rights are not recorded, and the title, date, summary and catalog fields are provisional until Kevin Eagles sends the metadata for this issue.",
+      "issues": [
+        "Provisional metadata: replace with Kevin Eagles's record for this issue.",
+        "Rights not recorded."
+      ]
+    }
+  ]
+}

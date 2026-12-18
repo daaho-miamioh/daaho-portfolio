@@ -60,6 +60,18 @@
       "summary": "Cassette recordings from the Victor Wong collection, digitized from tape. The first is the Cincinnati Chinese Church's dedication of its new fellowship hall in 1992.",
       "holder": null,
       "url": null
+    },
+    {
+      "slug": "cincinnati-jacl-grains-of-rice",
+      "title": "The Grains of Rice: Cincinnati JACL newsletter",
+      "shortTitle": "Grains of Rice",
+      "kind": "Newsletters",
+      "color": "slate",
+      "prefix": "JACL-",
+      "order": 6,
+      "summary": "The newsletter of the Cincinnati Chapter of the Japanese American Citizens League, in issues chosen by the chapter.",
+      "holder": "Cincinnati Museum Center",
+      "url": null
     }
   ]
 }
