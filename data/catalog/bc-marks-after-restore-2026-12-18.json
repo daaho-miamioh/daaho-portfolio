@@ -1,0 +1,51 @@
+{
+  "madeAt": "2026-12-09T00:00:00.000Z",
+  "note": "Marks left after the BC corrections of 2026-12-18: places already corrected against the scan are removed; the two still open are re-anchored.",
+  "items": [
+    {
+      "itemId": "BC-0703",
+      "source": "Second AI reading by gpt-6.2-sol (transcript by gpt-5.6-terra); catalog record",
+      "marks": []
+    },
+    {
+      "itemId": "BC-0713",
+      "source": "Second AI reading by gpt-6.2-sol (transcript by gpt-5.6-terra); catalog record",
+      "marks": [
+        {
+          "kind": "illegible marking",
+          "note": "Second AI reading: “M. R. Seni Pramoj”",
+          "quote": "[illegible]",
+          "start": 737,
+          "prefix": "ours very truly,\n\n[handwritten] ",
+          "source": "second-reading",
+          "suffix": "\n\nM.R. Seni Pramoj\nMinister for "
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0716",
+      "source": "Second AI reading by gpt-6.2-sol (transcript by gpt-5.6-terra); catalog record",
+      "marks": []
+    },
+    {
+      "itemId": "BC-0718",
+      "source": "Second AI reading by gpt-6.2-sol (transcript by gpt-5.6-terra); catalog record",
+      "marks": [
+        {
+          "kind": "illegible marking",
+          "note": "The second AI reading has more after this: “⟨illegible⟩ MAR 4 PRESIDENT'S OFFICE MIAMI UNIVERSITY”",
+          "quote": "Director",
+          "start": 1511,
+          "prefix": "en] [illegible]\n\nC. V. Hibbard, ",
+          "source": "second-reading",
+          "suffix": "\n\n[stamp: PRESIDENT'S OFFICE MIA"
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0934",
+      "source": "Second AI reading by gpt-6.2-sol (transcript by gpt-5.6-terra); catalog record",
+      "marks": []
+    }
+  ]
+}

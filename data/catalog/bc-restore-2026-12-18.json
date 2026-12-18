@@ -1,0 +1,185 @@
+{
+  "checkedOn": "2026-12-18",
+  "staffNote": "Corrected on {date} against the scan, restoring what the April 2026 text (reviewed by Jinming Li) had right: {changes}. The earlier AI text is in Versions. It still needs one read-through against the scan before it is checked.",
+  "items": [
+    {
+      "itemId": "BC-0694",
+      "edits": [
+        {
+          "page": 1,
+          "from": "1928 Bush Street",
+          "to": "1828 Bush Street",
+          "why": "Scan: 1828 (April text 1826, also wrong)"
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0695",
+      "edits": [
+        {
+          "page": 1,
+          "from": "his record in the past and",
+          "to": "his record in the east and",
+          "why": "Scan: east (as in the April text)"
+        },
+        {
+          "page": 1,
+          "from": "the Master's degree",
+          "to": "the master's degree",
+          "why": "Scan: lowercase master's",
+          "count": 2
+        },
+        {
+          "page": 1,
+          "from": "degree at commencement time",
+          "to": "degree at Commencement time",
+          "why": "Scan: Commencement"
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0699",
+      "edits": [
+        {
+          "page": 1,
+          "from": "should like to see\n",
+          "to": "should like to do.\n",
+          "why": "Scan: \"like to do.\" (as in the April text)"
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0703",
+      "edits": [
+        {
+          "page": 1,
+          "from": "con-ducted",
+          "to": "conducted",
+          "why": "Line-break hyphen (policy: reflow)"
+        },
+        {
+          "page": 1,
+          "from": "But they appreciated and",
+          "to": "But they appreciate and",
+          "why": "Scan: appreciate (April text; second reading agrees)"
+        },
+        {
+          "page": 1,
+          "from": "all stu-dents everywhere",
+          "to": "all students everywhere",
+          "why": "Line-break hyphen (policy: reflow)"
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0710",
+      "edits": [
+        {
+          "page": 1,
+          "from": "[illegible] 59\nGloucester, Massachusetts",
+          "to": "Wonsonhurst 59\nGlouchster [Gloucester], Massachusetts",
+          "why": "Scan: Wonsonhurst (Jinming); Glouchster misspelled on the original"
+        },
+        {
+          "page": 1,
+          "from": "admit [illegible] to Miami",
+          "to": "admit Karoon Gengradomying to Miami",
+          "why": "Typed and legible (April text)"
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0711",
+      "edits": [
+        {
+          "page": 1,
+          "from": "1800 Kalorama Road",
+          "to": "2300 Kalorama Road",
+          "why": "Scan: 2300 (April text)"
+        },
+        {
+          "page": 1,
+          "from": "Commencement exercises that always characterize Miami",
+          "to": "Commencement atmosphere that always characterizes Miami",
+          "why": "Scan (April text)"
+        },
+        {
+          "page": 1,
+          "from": "commencement",
+          "to": "Commencement",
+          "why": "Scan: capitalized throughout",
+          "count": 5
+        },
+        {
+          "page": 1,
+          "from": "Naturally, I am greatly attracted by your suggestion that there is a genial minister from Thailand in Washington",
+          "to": "Naturally I am greatly attracted by your suggestion that there is again a minister from Thai in Washington",
+          "why": "Scan (April text): no comma; \"again\"; \"Thai\""
+        },
+        {
+          "page": 1,
+          "from": "invitation to the minister to deliver",
+          "to": "invitation to the Minister to deliver",
+          "why": "Scan: Minister"
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0713",
+      "edits": [
+        {
+          "page": 1,
+          "from": "[handwritten] [illegible] MAY 2 1942",
+          "to": "[stamp: RECEIVED MAR 2 1942 PRESIDENT'S OFFICE MIAMI UNIVERSITY]",
+          "why": "A received stamp, not handwriting; MAR"
+        },
+        {
+          "page": 1,
+          "from": "192/3485",
+          "to": "192/2485",
+          "why": "Scan: 2485 (April text; second reading agrees)"
+        },
+        {
+          "page": 1,
+          "from": "owing to the war,",
+          "to": "owing to the War,",
+          "why": "Scan: War"
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0716",
+      "edits": [
+        {
+          "page": 1,
+          "from": "the agent, through whom",
+          "to": "the agency through whom",
+          "why": "Scan: agency, typed over (April text; second reading agrees)"
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0718",
+      "edits": [
+        {
+          "page": 1,
+          "from": "the 4-C boys.”\n\n“I want",
+          "to": "the 4-C boys.\n\n“I want",
+          "why": "No closing quote on the original: the quotation runs on"
+        },
+        {
+          "page": 1,
+          "from": "our in-tention [intention] to",
+          "to": "our intention to",
+          "why": "Line-break hyphen (policy: reflow)"
+        },
+        {
+          "page": 1,
+          "from": "prefer-ential [preferential] treatment",
+          "to": "preferential treatment",
+          "why": "Line-break hyphen (policy: reflow)"
+        }
+      ]
+    }
+  ]
+}

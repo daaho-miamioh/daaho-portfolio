@@ -1,0 +1,17 @@
+{
+  "checkedOn": "2026-12-18",
+  "staffNote": "Transcript replaced on {date}. The AI text it replaces did not match the document (it read \"FOREIGN STUDENT\", \"NON QUOTA STUDENT\" and other lines that are not on the scan). The new text is the April 2026 text Jinming Li reviewed, with her corrections (Provisions; Rosa Choi; 18-254 Ton Am-Dong), the signature Ernest H. Hahne and the note \"Pres. Hahne\" read from the scan. Carol Anderson's middle initial (J. or L.) is left [illegible]. The earlier AI text is in Versions. It still needs one read-through against the scan before it is checked.",
+  "items": [
+    {
+      "itemId": "BC-0934",
+      "edits": [
+        {
+          "page": 1,
+          "from": "[page 1]\n[handwritten] [unclear]\n\nOFFER OF SCHOLARSHIP FOR FOREIGN STUDENT\n\nName of college offering scholarship -- Miami University\n\nAddress -- Oxford, Ohio\n\nNON QUOTA STUDENT\n\nName of college offering scholarship -- Miami University. Local group providing expenses -- Foreign Student Committee, Health facilities at University. Local group providing expenses -- Foreign Student Committee, Clothing and living expenses provided by Miami University and Wesley Foundation. Books and incidental college expenses paid by Foreign Student Committee. Tuition fee waived and boarding furnished -- Foreign Student Committee.\n\n[handwritten] [unclear]\nPRESIDENT OF COLLEGE OR UNIVERSITY\n\n[handwritten] [unclear]\nFOREIGN STUDENT ADVISER OR DIRECTOR\n\n[handwritten] [unclear]\nFOREIGN STUDENT",
+          "to": "[page 1]\n[handwritten] [underlined: Pres. Hahne]\n\nOFFER OF SCHOLARSHIP FOR KOREAN STUDENT\n\nName of college offering opportunity -- Miami University\n\nAddress -- Oxford, Ohio\n\nHOME OPPORTUNITY OFFERED\n\nRoom on campus in University housing.\nLocal group providing expense -- Foreign Student Committee.\nMeals provided at dormitory.\nLocal group providing meals -- Foreign Student Committee.\nClothing and living expense provided by Kappa Phi Sorority and Wesley Foundation.\nBooks and incidental college expenses paid by Foreign Student Committee.\nProvisions for vacation and holiday periods -- Foreign Student Committee.\n\nSTUDY OPPORTUNITY OFFERED\n\nScholarship offered to cover tuition.\nConditions of scholarship -- read and speak English.\nField of Study -- Arts and Science.\nOne year scholarship with possible renewal.\n\nStudent Selected -- Rosa Choi, 18-254 Ton Am-Dong, Seoul, Korea.\n\nWe certify that this foreign student will not displace an American student.\n\n[handwritten] Carol [illegible] Anderson\nPresident of sponsoring student organization\n\n[handwritten] Paul F. Erwin\nModerator of sponsoring student organization\n\n[handwritten] Ernest H. Hahne\nCollege President",
+          "why": "Live transcript was not this document"
+        }
+      ]
+    }
+  ]
+}
