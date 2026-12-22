@@ -1,0 +1,83 @@
+{
+  "about": "Jinming Li's April 2026 transcript check of the BC items, recorded on the site. Only items whose text is now the text she checked, with her corrections, are listed; BC-0692, 0697, 0698, 0708 and 0926 are not (a later AI run rewrote them).",
+  "note": "Transcript checked by Jinming Li in April 2026, offline, on that month's AI text (her notes: pipeline tests/fixtures/jinming_review_2026-04.json). Her corrections are in this text. What changed after her check (page markers and bracketed expansions, letterhead taken out, stamps, and the scan corrections of 2026-12-18 and 2026-12-19) was read against the scan by project staff with AI help. Recorded as checked on 2026-12-19.",
+  "items": [
+    {
+      "itemId": "BC-0694",
+      "checks": {
+        "transcriptChecked": true
+      },
+      "checkedBy": "Jinming Li"
+    },
+    {
+      "itemId": "BC-0695",
+      "checks": {
+        "transcriptChecked": true
+      },
+      "checkedBy": "Jinming Li"
+    },
+    {
+      "itemId": "BC-0696",
+      "checks": {
+        "transcriptChecked": true
+      },
+      "checkedBy": "Jinming Li"
+    },
+    {
+      "itemId": "BC-0699",
+      "checks": {
+        "transcriptChecked": true
+      },
+      "checkedBy": "Jinming Li"
+    },
+    {
+      "itemId": "BC-0703",
+      "checks": {
+        "transcriptChecked": true
+      },
+      "checkedBy": "Jinming Li"
+    },
+    {
+      "itemId": "BC-0710",
+      "checks": {
+        "transcriptChecked": true
+      },
+      "checkedBy": "Jinming Li"
+    },
+    {
+      "itemId": "BC-0711",
+      "checks": {
+        "transcriptChecked": true
+      },
+      "checkedBy": "Jinming Li"
+    },
+    {
+      "itemId": "BC-0713",
+      "checks": {
+        "transcriptChecked": true
+      },
+      "checkedBy": "Jinming Li"
+    },
+    {
+      "itemId": "BC-0716",
+      "checks": {
+        "transcriptChecked": true
+      },
+      "checkedBy": "Jinming Li"
+    },
+    {
+      "itemId": "BC-0718",
+      "checks": {
+        "transcriptChecked": true
+      },
+      "checkedBy": "Jinming Li"
+    },
+    {
+      "itemId": "BC-0934",
+      "checks": {
+        "transcriptChecked": true
+      },
+      "checkedBy": "Jinming Li"
+    }
+  ]
+}

@@ -37,6 +37,8 @@
     "import:contentdm:production": "cross-env NODE_ENV=production NODE_OPTIONS=--no-deprecation payload run src/scripts/import-contentdm.ts",
     "import:manifest": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/import-manifest.ts",
     "import:manifest:production": "cross-env NODE_ENV=production NODE_OPTIONS=--no-deprecation payload run src/scripts/import-manifest.ts",
+    "apply:checks": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/apply-checks.ts",
+    "apply:checks:production": "cross-env NODE_ENV=production NODE_OPTIONS=--no-deprecation payload run src/scripts/apply-checks.ts",
     "apply:holds": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/apply-holds.ts",
     "apply:holds:production": "cross-env NODE_ENV=production NODE_OPTIONS=--no-deprecation payload run src/scripts/apply-holds.ts",
     "import:sets": "cross-env NODE_OPTIONS=--no-deprecation payload run src/scripts/import-sets.ts",

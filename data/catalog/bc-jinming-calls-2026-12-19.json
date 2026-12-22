@@ -1,0 +1,28 @@
+{
+  "checkedOn": "2026-12-19",
+  "staffNote": "Corrected on {date} against the scan, so the text follows Jinming Li's April 2026 check: {changes}. The earlier text is in Versions.",
+  "items": [
+    {
+      "itemId": "BC-0710",
+      "edits": [
+        {
+          "page": 1,
+          "from": "Sunday evening, September 14, but",
+          "to": "Sunday evening, September [illegible], but",
+          "why": "Jinming Li (April 2026): the day cannot be read (\"September 1? [unclear]\"); the scan shows 1 and a typed-over blot. [illegible] per D-021"
+        }
+      ]
+    },
+    {
+      "itemId": "BC-0718",
+      "edits": [
+        {
+          "page": 1,
+          "from": "[stamp: PRESIDENT'S OFFICE MIAMI UNIVERSITY]",
+          "to": "[stamp: RECEIVED MAR 4 PRESIDENT'S OFFICE MIAMI UNIVERSITY]",
+          "why": "Scan: the received stamp reads RECEIVED MAR 4 above PRESIDENT'S OFFICE (the open check mark)"
+        }
+      ]
+    }
+  ]
+}
