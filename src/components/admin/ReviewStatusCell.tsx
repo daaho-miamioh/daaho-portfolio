@@ -1,36 +1,34 @@
 import { Pill } from '@payloadcms/ui'
 import type { DefaultServerCellComponentProps } from 'payload'
 
+import { AWAITING, CHECKING, checkingOf } from '@/lib/itemStatus'
+import type { CheckName } from '@/lib/publicView'
+
 /**
- * The Status cell in the Items list. "In review" alone read as "nobody has checked this" (PI, 2026-12-17),
- * though the transcript may well be checked; so the cell also names the parts a person has checked.
+ * The Checking cell in the Items list, in the site's one vocabulary (src/lib/itemStatus.ts): Not
+ * checked, Partly checked with the parts named, or Fully checked; and Waiting for approval while a
+ * contributor's edits wait for an editor. "In review" alone read as "nobody has checked this" (PI,
+ * 2026-12-17), so the checked parts are always named.
  */
-
-const PARTS = [
-  ['titleChecked', 'title and date'],
-  ['transcriptChecked', 'transcript'],
-  ['descriptionChecked', 'description'],
-  ['linksChecked', 'people, places, subjects'],
-] as const
-
-const LABELS: Record<string, string> = {
-  ai_generated: 'AI-generated, not reviewed',
-  in_review: 'In review',
-  reviewed: 'Reviewed',
-}
 
 const faint = { color: 'var(--theme-elevation-500)', fontSize: '0.85em', display: 'block', marginTop: 2 }
 
-export function ReviewStatusCell({ cellData, rowData }: DefaultServerCellComponentProps) {
-  const status = typeof cellData === 'string' ? cellData : 'ai_generated'
-  const review = (rowData?.review ?? {}) as Record<string, unknown>
-  const checked = PARTS.filter(([key]) => review[key] === true).map(([, label]) => label)
+export function ReviewStatusCell({ rowData }: DefaultServerCellComponentProps) {
+  const review = (rowData?.review ?? {}) as Partial<Record<CheckName, boolean>> & { awaitingApproval?: boolean }
+  const c = checkingOf(review)
   return (
     <span>
-      <Pill pillStyle={status === 'reviewed' ? 'success' : status === 'in_review' ? 'light' : 'warning'} size="small">
-        {LABELS[status] ?? status}
+      <Pill pillStyle={c.label === CHECKING.all ? 'success' : c.label === CHECKING.some ? 'light' : 'warning'} size="small">
+        {c.label === CHECKING.some ? `${c.label}, ${c.count} of ${c.total}` : c.label}
       </Pill>
-      {status === 'in_review' && checked.length > 0 && <span style={faint}>Checked: {checked.join(', ')}</span>}
+      {c.label === CHECKING.some && <span style={faint}>Checked: {c.checked.join(', ')}</span>}
+      {review.awaitingApproval && (
+        <span style={{ display: 'block', marginTop: 4 }}>
+          <Pill pillStyle="warning" size="small">
+            {AWAITING}
+          </Pill>
+        </span>
+      )}
     </span>
   )
 }

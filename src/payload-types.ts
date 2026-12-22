@@ -156,7 +156,7 @@ export interface UserAuthOperations {
   };
 }
 /**
- * Archival items. Imported from the metadata pipeline as drafts; published after review.
+ * Archival items. Two columns say where each stands: Public? (Not public, Public, or Public with newer edits not public yet) and Checking (Not checked, Partly checked, Fully checked). A public item shows the public only its checked parts. On hold keeps an item from being made public.
  *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "items".
@@ -278,6 +278,14 @@ export interface Item {
     url?: string | null;
   };
   /**
+   * Keeps the item from being made public, and says why. Clear it once the reason is resolved. If the item is already public, also choose Make not public.
+   */
+  hold?: ('rights' | 'consent' | 'scope' | 'other') | null;
+  /**
+   * Who decided, and what would lift it. Staff only.
+   */
+  holdNote?: string | null;
+  /**
    * Pipeline identifier, e.g. AAMU-0001.
    */
   itemId: string;
@@ -308,7 +316,7 @@ export interface Item {
      */
     byPeople?: ('title' | 'description' | 'transcript' | 'links')[] | null;
     /**
-     * Follows the checks above.
+     * Follows the four checks above: Not checked, Partly checked, Fully checked.
      */
     status?: ('ai_generated' | 'in_review' | 'reviewed') | null;
     /**
@@ -1318,6 +1326,8 @@ export interface ItemsSelect<T extends boolean = true> {
         callNumber?: T;
         url?: T;
       };
+  hold?: T;
+  holdNote?: T;
   itemId?: T;
   slug?: T;
   format?: T;

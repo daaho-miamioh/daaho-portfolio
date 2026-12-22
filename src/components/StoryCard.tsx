@@ -35,7 +35,7 @@ export function StoryCard({ story }: { story: Story }) {
               {docs} {docs === 1 ? 'document' : 'documents'} in the collection
             </p>
           )}
-          {story._status !== 'published' && <p className="badge badge-draft">Draft</p>}
+          {story._status !== 'published' && <p className="badge badge-draft">Not public</p>}
         </div>
       </Link>
     </li>

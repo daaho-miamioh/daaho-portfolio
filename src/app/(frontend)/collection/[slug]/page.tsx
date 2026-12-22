@@ -9,6 +9,8 @@ import { Pagination } from '@/components/Pagination'
 import { StoryGrid } from '@/components/StoryCard'
 import { dateField, decadeOptions } from '@/lib/itemsQuery'
 import { loadSets } from '@/lib/sets'
+import { StaffStatus } from '@/components/StaffStatus'
+import { visibilityOf } from '@/lib/itemStatus'
 import { getViewer } from '@/lib/viewer'
 import type { Item, ItemSet, Story } from '@/payload-types'
 
@@ -59,11 +61,7 @@ export default async function SetPage({ params, searchParams }: Params) {
 
   return (
     <article className={`set-page set-${set.color ?? 'slate'}`}>
-      {set._status !== 'published' && (
-        <p className="notice notice-draft" role="status">
-          <strong>Draft — not public.</strong> Only signed-in project staff can see this page.
-        </p>
-      )}
+      {user && <StaffStatus visibility={visibilityOf({ status: set._status })} editHref={`/admin/collections/sets/${set.id}`} />}
       <p className="breadcrumb">
         <Link href="/collection#collections">Collections</Link>
       </p>

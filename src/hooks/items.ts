@@ -10,6 +10,7 @@ import {
 
 import { hasRole } from '@/access/roles'
 import { sortableDate } from '@/lib/dates'
+import { holdLabel } from '@/lib/itemStatus'
 import { CHECKS, publicSearchText, stripForPublic } from '@/lib/publicView'
 
 type Page = { image?: number | { id: number } | null }
@@ -22,9 +23,9 @@ const itemMedia = (doc: { pages?: Page[] | null; recording?: Upload } | null | u
   [...mediaIds(doc?.pages), uploadId(doc?.recording)].filter((id): id is number => typeof id === 'number')
 
 /**
- * The two rules an archival site has to enforce, not merely document:
- * an AI-generated description is not published until a person has reviewed it, and nothing is
- * published without a rights statement. Contributors draft; only editors and admins publish.
+ * The rules an archival site has to enforce, not merely document: an AI-generated description is not
+ * published until a person has reviewed it, nothing is published without a rights statement, and
+ * nothing on hold is published at all. Contributors draft; only editors and admins make items public.
  */
 export const publishGate: CollectionBeforeChangeHook = async ({ context, data, originalDoc, req }) => {
   if (data._status !== 'published') return data
@@ -35,7 +36,11 @@ export const publishGate: CollectionBeforeChangeHook = async ({ context, data, o
   // already published item published. It publishes no new content, so the review rule does not apply.
   if (context?.housekeeping === true && originalDoc?._status === 'published') return data
   if (req.user && !hasRole(req, 'admin', 'editor')) {
-    throw new APIError('Contributors can save drafts but cannot publish. Ask an editor to publish.', 403)
+    throw new APIError('Contributors can save edits but cannot make an item public. Ask an editor.', 403)
+  }
+  const hold = data.hold !== undefined ? data.hold : originalDoc?.hold
+  if (hold) {
+    throw new APIError(`On hold (${holdLabel(hold) ?? hold}): it cannot be made public. Clear On hold first, if the reason is resolved.`, 400)
   }
   // Reviewed means every AI-drafted part has been checked (see src/lib/publicView.ts).
   const review = { ...(originalDoc?.review ?? {}), ...(data.review ?? {}) }
@@ -50,7 +55,7 @@ export const publishGate: CollectionBeforeChangeHook = async ({ context, data, o
     !reviewOk && 'check every part under Checked by staff (or allow publishing before review in Site settings)',
     !rights && 'add a rights statement (on the item, or a default in Site settings)',
   ].filter(Boolean)
-  if (missing.length) throw new APIError(`Before publishing: ${missing.join(' and ')}.`, 400)
+  if (missing.length) throw new APIError(`Before making it public: ${missing.join(' and ')}.`, 400)
   return data
 }
 

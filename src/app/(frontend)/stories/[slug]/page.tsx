@@ -6,6 +6,8 @@ import { notFound } from 'next/navigation'
 import { citations, siteBase } from '@/lib/citation'
 import { displayDate } from '@/lib/dates'
 import { asMedia, src, srcSet } from '@/lib/media'
+import { StaffStatus } from '@/components/StaffStatus'
+import { visibilityOf } from '@/lib/itemStatus'
 import { getViewer } from '@/lib/viewer'
 import type { Item, Story } from '@/payload-types'
 
@@ -27,6 +29,7 @@ export default async function StoryPage({ params }: Params) {
   const { slug } = await params
   const story = await load(slug)
   if (!story) notFound()
+  const { user } = await getViewer()
 
   const portrait = asMedia(story.subject?.portrait)
   // Carver's exhibit order: the documents left to right in date order; undated ones last.
@@ -39,11 +42,7 @@ export default async function StoryPage({ params }: Params) {
 
   return (
     <article className="story">
-      {story._status !== 'published' && (
-        <p className="notice notice-draft" role="status">
-          <strong>Draft — not public.</strong> Only signed-in project staff can see this page.
-        </p>
-      )}
+      {user && <StaffStatus visibility={visibilityOf({ status: story._status })} editHref={`/admin/collections/stories/${story.id}`} />}
       <p className="breadcrumb">
         <Link href="/stories">Stories</Link>
       </p>

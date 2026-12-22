@@ -15,6 +15,7 @@ import {
   syncVisibility,
   syncVisibilityOnDelete,
 } from '@/hooks/items'
+import { CHECKING_OPTIONS, HOLD_REASONS } from '@/lib/itemStatus'
 import { publicOnceChecked, publicOnceTranslated, staffOnly } from '@/lib/publicView'
 import { REGIONS } from '@/lib/regions'
 
@@ -43,9 +44,10 @@ export const Items: CollectionConfig = {
   admin: {
     useAsTitle: 'title',
     group: 'Content',
-    defaultColumns: ['itemId', 'title', 'date', 'review.status', '_status'],
+    defaultColumns: ['itemId', 'title', 'date', '_status', 'hold', 'review.status'],
     listSearchableFields: ['itemId', 'title', 'transcript', 'translation.text'],
-    description: 'Archival items. Imported from the metadata pipeline as drafts; published after review.',
+    description:
+      'Archival items. Two columns say where each stands: Public? (Not public, Public, or Public with newer edits not public yet) and Checking (Not checked, Partly checked, Fully checked). A public item shows the public only its checked parts. On hold keeps an item from being made public.',
   },
   // Not dateSort: the public may not sort by a date nobody has checked. Pages choose their own order.
   defaultSort: 'itemId',
@@ -287,6 +289,24 @@ export const Items: CollectionConfig = {
       ],
     },
     {
+      name: 'hold',
+      type: 'select',
+      label: 'On hold',
+      options: [...HOLD_REASONS],
+      access: { read: staffOnly },
+      admin: {
+        position: 'sidebar',
+        description: 'Keeps the item from being made public, and says why. Clear it once the reason is resolved. If the item is already public, also choose Make not public.',
+      },
+    },
+    {
+      name: 'holdNote',
+      type: 'text',
+      label: 'About the hold',
+      access: { read: staffOnly },
+      admin: { position: 'sidebar', condition: (data) => !!data?.hold, description: 'Who decided, and what would lift it. Staff only.' },
+    },
+    {
       name: 'itemId',
       type: 'text',
       required: true,
@@ -344,17 +364,14 @@ export const Items: CollectionConfig = {
         {
           name: 'status',
           type: 'select',
+          label: 'Checking',
           defaultValue: 'ai_generated',
           admin: {
             readOnly: true,
-            description: 'Follows the checks above.',
+            description: 'Follows the four checks above: Not checked, Partly checked, Fully checked.',
             components: { Cell: '/components/admin/ReviewStatusCell#ReviewStatusCell' },
           },
-          options: [
-            { label: 'AI-generated, not reviewed', value: 'ai_generated' },
-            { label: 'In review', value: 'in_review' },
-            { label: 'Reviewed', value: 'reviewed' },
-          ],
+          options: [...CHECKING_OPTIONS],
         },
         {
           name: 'reviewedBy',

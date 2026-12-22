@@ -6,6 +6,8 @@ import { EVENT_KINDS } from '@/collections/ProjectEvents'
 import { Paragraphs } from '@/components/Paragraphs'
 import { formatEventDates, isUpcoming } from '@/lib/eventDates'
 import { asMedia, src, srcSet } from '@/lib/media'
+import { StaffStatus } from '@/components/StaffStatus'
+import { visibilityOf } from '@/lib/itemStatus'
 import { getViewer } from '@/lib/viewer'
 import type { ProjectEvent } from '@/payload-types'
 
@@ -26,15 +28,12 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 export default async function EventPage({ params }: Params) {
   const e = await load((await params).slug)
   if (!e) notFound()
+  const { user } = await getViewer()
   const images = (e.images ?? []).map((r) => ({ media: asMedia(r.image), caption: r.caption })).filter((r) => r.media)
 
   return (
     <article className="event-page">
-      {e._status !== 'published' && (
-        <p className="notice notice-draft" role="status">
-          <strong>Draft — not public.</strong> Only signed-in project staff can see this page.
-        </p>
-      )}
+      {user && <StaffStatus visibility={visibilityOf({ status: e._status })} editHref={`/admin/collections/project-events/${e.id}`} />}
       <p className="breadcrumb">
         <Link href="/events">Events</Link>
       </p>

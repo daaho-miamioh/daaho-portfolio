@@ -19,7 +19,7 @@ export function EventList({ events, headingLevel = 3 }: { events: ProjectEvent[]
             <p className="event-tags">
               {isUpcoming(e) && <span className="event-kind event-upcoming">Upcoming</span>}
               {e.kind && e.kind !== 'other' && <span className="event-kind">{KIND[e.kind]}</span>}
-              {e._status !== 'published' && <span className="badge badge-draft">Draft</span>}
+              {e._status !== 'published' && <span className="badge badge-draft">Not public</span>}
             </p>
             <H className="event-title">
               <Link href={`/events/${e.slug}`}>{e.title}</Link>

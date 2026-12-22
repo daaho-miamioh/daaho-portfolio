@@ -12,13 +12,15 @@ import { ContextEvents } from '@/components/ContextEvents'
 import { Paragraphs } from '@/components/Paragraphs'
 import { RecordingPlayer } from '@/components/RecordingPlayer'
 import { ItemGrid } from '@/components/ItemCard'
+import { StaffStatus } from '@/components/StaffStatus'
 import { eventsForItem, yearOf } from '@/lib/context'
 import { displayDate } from '@/lib/dates'
 import { convertsChinese, langAttr } from '@/lib/lang'
 import { asMedia, src, srcSet } from '@/lib/media'
 import { placeChecks } from '@/lib/checkMarks'
 import { relatedItems, toLinkable, type Kind } from '@/lib/related'
-import { hiddenParts } from '@/lib/publicView'
+import { checkingOf, visibilityOf } from '@/lib/itemStatus'
+import { CHECKS, hiddenParts } from '@/lib/publicView'
 import { recaptchaSiteKey } from '@/lib/recaptcha'
 import { splitPages } from '@/lib/transcriptPages'
 import { getViewer } from '@/lib/viewer'
@@ -168,6 +170,16 @@ export default async function ItemPage({ params }: Params) {
   const approver = typeof item.review?.approvedBy === 'object' ? (item.review?.approvedBy as User | null) : null
   // Staff read the whole record; this lists what the public cannot see yet.
   const hidden = user ? hiddenParts(item) : []
+  // Staff read the latest edits; whether an earlier version of them is public decides "Not public" or
+  // "Public, newer edits not public yet".
+  const publicVersion =
+    !!user &&
+    item._status !== 'published' &&
+    (await payload.findByID({ collection: 'items', id: item.id, draft: false, depth: 0, overrideAccess: true }))
+      ._status === 'published'
+  const approval = approver?.name
+    ? `Last approved by ${approver.name}${item.review?.approvedAt ? `, ${new Date(item.review.approvedAt).toLocaleDateString('en-US', { dateStyle: 'long' })}` : ''}.`
+    : 'No editor has approved it on the website yet.'
   const parts = [
     ['title', item.review?.titleChecked, 'title and date'],
     ['description', item.review?.descriptionChecked, 'description'],
@@ -257,10 +269,17 @@ export default async function ItemPage({ params }: Params) {
 
   return (
     <article className="item">
-      {item._status !== 'published' && (
-        <p className="notice notice-draft" role="status">
-          <strong>Draft — not public.</strong> Only signed-in project staff can see this page.
-        </p>
+      {user && (
+        <StaffStatus
+          visibility={visibilityOf({ status: item._status, publicVersion, hold: item.hold })}
+          checking={checkingOf(item.review)}
+          hold={item.hold}
+          holdNote={item.holdNote}
+          awaiting={item.review?.awaitingApproval}
+          approval={approval}
+          notYetPublic={hidden.filter((h) => !CHECKS.some((c) => c.label === h))}
+          editHref={`/admin/collections/items/${item.id}`}
+        />
       )}
 
       {/* The collection on this site it belongs to; the public sees it only once that is published. */}
@@ -282,12 +301,6 @@ export default async function ItemPage({ params }: Params) {
         <h1 className={item.title.length > 90 ? 'title-long' : undefined}>{item.title}</h1>
         {/* "Undated" only when someone has checked that it is; an unchecked date is simply not shown. */}
         {(item.date || item.review?.titleChecked) && <p className="item-date">{displayDate(item.date)}</p>}
-        {user && hidden.length > 0 && (
-          <p className="notice notice-staff" role="status">
-            <strong>Hidden from the public until checked:</strong> {hidden.join(', ')}.{' '}
-            <Link href={`/admin/collections/items/${item.id}`}>Check them in the editor</Link>
-          </p>
-        )}
         {!user && checkedParts.length < 4 && (
           <p className="notice notice-unreviewed">
             {elsewhere ? (
@@ -478,15 +491,6 @@ export default async function ItemPage({ params }: Params) {
                 )
               )}
             </p>
-            {/* Who did what, for staff only until the project decides what the public sees (2026-11-30). */}
-            {user && (
-              <p className="staff-note">
-                Staff only: {item.review?.awaitingApproval ? 'changes waiting for an editor\u2019s approval. ' : ''}
-                {approver?.name
-                  ? `Last approved by ${approver.name}${item.review?.approvedAt ? `, ${new Date(item.review.approvedAt).toLocaleDateString('en-US', { dateStyle: 'long' })}` : ''}.`
-                  : 'No editor has approved it on the website yet.'}
-              </p>
-            )}
           </aside>
 
           <ContextEvents events={context.events} regions={item.regions ?? []} year={context.year} staff={context.staff} />

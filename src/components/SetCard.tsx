@@ -78,7 +78,7 @@ export function SetCard({ summary: s }: { summary: SetSummary }) {
           {s.set.summary && <p className="set-card-summary">{s.set.summary}</p>}
           <SetStats summary={s} />
           {s.set.holder && <p className="set-card-holder">{s.set.holder}</p>}
-          {s.set._status !== 'published' && <p className="badge badge-draft">Draft</p>}
+          {s.set._status !== 'published' && <p className="badge badge-draft">Not public</p>}
         </div>
       </Link>
     </li>

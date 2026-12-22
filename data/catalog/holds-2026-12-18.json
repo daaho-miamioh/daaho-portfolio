@@ -1,0 +1,315 @@
+{
+  "about": "On hold, set on 2026-12-18 when the field was added: every item that was not public then, each for its reason. Apply with HOLDS=data/catalog/holds-2026-12-18.json pnpm apply:holds.",
+  "items": [
+    {
+      "itemId": "AAMU-0001",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0002",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0004",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0005",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0006",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0008",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0009",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0010",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0011",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0012",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0013",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0014",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0015",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0017",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0018",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0019",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0021",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0022",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0023",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0024",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0025",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0026",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0027",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0028",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0029",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0046",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0050",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0075",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0076",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0079",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0080",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0081",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0082",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0083",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0084",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0085",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0086",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0091",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0092",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0093",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0095",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0099",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0100",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0101",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AAMU-0102",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "AF-1996",
+      "hold": "rights",
+      "holdNote": "Asian Festival booklets: rights and source not yet recorded."
+    },
+    {
+      "itemId": "AF-2002",
+      "hold": "rights",
+      "holdNote": "Asian Festival booklets: rights and source not yet recorded."
+    },
+    {
+      "itemId": "AF-2008",
+      "hold": "rights",
+      "holdNote": "Asian Festival booklets: rights and source not yet recorded."
+    },
+    {
+      "itemId": "AF-2019",
+      "hold": "rights",
+      "holdNote": "Asian Festival booklets: rights and source not yet recorded."
+    },
+    {
+      "itemId": "BC-0692",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "BC-0696",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "BC-0697",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "BC-0698",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "BC-0708",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "BC-0926",
+      "hold": "scope",
+      "holdNote": "Withdrawn 2026-11-23 under the PI's scope rule: not mainly about Miami's Asian or Asian American students or Asian Americans in Ohio. Do not republish."
+    },
+    {
+      "itemId": "CML-OH-36",
+      "hold": "consent",
+      "holdNote": "Oral history: on hold until consent, release and restrictions are documented (Integration guide)."
+    },
+    {
+      "itemId": "CML-OH-37",
+      "hold": "consent",
+      "holdNote": "Oral history: on hold until consent, release and restrictions are documented (Integration guide)."
+    },
+    {
+      "itemId": "JACL-1984",
+      "hold": "rights",
+      "holdNote": "Cincinnati Museum Center material, rights not recorded. Also waiting for Kevin Eagles's metadata, and the 1984 issue prints private home addresses and phone numbers."
+    },
+    {
+      "itemId": "JACL-2015",
+      "hold": "rights",
+      "holdNote": "Cincinnati Museum Center material, rights not recorded. Also waiting for Kevin Eagles's metadata, and the 1984 issue prints private home addresses and phone numbers."
+    },
+    {
+      "itemId": "SR_150_0023_A_VW",
+      "hold": "rights",
+      "holdNote": "Victor Wong collection, Cincinnati Museum Center: the PI asked not to publish (2026-11)."
+    },
+    {
+      "itemId": "SR_150_0023_B_VW",
+      "hold": "rights",
+      "holdNote": "Victor Wong collection, Cincinnati Museum Center: the PI asked not to publish (2026-11)."
+    },
+    {
+      "itemId": "SR_150_0028_A_VW",
+      "hold": "rights",
+      "holdNote": "Victor Wong collection, Cincinnati Museum Center: the PI asked not to publish (2026-11)."
+    }
+  ]
+}

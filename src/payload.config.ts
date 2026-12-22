@@ -27,6 +27,7 @@ import { Home } from './globals/Home'
 import { Settings } from './globals/Settings'
 import { activityLog } from './hooks/activity'
 import { emailAdapter } from './lib/email'
+import { PAYLOAD_VERSION_LABELS } from './lib/itemStatus'
 
 /**
  * Where uploaded files live. Locally: the ./media folder. In production: a PRIVATE S3-compatible bucket
@@ -84,6 +85,8 @@ export default buildConfig({
   },
   collections: [Items, Sets, Stories, Annotations, Events, People, MergeRequests, TranscriptChecks, Places, Subjects, Genres, Media, ProjectEvents, Team, Users, AccessRequests],
   globals: [Home, About, Settings],
+  // Payload's words for drafts and publishing, in the site's own: Not public, Public, Make public (src/lib/itemStatus.ts).
+  i18n: { translations: { en: { version: PAYLOAD_VERSION_LABELS } } },
   editor: lexicalEditor(),
   // Invitations and password resets. Resend on Vercel, the library's mail server later: see src/lib/email.ts.
   email: emailAdapter(),

@@ -37,8 +37,8 @@ export function EventEntry({ event, staff, showSources = false }: { event: Event
           ))}
         </p>
       )}
-      {staff && event.review?.status !== 'reviewed' && <p className="badge badge-draft">AI-drafted, not reviewed — not public</p>}
-      {staff && event._status !== 'published' && event.review?.status === 'reviewed' && <p className="badge badge-draft">Reviewed, not yet published</p>}
+      {staff && event.review?.status !== 'reviewed' && <p className="badge badge-draft">Not public · Not checked</p>}
+      {staff && event._status !== 'published' && event.review?.status === 'reviewed' && <p className="badge badge-draft">Not public · Fully checked</p>}
     </li>
   )
 }
