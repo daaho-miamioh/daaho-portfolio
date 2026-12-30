@@ -1,6 +1,6 @@
 [
  {
-  "title": "Boxer Indemnity Scholarship Program begins",
+  "title": "Boxer Indemnity Scholarship Program Begins",
   "names": [
    {
     "language": "zh",
@@ -12,11 +12,26 @@
    "China"
   ],
   "importance": "notable",
-  "summary": "The United States returned part of the Boxer Indemnity to fund Chinese students' education in America. The first scholars sailed in 1909, and Tsinghua College opened in Beijing in 1911 to prepare them.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The United States redirected a portion of the Boxer Indemnity toward scholarships supporting the education of Chinese students at American colleges and universities. The first scholarship recipients traveled to the United States in 1909, and Tsinghua School was established in Beijing in 1911 to prepare students for American higher education. The program became an important foundation for Chinese American educational exchange.",
+  "sources": [
+   {
+    "citation": "Massachusetts Institute of Technology. [The Boxer Indemnity Scholarship Program].",
+    "url": "https://earlychinesemit.mit.edu/three-waves/boxer-indemnity-scholarship-program/"
+   },
+   {
+    "citation": "Tsinghua University. [University History].",
+    "url": "https://www.tsinghua.edu.cn/en/About/History.htm"
+   },
+   {
+    "citation": "Tsinghua University. [History of Tsinghua's Educational System, in Chinese].",
+    "url": "https://www.tsinghua.edu.cn/info/1661/56123.htm"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
-  "title": "Japan annexes Korea",
+  "title": "Japan Annexes Korea",
   "names": [
    {
     "language": "ko",
@@ -33,8 +48,27 @@
    "Japan"
   ],
   "importance": "major",
-  "summary": "Japan formally annexed Korea, beginning thirty-five years of colonial rule that lasted until 1945.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "Japan formally annexed Korea in 1910, establishing colonial rule that continued until 1945. Japanese colonial administration transformed Korean political, economic, educational, and social institutions while restricting Korean national sovereignty. Efforts to restore Korean independence persisted throughout the colonial period.",
+  "sources": [
+   {
+    "citation": "National Diet Library of Japan. [Japan’s Annexation of Korea].",
+    "url": "https://www.ndl.go.jp/modern/e/cha2/description27.html"
+   },
+   {
+    "citation": "National Institute of Korean History. [*A History of Korea*].",
+    "url": "https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf"
+   },
+   {
+    "citation": "Kim, Michael. (2022). [Colonial Korea]. *Oxford Research Encyclopedia of Asian History*.",
+    "url": "https://doi.org/10.1093/acrefore/9780190277727.013.558"
+   },
+   {
+    "citation": "U.S. Department of State. [*Foreign Relations of the United States, 1910*: Treaty of Annexation].",
+    "url": "https://history.state.gov/historicaldocuments/frus1910/d705"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Xinhai Revolution",
@@ -50,12 +84,31 @@
    "China"
   ],
   "importance": "major",
-  "summary": "An uprising at Wuchang spread across China and ended the Qing dynasty. The Republic of China was proclaimed on 1 January 1912.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The Xinhai Revolution brought an end to the Qing dynasty and established the Republic of China on January 1, 1912. The abdication of the Qing emperor in February marked the conclusion of China's imperial system of government. The revolution initiated a period of political and institutional restructuring that influenced China's modernization and international relationships.",
+  "sources": [
+   {
+    "citation": "Hoover Institution, Stanford University. [The Revolutionary Republic].",
+    "url": "https://www.hoover.org/research/revolutionary-republic"
+   },
+   {
+    "citation": "U.S. Department of State. [*Foreign Relations of the United States, 1912*: Revolution and Establishment of a Provisional Republican Government].",
+    "url": "https://history.state.gov/historicaldocuments/frus1912/ch11"
+   },
+   {
+    "citation": "Gasster, Michael. (1980). [The Republican Revolutionary Movement]. In *The Cambridge History of China* (pp. 463–534). Cambridge University Press.",
+    "url": "https://doi.org/10.1017/CHOL9780521220293.010"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "March First Movement",
   "names": [
+   {
+    "language": "ko",
+    "name": "삼일운동"
+   },
    {
     "language": "ko",
     "name": "3·1 운동"
@@ -66,8 +119,27 @@
    "Korea"
   ],
   "importance": "major",
-  "summary": "Nationwide demonstrations proclaimed Korean independence from Japanese rule and were suppressed by the colonial authorities.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The March First Movement emerged as a nationwide campaign for Korean independence from Japanese colonial rule. Participants proclaimed Korean independence and organized demonstrations that were suppressed by colonial authorities. The movement became a significant development in Korean nationalism and the continuing struggle for national sovereignty.",
+  "sources": [
+   {
+    "citation": "Monash University, Korean Studies Research Hub. [The March First Movement].",
+    "url": "https://www.monash.edu/arts/languages-literatures-cultures-linguistics/korean-studies-research-hub/research/on-this-day-in-korean-history/2-3.1-movement"
+   },
+   {
+    "citation": "Shin, Gi-Wook, and Rennie Moon. (2019). [1919 in Korea: National Resistance and Contending Legacies]. *The Journal of Asian Studies*.",
+    "url": "https://www.cambridge.org/core/journals/journal-of-asian-studies/article/abs/1919-in-korea-national-resistance-and-contending-legacies/B86B186805C037BA43BD78E4EB4984BA"
+   },
+   {
+    "citation": "Hwang, Kyung Moon. (2019). [March First Independence Movement]. In *Past Forward: Essays in Korean History* (pp. 78–81). Anthem Press.",
+    "url": "https://www.cambridge.org/core/books/abs/past-forward/march-first-independence-movement/67366DDA336D137E553C9D17C79A46A1"
+   },
+   {
+    "citation": "Korea Economic Institute of America. [The Global History of Korean Independence].",
+    "url": "https://keia.org/analysis/the-global-history-of-korean-independence/"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "May Fourth Movement",
@@ -82,8 +154,27 @@
    "China"
   ],
   "importance": "major",
-  "summary": "Student protests in Beijing against the Paris Peace Conference's transfer of German rights in Shandong to Japan grew into a broad movement for political and cultural reform.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "Chinese students organized demonstrations in Beijing in response to the Paris Peace Conference's decision concerning former German territorial rights in Shandong. The protests developed into a broader movement advocating political, intellectual, cultural, and educational reform. The May Fourth Movement significantly influenced modern Chinese intellectual life and debates concerning national identity and modernization.",
+  "sources": [
+   {
+    "citation": "Australian National University Library. [1919 May Fourth Movement].",
+    "url": "https://libguides.anu.edu.au/c.php?g=985642&p=7186466"
+   },
+   {
+    "citation": "Tsinghua University History Museum. [Tsinghua and the May Fourth Movement (清华与五四运动)]. Chinese-language institutional history.",
+    "url": "https://xsg.tsinghua.edu.cn/info/1003/1345.htm"
+   },
+   {
+    "citation": "Schwartz, Benjamin I. [Themes in Intellectual History: May Fourth and After]. *The Cambridge History of China*. Cambridge University Press.",
+    "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/themes-in-intellectual-history-may-fourth-and-after/1DEBA2F34AAF8981AED8CDD5629B94FB"
+   },
+   {
+    "citation": "Wang, Edward Q. (2023). [May Fourth Movement]. *Oxford Bibliographies in Chinese Studies*.",
+    "url": "https://doi.org/10.1093/obo/9780199920082-0077"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Great Kantō Earthquake",
@@ -98,11 +189,36 @@
    "Japan"
   ],
   "importance": "major",
-  "summary": "An earthquake and the fires that followed devastated Tokyo and Yokohama.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The Great Kantō Earthquake and subsequent fires devastated Tokyo, Yokohama, and surrounding communities, causing extensive displacement and institutional disruption. In the aftermath, false rumors contributed to widespread violence against ethnic Koreans and other vulnerable populations. The disaster exposed underlying social tensions within Japanese society and prompted extensive reconstruction efforts.",
+  "sources": [
+   {
+    "citation": "National Diet Library of Japan. [Great Kanto Earthquake of 1923].",
+    "url": "https://www.ndl.go.jp/modern/e/cha3/description11.html"
+   },
+   {
+    "citation": "Japan Center for Asian Historical Records. [Historical Records of International Assistance Following the Great Kantō Earthquake].",
+    "url": "https://www.jacar.go.jp/wp/newsletter_en/newsletter_041e/newsletter_today_041e/"
+   },
+   {
+    "citation": "U.S. Department of State. [*Foreign Relations of the United States, 1923*: American Red Cross Relief Operations in Japan].",
+    "url": "https://history.state.gov/historicaldocuments/frus1923v02/d414"
+   },
+   {
+    "citation": "Hasegawa, Kenji. (2020). [The Massacre of Koreans in Yokohama in the Aftermath of the Great Kanto Earthquake of 1923].",
+    "url": "https://dept.sophia.ac.jp/monumenta/article/the-massacre-of-koreans-in-yokohama-in-the-aftermath-of-the-great-kanto-earthquake-of-1923/"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Immigration Act of 1924",
+  "names": [
+   {
+    "language": "en",
+    "name": "Johnson-Reed Act"
+   }
+  ],
   "startDate": "1924-05-26",
   "regions": [
    "Japan",
@@ -110,8 +226,27 @@
    "Korea"
   ],
   "importance": "major",
-  "summary": "U.S. law barring immigration from most of Asia, which ended Japanese immigration to the United States, and setting national-origins quotas.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The Immigration Act of 1924, commonly known as the Johnson-Reed Act, established restrictive immigration quotas based on national origins and reinforced existing exclusions affecting Asian immigrants. Its provisions effectively prohibited most Japanese immigration and further restricted immigration opportunities for other Asian populations. The legislation substantially shaped the legal circumstances surrounding Asian immigration and community development in the United States.",
+  "sources": [
+   {
+    "citation": "United States Congress. (1924). [Immigration Act of 1924, Public Law 68-139, 43 Stat. 153]. Original legislation, National Archives.",
+    "url": "https://docsteach.org/document/immigration-act-1924/"
+   },
+   {
+    "citation": "National Archives and Records Administration. [Immigration from Asia and the Pacific, 1870s to 1950s].",
+    "url": "https://www.archives.gov/research/aapi/immigration"
+   },
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [The Immigration Act of 1924 (The Johnson-Reed Act)].",
+    "url": "https://history.state.gov/milestones/1921-1936/immigration-act"
+   },
+   {
+    "citation": "U.S. Department of State. [*Foreign Relations of the United States, 1924*: Japanese Government’s Response to the Immigration Act].",
+    "url": "https://history.state.gov/historicaldocuments/frus1924v02/d306"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Mukden Incident",
@@ -131,28 +266,83 @@
    "Japan"
   ],
   "importance": "major",
-  "summary": "An explosion on a Japanese-controlled railway near Mukden was used as the pretext for Japan's occupation of Manchuria.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The Mukden Incident provided Japanese military authorities with a pretext for occupying Manchuria in northeastern China. The occupation culminated in the establishment of the Japanese-controlled state of Manchukuo in 1932. These developments intensified Sino-Japanese tensions and contributed to the eventual outbreak of full-scale war between China and Japan.",
+  "sources": [
+   {
+    "citation": "National Diet Library of Japan. [Manchurian Incident of 1931].",
+    "url": "https://www.ndl.go.jp/modern/e/cha4/description01.html"
+   },
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [The Mukden Incident of 1931 and the Stimson Doctrine].",
+    "url": "https://history.state.gov/milestones/1921-1936/mukden-incident"
+   },
+   {
+    "citation": "U.S. Department of State. [*Foreign Relations of the United States, 1932*: American Policy of Nonrecognition]. Primary source.",
+    "url": "https://history.state.gov/historicaldocuments/frus1932v03/d10"
+   },
+   {
+    "citation": "League of Nations. (1932). [*Situation in Manchuria: Report of the Lytton Commission of Inquiry*]. Primary source, Library of Congress.",
+    "url": "https://www.loc.gov/item/2021666890/"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Siamese Revolution of 1932",
+  "names": [],
   "startDate": "1932-06-24",
   "regions": [
    "Thailand"
   ],
   "importance": "major",
-  "summary": "A bloodless coup ended absolute monarchy in Siam and introduced a constitution.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The Siamese Revolution ended absolute monarchy in Siam and established a constitutional monarchy. Led by civilian and military members of the People's Party, the revolution introduced a new framework for political authority and representative government. It marked a significant transformation in Siam's political and institutional development.",
+  "sources": [
+   {
+    "citation": "Library of Congress, Federal Research Division. [*Thailand: A Country Study*].",
+    "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/th/thailandcountrys00lepo/thailandcountrys00lepo.pdf"
+   },
+   {
+    "citation": "Subrahmanyan, Arjun. (2015). [Education, Propaganda, and the People: Democratic Paternalism in 1930s Siam]. *Modern Asian Studies*.",
+    "url": "https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/education-propaganda-and-the-people-democratic-paternalism-in-1930s-siam/12A242D03038B791CF0779595D37BA43"
+   },
+   {
+    "citation": "Fuwongcharoen, Puli. (2018). [‘Long Live Ratthathammanūn!’: Constitution Worship in Revolutionary Siam]. *Modern Asian Studies*, 52(2), 609–644.",
+    "url": "https://doi.org/10.1017/S0026749X16000366"
+   },
+   {
+    "citation": "ISEAS–Yusof Ishak Institute. [Thailand’s Monarchy in Crisis: The Tenth Reign]. Historical background in *Southeast Asian Affairs 2022*.",
+    "url": "https://www.cambridge.org/core/books/abs/southeast-asian-affairs-2022/thailands-monarchy-in-crisis-the-tenth-reign/558B6AE873D60035D1F70DA1DD2D0615"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
-  "title": "Tydings–McDuffie Act",
+  "title": "Tydings-McDuffie Act",
+  "names": [],
   "startDate": "1934-03-24",
   "regions": [
    "Philippines"
   ],
   "importance": "notable",
-  "summary": "U.S. law setting the Philippines on a ten-year path to independence and limiting Filipino immigration to fifty people a year.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The Tydings-McDuffie Act established a transitional framework for Philippine independence from the United States, resulting in the creation of the Commonwealth of the Philippines in 1935. The legislation also reclassified Filipinos for American immigration purposes and established a restrictive annual immigration quota of fifty. These provisions significantly altered political and migration relationships between the Philippines and the United States.",
+  "sources": [
+   {
+    "citation": "United States Congress. (1934). [Philippine Independence Act, Public Law 73-127, 48 Stat. 456]. Original legislation.",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-48/pdf/STATUTE-48-Pg456.pdf"
+   },
+   {
+    "citation": "National Archives and Records Administration. [Immigration from Asia and the Pacific, 1870s to 1950s].",
+    "url": "https://www.archives.gov/research/aapi/immigration"
+   },
+   {
+    "citation": "U.S. House of Representatives, History, Art & Archives. [The Philippines, 1898–1946].",
+    "url": "https://history.house.gov/Exhibitions-and-Publications/APA/Historical-essays/Exclusion-and-Empire/The-Philippines/"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Marco Polo Bridge Incident",
@@ -172,8 +362,27 @@
    "Japan"
   ],
   "importance": "major",
-  "summary": "A clash between Chinese and Japanese troops near Beiping escalated into full-scale war between China and Japan.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The Marco Polo Bridge Incident marked a decisive escalation in military tensions between China and Japan. The incident precipitated full-scale warfare, expanding an existing regional conflict into the Second Sino-Japanese War. It represented a major turning point in relations between the two countries.",
+  "sources": [
+   {
+    "citation": "Japan Center for Asian Historical Records. [The Unfolding of the Second Sino-Japanese War].",
+    "url": "https://jacar.go.jp/english/exhibition/showa100/01_01.html"
+   },
+   {
+    "citation": "Crowley, James B. (1963). [A Reconsideration of the Marco Polo Bridge Incident]. *The Journal of Asian Studies*, 22(3), 277–291.",
+    "url": "https://doi.org/10.2307/2050187"
+   },
+   {
+    "citation": "Eastman, Lloyd E. (1986). [Nationalist China During the Sino-Japanese War, 1937–1945]. *The Cambridge History of China*. Cambridge University Press.",
+    "url": "https://doi.org/10.1017/CHOL9780521243384.012"
+   },
+   {
+    "citation": "U.S. Department of State. [*Foreign Relations of the United States, 1937*: Diplomatic Correspondence Concerning the Marco Polo Bridge Incident]. Primary source.",
+    "url": "https://history.state.gov/historicaldocuments/frus1931-41v01/d228"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Second Sino-Japanese War",
@@ -194,8 +403,27 @@
    "Japan"
   ],
   "importance": "major",
-  "summary": "War between China and Japan, which from December 1941 became part of the Second World War in Asia and the Pacific.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The Second Sino-Japanese War resulted in extensive destruction, civilian displacement, and disruption to Chinese political, economic, educational, and cultural institutions. Following the expansion of the Pacific War in 1941, the conflict became an integral component of World War II. Japanese surrender in 1945 brought the war to an end, leaving China to confront substantial challenges of reconstruction.",
+  "sources": [
+   {
+    "citation": "Phillips, Steve. (2013). [The Second Sino-Japanese War (1937–1945)]. *Oxford Bibliographies in International Relations*.",
+    "url": "https://doi.org/10.1093/obo/9780199743292-0141"
+   },
+   {
+    "citation": "Eastman, Lloyd E. (1986). [Nationalist China During the Sino-Japanese War, 1937–1945]. *The Cambridge History of China*, pp. 547–608. Cambridge University Press.",
+    "url": "https://doi.org/10.1017/CHOL9780521243384.012"
+   },
+   {
+    "citation": "Tsinghua University. [University History].",
+    "url": "https://www.tsinghua.edu.cn/en/About/History.htm"
+   },
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [Japan, China, the United States, and the Road to Pearl Harbor, 1937–1941].",
+    "url": "https://history.state.gov/milestones/1937-1945/pearl-harbor"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Nanjing Massacre",
@@ -216,65 +444,119 @@
    "Japan"
   ],
   "importance": "major",
-  "summary": "After capturing Nanjing, Japanese troops killed large numbers of Chinese prisoners of war and civilians over several weeks.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "During the Second Sino-Japanese War, Japanese military forces perpetrated widespread atrocities against Chinese civilians and prisoners of war in Nanjing. Contemporary accounts document mass killings, sexual violence, and extensive destruction.",
+  "sources": [
+   {
+    "citation": "Yang, Daqing. (2020). [Nanjing Massacre]. *Oxford Research Encyclopedia of Asian History*.",
+    "url": "https://doi.org/10.1093/acrefore/9780190277727.013.147"
+   },
+   {
+    "citation": "Yoshida, Takashi. (2006). [*The Making of “The Rape of Nanking”: History and Memory in Japan, China, and the United States*]. Oxford University Press.",
+    "url": "https://doi.org/10.1093/acprof:oso/9780195180961.001.0001"
+   },
+   {
+    "citation": "Fogel, Joshua A., ed. (2000). [*The Nanjing Massacre in History and Historiography*]. University of California Press.",
+    "url": "https://doi.org/10.1525/california/9780520220065.001.0001"
+   },
+   {
+    "citation": "Yale Divinity School Library. [Nanking Massacre Archival Project]. Collection of primary-source documents and photographs.",
+    "url": "https://divinity-adhoc.library.yale.edu/Nanking/about.html"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22. The last sentence was cut off in the document and is left out until its ending arrives: \"The massacre remains a significant subject of historical scholarship and public memory concerning wartime experiences in …\" The document gives no date line; the date is the one the entry already had."
  },
  {
-  "title": "Siam renamed Thailand",
+  "title": "Siam Renamed Thailand",
+  "names": [],
   "startDate": "1939-06-24",
   "regions": [
    "Thailand"
   ],
   "importance": "notable",
-  "summary": "The government of Plaek Phibunsongkhram changed the country's name from Siam to Thailand.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The government of Plaek Phibunsongkhram adopted Thailand as the country's official name, reflecting contemporary efforts to promote national identity and political modernization. The designation briefly reverted to Siam in 1945 before Thailand was restored in 1949. These changes are important for interpreting historical documents in which both geographical designations appear.",
+  "sources": [
+   {
+    "citation": "Government of Thailand. (1939). [First Cultural Mandate: Naming of the Country, People, and Nationality]. *Royal Thai Government Gazette*. Thai-language primary source.",
+    "url": "https://www.ratchakitcha.soc.go.th/DATA/PDF/2482/D/810.PDF"
+   },
+   {
+    "citation": "Kasetsiri, Charnvit. (2023). [From Siam to Thailand: What’s in a Name?]. In *Thailand: A Struggle for the Nation*, pp. 37–68. ISEAS–Yusof Ishak Institute.",
+    "url": "https://www.cambridge.org/core/books/abs/thailand/from-siam-to-thailand-whats-in-a-name/4A3E1351F89B3A00D14C99CE0D240922"
+   },
+   {
+    "citation": "Siam Society. [*The Minute Books of the Council of the Siam Society*]. UNESCO Memory of the World nomination documentation.",
+    "url": "https://media.unesco.org/sites/default/files/webform/mow001/thailand_minute_books_council_of_siam_society.pdf"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Attack on Pearl Harbor",
+  "names": [],
   "startDate": "1941-12-07",
   "regions": [
    "Japan"
   ],
   "importance": "major",
-  "summary": "Japan's attack on the U.S. Pacific Fleet in Hawaii brought the United States into the war in the Pacific.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "Japan's attack on Pearl Harbor resulted in the United States entering World War II. American participation in the conflict profoundly transformed diplomatic, military, economic, and educational relationships across Asia and the Pacific. Wartime conditions also affected the circumstances of Asian nationals and Asian American communities residing in the United States.",
+  "sources": [
+   {
+    "citation": "National WWII Museum. [Attack on Pearl Harbor].",
+    "url": "https://www.nationalww2museum.org/war/topics/pearl-harbor-december-7-1941"
+   },
+   {
+    "citation": "National Archives and Records Administration. [Joint Address to Congress Leading to a Declaration of War Against Japan]. Primary source.",
+    "url": "https://www.archives.gov/milestone-documents/joint-address-to-congress-declaration-of-war-against-japan"
+   },
+   {
+    "citation": "National Archives and Records Administration. [Executive Order 9066: Resulting in Japanese-American Incarceration]. Primary source.",
+    "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+   },
+   {
+    "citation": "Niiya, Brian. [Friends Hostel, Cincinnati]. *Densho Encyclopedia*.",
+    "url": "https://encyclopedia.densho.org/Friends_Hostel%2C_Cincinnati/"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22. The document gives no date line; the date is the one the entry already had."
  },
  {
-  "title": "Japanese occupation of the Philippines",
-  "startDate": "1941-12-08",
-  "endDate": "1945-09-02",
+  "title": "Japanese Occupation of the Philippines",
+  "names": [],
+  "startDate": "1942",
+  "endDate": "1945",
   "regions": [
    "Philippines",
    "Japan"
   ],
   "importance": "major",
-  "summary": "Japan invaded the Philippines hours after Pearl Harbor and occupied the islands until the end of the war.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
- },
- {
-  "title": "Fall of Singapore",
-  "startDate": "1942-02-15",
-  "regions": [
-   "Singapore",
-   "Japan"
+  "summary": "The Japanese invasion and occupation of the Philippines during World War II disrupted the Commonwealth government and substantially transformed political, economic, and social conditions throughout the islands. A Japanese-sponsored republic was established in 1943, while Filipino resistance continued during the occupation.",
+  "sources": [
+   {
+    "citation": "U.S. House of Representatives, History, Art & Archives. [The Philippines, 1898–1946].",
+    "url": "https://history.house.gov/Exhibitions-and-Publications/APA/Historical-essays/Exclusion-and-Empire/The-Philippines/"
+   },
+   {
+    "citation": "Library of Congress, Federal Research Division. [*Philippines: A Country Study*].",
+    "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ph/philippinescount00dola_0/philippinescount00dola_0.pdf"
+   },
+   {
+    "citation": "*Journal of Southeast Asian History*. (1964). [Foreign Relations of the Second Republic of the Philippines, 1943–1945]. Cambridge University Press.",
+    "url": "https://www.cambridge.org/core/journals/journal-of-southeast-asian-history/article/abs/foreign-relations-of-the-second-republic-of-the-philippines-19431945/5041AB8A98072B8841BD1A6B458CE408"
+   },
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [The Philippines: Recognition and Diplomatic Relations].",
+    "url": "https://history.state.gov/countries/philippines"
+   }
   ],
-  "importance": "major",
-  "summary": "British forces surrendered Singapore to Japan, which occupied it until 1945.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22. The last sentence was cut off in the document and is left out until its ending arrives: \"The conclusion of the war created the conditions for the resumption of the Philippines' transition toward …\""
  },
  {
-  "title": "Executive Order 9066 and the incarceration of Japanese Americans",
-  "startDate": "1942-02-19",
-  "endDate": "1946",
-  "regions": [
-   "Japan"
-  ],
-  "importance": "major",
-  "summary": "A presidential order authorized the forced removal of about 120,000 people of Japanese ancestry from the West Coast, most of them U.S. citizens, to incarceration camps.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
- },
- {
-  "title": "Japanese occupation of Burma",
+  "title": "Japanese Occupation of Burma",
+  "names": [],
   "startDate": "1942",
   "endDate": "1945",
   "regions": [
@@ -282,21 +564,118 @@
    "Japan"
   ],
   "importance": "notable",
-  "summary": "Japan drove British forces from Burma in 1942 and occupied the country until Allied forces retook it in 1945.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "Japanese occupation of Burma during World War II disrupted British colonial administration and transformed the country's political and social institutions. Although Japan recognized a nominally independent Burmese state in 1943, Japanese authorities retained considerable control. Burmese efforts to achieve national sovereignty continued during and after the occupation.",
+  "sources": [
+   {
+    "citation": "Charney, Michael W. [Self-Government Without Independence, 1937–1947]. In *A History of Modern Burma*. Cambridge University Press.",
+    "url": "https://www.cambridge.org/core/books/abs/history-of-modern-burma/selfgovernment-without-independence-19371947/0F247745F057C215D98A2C4697D2C365"
+   },
+   {
+    "citation": "SOAS University of London. [The Burmese Economy Under the Japanese Occupation, 1942–1945].",
+    "url": "https://soas-repository.worktribe.com/output/430903/the-burmese-economy-under-the-japanese-occupation-1942-1945"
+   },
+   {
+    "citation": "Holliday, Ian. (2012). [Dependence and Disintegration]. In *Burma Redux: Global Justice and the Quest for Political Reform in Myanmar*. Columbia University Press.",
+    "url": "https://doi.org/10.7312/columbia/9780231161275.003.0001"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
-  "title": "Magnuson Act repeals Chinese exclusion",
+  "title": "Fall of Singapore",
+  "names": [],
+  "startDate": "1942-02-15",
+  "regions": [
+   "Singapore",
+   "Japan"
+  ],
+  "importance": "major",
+  "summary": "The British surrender of Singapore to Japan marked a significant military and political development in World War II. Japanese occupation disrupted colonial administration, economic activity, and civilian life until 1945. The occupation weakened the foundations of British colonial authority and formed part of the broader political transformation of postwar Southeast Asia.",
+  "sources": [
+   {
+    "citation": "National Archives of Singapore. [Fall of Singapore].",
+    "url": "https://corporate.nas.gov.sg/former-ford-factory/whatson/exhibition-fall-of-sg/"
+   },
+   {
+    "citation": "Singapore National Heritage Board. [*Remembering the Occupation Years*].",
+    "url": "https://www.nhb.gov.sg/~/media/nhb/files/places/trails/world%20war%20ii/wwii-text.pdf"
+   },
+   {
+    "citation": "Huff, Gregg, and Gillian Huff. (2020). [The Second World War Japanese Occupation of Singapore]. *Journal of Southeast Asian Studies*, 51(1–2), 243–270.",
+    "url": "https://doi.org/10.1017/S002246342000017X"
+   },
+   {
+    "citation": "Cambridge University Press. (2025). [*Rethinking Colonial Legacies Across Southeast Asia: Through the Lens of the Japanese Wartime Empire*].",
+    "url": "https://www.cambridge.org/core/elements/abs/rethinking-colonial-legacies-across-southeast-asia/9FF443412B57DB12AFB6EBADB592B4D9"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
+ },
+ {
+  "title": "Executive Order 9066 and the Incarceration of Japanese Americans",
+  "names": [],
+  "startDate": "1942-02-19",
+  "endDate": "1946",
+  "regions": [
+   "Japan"
+  ],
+  "importance": "major",
+  "summary": "President Franklin D. Roosevelt issued Executive Order 9066, providing the authority under which approximately 120,000 people of Japanese ancestry, most of whom were American citizens, were forcibly removed and incarcerated. The policy disrupted families, educational opportunities, livelihoods, and established communities. Wartime resettlement subsequently brought Japanese Americans to Midwestern communities, including those in Ohio.",
+  "sources": [
+   {
+    "citation": "National Archives and Records Administration. [Executive Order 9066]. Original executive order and historical contextualization.",
+    "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+   },
+   {
+    "citation": "National Park Service. [Japanese American Incarceration During World War II].",
+    "url": "https://www.nps.gov/subjects/worldwarii/confinement.htm"
+   },
+   {
+    "citation": "Niiya, Brian. [Friends Hostel, Cincinnati]. *Densho Encyclopedia*.",
+    "url": "https://encyclopedia.densho.org/Friends_Hostel%2C_Cincinnati/"
+   },
+   {
+    "citation": "Densho. [Do Words Matter?]. Historical and interpretive terminology guidance.",
+    "url": "https://encyclopedia.densho.org/terminology/"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
+ },
+ {
+  "title": "Magnuson Act Repeals Chinese Exclusion",
+  "names": [],
   "startDate": "1943-12-17",
   "regions": [
    "China"
   ],
   "importance": "major",
-  "summary": "U.S. law repealing the Chinese Exclusion Acts, allowing Chinese immigrants to become citizens, and setting an annual quota of 105.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The Magnuson Act repealed the Chinese exclusion laws and established eligibility for American naturalization for Chinese immigrants. The legislation retained substantial restrictions on immigration through an annual quota of 105. Its passage represented an important change in American immigration and citizenship policy during the wartime alliance between China and the United States.",
+  "sources": [
+   {
+    "citation": "United States Congress. (1943). [An Act to Repeal the Chinese Exclusion Acts, to Establish Quotas, and for Other Purposes, Public Law 78-199, 57 Stat. 600]. Original legislation.",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-57/pdf/STATUTE-57-Pg600.pdf"
+   },
+   {
+    "citation": "National Archives and Records Administration. [Chinese Exclusion Act of 1882].",
+    "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act"
+   },
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [Repeal of the Chinese Exclusion Act, 1943].",
+    "url": "https://history.state.gov/milestones/1937-1945/chinese-exclusion-act-repeal"
+   },
+   {
+    "citation": "U.S. Department of State. [*Foreign Relations of the United States, 1943*: Correspondence Concerning the Repeal of Chinese Exclusion]. Primary source.",
+    "url": "https://history.state.gov/historicaldocuments/frus1943China/d700"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
-  "title": "Atomic bombings of Hiroshima and Nagasaki",
+  "title": "Atomic Bombings of Hiroshima and Nagasaki",
   "names": [
    {
     "language": "ja",
@@ -309,11 +688,30 @@
    "Japan"
   ],
   "importance": "major",
-  "summary": "The United States dropped atomic bombs on Hiroshima on 6 August and Nagasaki on 9 August 1945.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The United States subjected Hiroshima and Nagasaki to atomic bombings during the final stages of World War II, causing extensive destruction and civilian suffering. Survivors experienced lasting physical, psychological, and social consequences, including illnesses associated with radiation exposure. The bombings became defining events in Japanese postwar history and international discussions concerning nuclear warfare.",
+  "sources": [
+   {
+    "citation": "National Archives and Records Administration. [The Atomic Bombing of Hiroshima and Nagasaki].",
+    "url": "https://www.archives.gov/news/topics/hiroshima-nagasaki-75"
+   },
+   {
+    "citation": "City of Hiroshima. [The Atomic Bombing and the Spirit of Hiroshima].",
+    "url": "https://www.city.hiroshima.lg.jp/english/peace/1029867/1033035/1009888.html"
+   },
+   {
+    "citation": "Pyle, Kenneth B. (2024). [*Hiroshima and the Historians*]. Cambridge University Press.",
+    "url": "https://doi.org/10.1017/9781009477482"
+   },
+   {
+    "citation": "Loh, Shi-Lin. (2012). [Beyond Peace: Pluralizing Japan’s Nuclear History]. *The Asia-Pacific Journal*, 10(11).",
+    "url": "https://www.cambridge.org/core/journals/asia-pacific-journal/article/beyond-peace-pluralizing-japans-nuclear-history/1FDF63879BB86FD2843BB76BE739ACDE"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22. The document gives no date line; the date is the one the entry already had."
  },
  {
-  "title": "Japan announces its surrender",
+  "title": "Japan Announces Its Surrender",
   "names": [
    {
     "language": "ja",
@@ -339,78 +737,178 @@
    "Thailand"
   ],
   "importance": "major",
-  "summary": "Japan announced its acceptance of Allied terms, ending the war in Asia; the formal surrender was signed on 2 September. In Korea the day is celebrated as Liberation Day.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "Japan announced its acceptance of Allied surrender terms, bringing active wartime hostilities toward their conclusion. The formal Instrument of Surrender was signed on September 2, 1945. The end of the war initiated significant political, territorial, and institutional transformations throughout East and Southeast Asia.",
+  "sources": [
+   {
+    "citation": "National Diet Library of Japan. [Imperial Rescript of the Termination of the War, August 14, 1945]. Primary source.",
+    "url": "https://www.ndl.go.jp/constitution/e/shiryo/01/017shoshi.html"
+   },
+   {
+    "citation": "National Archives and Records Administration. [Instrument of Surrender of Japan, September 2, 1945]. Primary source.",
+    "url": "https://www.archives.gov/milestone-documents/surrender-of-japan"
+   },
+   {
+    "citation": "Academy of Korean Studies. [The Independence Movement and Liberation].",
+    "url": "https://dh.aks.ac.kr/Korea100/wiki/index.php/The_Independence_Movement_and_Liberation"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
-  "title": "Allied occupation of Japan",
+  "title": "Allied Occupation of Japan",
+  "names": [],
   "startDate": "1945-09",
   "endDate": "1952-04-28",
   "regions": [
    "Japan"
   ],
   "importance": "notable",
-  "summary": "U.S.-led Allied forces occupied Japan and oversaw a new constitution, until the San Francisco Peace Treaty took effect in 1952.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "Following World War II, the United States led the Allied occupation of Japan, overseeing extensive political, economic, social, and educational reforms. These included the establishment of a new constitution and the restructuring of governmental and educational institutions. The occupation ended in 1952 when the Treaty of San Francisco entered into force.",
+  "sources": [
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [Occupation and Reconstruction of Japan, 1945–1952].",
+    "url": "https://history.state.gov/milestones/1945-1952/japan-reconstruction"
+   },
+   {
+    "citation": "Japanese Ministry of Education, Culture, Sports, Science and Technology. [Occupation and Educational Reform].",
+    "url": "https://www.mext.go.jp/b_menu/hakusho/html/hpac200101/hpac200101_2_004.html"
+   },
+   {
+    "citation": "Library of Congress, Federal Research Division. [*Japan: A Country Study*].",
+    "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ja/japancountrystud00dola/japancountrystud00dola.pdf"
+   },
+   {
+    "citation": "U.S. Department of State. [Treaty of Peace with Japan, September 8, 1951].",
+    "url": "https://2021-2025.state.gov/treaty-of-peace-with-japan-san-francisco"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
-  "title": "Philippine independence",
+  "title": "Philippine Independence",
+  "names": [],
   "startDate": "1946-07-04",
   "regions": [
    "Philippines"
   ],
   "importance": "major",
-  "summary": "The United States recognized the independence of the Republic of the Philippines.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The United States formally recognized the independence of the Republic of the Philippines, completing the transitional process established under the Tydings-McDuffie Act of 1934. Independence followed decades of Philippine efforts to achieve national sovereignty and the disruptions of Japanese wartime occupation. The new republic continued to maintain extensive diplomatic and institutional relationships with the United States.",
+  "sources": [
+   {
+    "citation": "Republic of the Philippines and United States of America. (1946). [Treaty of General Relations]. Supreme Court of the Philippines, primary source.",
+    "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/35/12674"
+   },
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [Philippines: Recognition and Diplomatic Relations].",
+    "url": "https://history.state.gov/countries/philippines"
+   },
+   {
+    "citation": "United Nations. [Treaty of General Relations Between the United States of America and the Republic of the Philippines]. *United Nations Treaty Series*, Vol. 7.",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280164eb6"
+   },
+   {
+    "citation": "National Historical Commission of the Philippines. [Site of the Proclamation of Philippine Independence].",
+    "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/site-of-the-proclamation-of-philippine-independence/"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
-  "title": "Burmese independence",
+  "title": "Burmese Independence",
+  "names": [],
   "startDate": "1948-01-04",
   "regions": [
    "Burma"
   ],
   "importance": "major",
-  "summary": "Burma became independent from Britain as the Union of Burma.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "Following negotiations between Burmese independence leaders and the British government, Burma achieved independence as the Union of Burma. The establishment of an independent Burmese state ended British colonial rule and formed part of the broader political transformation of Southeast Asia following World War II.",
+  "sources": [
+   {
+    "citation": "United Nations Treaty Series. (1947). [Treaty Regarding the Recognition of Burmese Independence and Related Matters].",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2070/volume-70-I-904-English.pdf"
+   },
+   {
+    "citation": "United Kingdom Parliament. (1947). [Burma Independence Act 1947].",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo6/11-12/3/pdfs/ukpga_19470003_en.pdf"
+   },
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [A Guide to the United States' History of Recognition, Diplomatic, and Consular Relations: Burma].",
+    "url": "https://history.state.gov/countries/burma"
+   },
+   {
+    "citation": "Charney, Michael W. (2009). [The Democratic Experiment, 1948–1958]. In A History of Modern Burma, pp. 72–92. Cambridge University Press.",
+    "url": "https://www.cambridge.org/core/books/abs/history-of-modern-burma/democratic-experiment-19481958/83031D4C319BDBF48609642052404004"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
-  "title": "Two Korean states established",
+  "title": "Two Korean States Established",
+  "names": [],
   "startDate": "1948",
   "regions": [
    "Korea"
   ],
   "importance": "major",
-  "summary": "The Republic of Korea was proclaimed in the south on 15 August 1948 and the Democratic People's Republic of Korea in the north on 9 September.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "Following the division of the Korean Peninsula into American and Soviet occupation zones at the conclusion of World War II, separate governments emerged in northern and southern Korea. The Republic of Korea was established on August 15, 1948, followed by the Democratic People's Republic of Korea on September 9. The establishment of two Korean states institutionalized the peninsula's political division and contributed to subsequent regional tensions.",
+  "sources": [
+   {
+    "citation": "National Institute of Korean History. [*A History of Korea*], Chapter 10: National Division and the Korean War.",
+    "url": "https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf"
+   },
+   {
+    "citation": "U.S. Department of State. [*Foreign Relations of the United States, 1945*: The Occupation and Future Status of Korea]. Primary-source collection.",
+    "url": "https://history.state.gov/historicaldocuments/frus1945v06/ch10subch1"
+   },
+   {
+    "citation": "United Nations General Assembly. (1948). [The Problem of the Independence of Korea, Resolution 195 (III)]. Primary source.",
+    "url": "https://digitallibrary.un.org/record/210026"
+   },
+   {
+    "citation": "U.S. Department of State. [*Foreign Relations of the United States, 1947*: United States Policy Toward Korea]. Primary source.",
+    "url": "https://history.state.gov/historicaldocuments/frus1947v06/d471"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Founding of the People's Republic of China",
-  "names": [
-   {
-    "language": "zh",
-    "name": "中华人民共和国成立"
-   }
-  ],
+  "names": [],
   "startDate": "1949-10-01",
   "regions": [
    "China"
   ],
   "importance": "major",
-  "summary": "Mao Zedong proclaimed the People's Republic of China in Beijing; the Republic of China government withdrew to Taiwan by the end of the year.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "Following the Chinese Communist Party's victory in the Chinese Civil War, Mao Zedong proclaimed the establishment of the People's Republic of China, while the government of the Republic of China subsequently relocated to Taiwan. The resulting changes in Sino-American relations significantly affected international educational exchange, migration, and the circumstances of Chinese students and scholars residing in the United States.",
+  "sources": [
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [The Chinese Revolution of 1949].",
+    "url": "https://history.state.gov/milestones/1945-1952/chinese-rev"
+   },
+   {
+    "citation": "U.S. Department of State. (1949). [Foreign Relations of the United States, 1949, The Far East: China, Volume VIII, Document 852].",
+    "url": "https://history.state.gov/historicaldocuments/frus1949v08/d852"
+   },
+   {
+    "citation": "Hsu, Madeline Y. (2015). [The Wartime Transformation of Student Visitors into Refugee Citizens, 1943–1955]. In The Good Immigrants: How the Yellow Peril Became the Model Minority, pp. 104–129. Princeton University Press.",
+    "url": "https://doi.org/10.23943/princeton/9780691164021.003.0005"
+   },
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [Chinese-American Ambassadorial Talks, 1955–1970].",
+    "url": "https://history.state.gov/milestones/1953-1960/china-talks"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Korean War",
-  "names": [
-   {
-    "language": "ko",
-    "name": "한국 전쟁"
-   },
-   {
-    "language": "zh",
-    "name": "朝鲜战争"
-   }
-  ],
+  "names": [],
   "startDate": "1950-06-25",
   "endDate": "1953-07-27",
   "regions": [
@@ -418,11 +916,31 @@
    "China"
   ],
   "importance": "major",
-  "summary": "War between North Korea, supported by China and the Soviet Union, and South Korea, supported by United Nations forces led by the United States, ending in an armistice.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The Korean War began with North Korea's invasion of South Korea, drawing United Nations forces led by the United States, and the People's Republic of China into an international conflict. An armistice signed on July 27, 1953, halted active hostilities without establishing a permanent peace settlement. The war profoundly affected Korean migration, family relationships, and educational exchange with the United States.",
+  "sources": [
+   {
+    "citation": "National Archives and Records Administration. (1953). [Korean War Armistice Agreement].",
+    "url": "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state"
+   },
+   {
+    "citation": "U.S. Department of State. [Foreign Relations of the United States, 1950, Korea, Volume VII].",
+    "url": "https://history.state.gov/historicaldocuments/frus1950v07"
+   },
+   {
+    "citation": "Baik, Crystal Mun-hye. (2019). [Korean Immigration to the United States After World War II]. Oxford Research Encyclopedia of American History.",
+    "url": "https://doi.org/10.1093/acrefore/9780199329175.013.535"
+   },
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [Chinese-American Ambassadorial Talks, 1955–1970].",
+    "url": "https://history.state.gov/milestones/1953-1960/china-talks"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Immigration and Nationality Act of 1952",
+  "names": [],
   "startDate": "1952-06-27",
   "regions": [
    "Japan",
@@ -432,21 +950,62 @@
    "Thailand"
   ],
   "importance": "major",
-  "summary": "U.S. law ending racial bars to naturalization while keeping small national quotas for Asian countries.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The Immigration and Nationality Act of 1952, commonly known as the McCarran-Walter Act, removed racial barriers to naturalization and eliminated the remaining categorical exclusions on Asian immigration. The legislation retained the national origins quota system and ancestry-based provisions that continued to restrict immigration from Asia. Its passage substantially altered citizenship opportunities for Asian immigrants residing in the United States.",
+  "sources": [
+   {
+    "citation": "United States Congress. (1952). [Immigration and Nationality Act of 1952]. Public Law 82-414, 66 Stat. 163.",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-66/pdf/STATUTE-66-Pg163.pdf"
+   },
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [The Immigration and Nationality Act of 1952 (The McCarran-Walter Act)].",
+    "url": "https://history.state.gov/milestones/1945-1952/immigration-act"
+   },
+   {
+    "citation": "Densho Encyclopedia. [Immigration Act of 1952].",
+    "url": "https://encyclopedia.densho.org/Immigration_Act_of_1952/"
+   },
+   {
+    "citation": "U.S. House of Representatives, History, Art & Archives. [Overturning Exclusion, Limiting Immigration].",
+    "url": "https://history.house.gov/Exhibitions-and-Publications/APA/Historical-Essays/Exclusion-to-Inclusion/Overturning-Exclusion-Limiting-Immigration/"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
-  "title": "Singapore becomes independent",
+  "title": "Singaporean Independence",
+  "replaces": "singapore-becomes-independent",
+  "names": [],
   "startDate": "1965-08-09",
   "regions": [
    "Singapore"
   ],
   "importance": "notable",
-  "summary": "Singapore separated from Malaysia and became an independent republic.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "Following the attainment of internal self-government in 1959 and its merger with Malaysia in 1963, Singapore became an independent republic in 1965. Independence marked a significant development in the postcolonial transformation of Southeast Asia. The United States recognized Singaporean sovereignty in August 1965 and established formal diplomatic relations the following year.",
+  "sources": [
+   {
+    "citation": "National Archives of Singapore. (1965). [Proclamation of Singapore, August 9, 1965].",
+    "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809a.pdf"
+   },
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [A Guide to the United States' History of Recognition, Diplomatic, and Consular Relations: Singapore].",
+    "url": "https://history.state.gov/countries/singapore"
+   },
+   {
+    "citation": "National Museum of Singapore. [We Built a Nation].",
+    "url": "https://www.nhb.gov.sg/nationalmuseum/~/media/nms/images/exhibitions/we%20built%20a%20nation/we-built-a-nation-english.pdf?la=en"
+   },
+   {
+    "citation": "Quah, Jon S. T. (2001). [Singapore: Meritocratic City-State]. In John Funston (Ed.), Government and Politics in Southeast Asia, pp. 291–327. ISEAS.",
+    "url": "https://www.cambridge.org/core/books/abs/government-and-politics-in-southeast-asia/singapore/6335D6201AE486E82F010CDFB9E2D165"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Immigration and Nationality Act of 1965",
+  "names": [],
   "startDate": "1965-10-03",
   "regions": [
    "China",
@@ -458,35 +1017,89 @@
    "Singapore"
   ],
   "importance": "major",
-  "summary": "U.S. law abolishing the national-origins quota system, which opened immigration from Asia on equal terms with other regions.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "The Immigration and Nationality Act of 1965, commonly known as the Hart-Celler Act, abolished the national origins quota system and established immigration preferences emphasizing family reunification and occupational qualifications. The legislation substantially expanded immigration opportunities for Asian nationals, contributing to the growth and diversification of Asian American communities throughout the United States, including the Midwest.",
+  "sources": [
+   {
+    "citation": "United States Congress. (1965). [Immigration and Nationality Act Amendments of 1965]. Public Law 89-236, 79 Stat. 911.",
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-79/pdf/STATUTE-79-Pg911.pdf"
+   },
+   {
+    "citation": "U.S. Citizenship and Immigration Services. [Overview of INS History to 1998].",
+    "url": "https://www.uscis.gov/about-us/our-history/explore-agency-history/overview-of-agency-history/overview-of-ins-history-to-1998"
+   },
+   {
+    "citation": "U.S. House of Representatives, History, Art & Archives. [Overturning Exclusion, Limiting Immigration].",
+    "url": "https://history.house.gov/Exhibitions-and-Publications/APA/Historical-Essays/Exclusion-to-Inclusion/Overturning-Exclusion-Limiting-Immigration/"
+   },
+   {
+    "citation": "Schiavone Camacho, Julia María. (2026). [Asian Americans in the Heartland, 1850s–2020s]. Oxford Research Encyclopedia of Migration Studies.",
+    "url": "https://doi.org/10.1093/9780197852699.003.0104"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
   "title": "Cultural Revolution",
-  "names": [
-   {
-    "language": "zh",
-    "name": "文化大革命"
-   }
-  ],
+  "names": [],
   "startDate": "1966",
   "endDate": "1976",
   "regions": [
    "China"
   ],
   "importance": "major",
-  "summary": "A political campaign launched by Mao Zedong that brought a decade of upheaval to China, closing universities for several years.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "Initiated by Mao Zedong in 1966, the Cultural Revolution sought to transform Chinese political, social, educational, and cultural institutions according to Maoist revolutionary principles. The campaign resulted in widespread political persecution, substantial disruptions to schools and universities, and obstacles to the renewal of international scholarly exchange. Its consequences substantially influenced China's subsequent institutional development.",
+  "sources": [
+   {
+    "citation": "MacFarquhar, Roderick, and Fairbank, John K. (Eds.). (1991). [The Cambridge History of China, Volume 15: The People's Republic, Part 2: Revolutions Within the Chinese Revolution, 1966–1982]. Cambridge University Press.",
+    "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-china/chinese-state-in-crisis/AF443887319AE38BA57AD7D521DD5E1D"
+   },
+   {
+    "citation": "Pepper, Suzanne. (1996). [Radicalism and Education Reform in 20th-Century China: The Search for an Ideal Development Model]. Cambridge University Press.",
+    "url": "https://doi.org/10.1017/CBO9780511584725"
+   },
+   {
+    "citation": "Library of Congress, Federal Research Division. [China: A Country Study].",
+    "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ch/chinacountrystud00word/chinacountrystud00word.pdf"
+   },
+   {
+    "citation": "National Academies. (2011). [Building the 21st Century: U.S.-China Cooperation on Science, Technology, and Innovation]. National Academies Press.",
+    "url": "https://www.nationalacademies.org/read/13196/chapter/5"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  },
  {
-  "title": "President Nixon visits China",
+  "title": "Nixon's Visit to China",
+  "replaces": "president-nixon-visits-china",
+  "names": [],
   "startDate": "1972-02-21",
   "endDate": "1972-02-28",
   "regions": [
    "China"
   ],
   "importance": "notable",
-  "summary": "Richard Nixon's week-long visit opened relations between the United States and the People's Republic of China.",
-  "draftedBy": "Claude (AI), 2026-10-05 — unverified: check dates, names and wording, and add a source"
+  "summary": "President Richard Nixon visited the People's Republic of China, meeting with Mao Zedong and Premier Zhou Enlai to improve relations between the two countries. The resulting Shanghai Communiqué established a framework for diplomatic rapprochement and encouraged the renewal of scientific, scholarly, and cultural exchanges. These developments laid important foundations for the establishment of formal diplomatic relations in 1979.",
+  "sources": [
+   {
+    "citation": "U.S. Department of State. (1972). [Joint Statement Following Discussions With Leaders of the People's Republic of China (Shanghai Communiqué)]. Foreign Relations of the United States, 1969–1976, Volume XVII, Document 203.",
+    "url": "https://history.state.gov/historicaldocuments/frus1969-76v17/d203"
+   },
+   {
+    "citation": "U.S. Department of State, Office of the Historian. [Rapprochement with China, 1972].",
+    "url": "https://history.state.gov/milestones/1969-1976/rapprochement-china"
+   },
+   {
+    "citation": "Richard Nixon Presidential Library and Museum. [The Week That Changed the World: February 21–28, 1972].",
+    "url": "https://www.nixonlibrary.gov/week-changed-world-february-21-28-1972"
+   },
+   {
+    "citation": "National Academies. (2011). [Building the 21st Century: U.S.-China Cooperation on Science, Technology, and Innovation]. National Academies Press.",
+    "url": "https://www.nationalacademies.org/read/13196/chapter/5"
+   }
+  ],
+  "draftedBy": "Kevin Eagles, 2026-12-22, revising an AI draft",
+  "notes": "Title, names, date, text and sources from \"Timeline Research\" by Kevin Eagles, 2026-12-22."
  }
 ]

@@ -35,7 +35,7 @@ export const Events: CollectionConfig = {
     {
       name: 'names',
       type: 'array',
-      labels: { singular: 'Name in another language', plural: 'Names in other languages' },
+      labels: { singular: 'Other name', plural: 'Other names' },
       admin: { description: 'Names differ between Chinese, Japanese and Korean historiography; list each rather than choosing one.' },
       fields: [
         {
@@ -52,6 +52,7 @@ export const Events: CollectionConfig = {
                 { label: 'Thai', value: 'th' },
                 { label: 'Burmese', value: 'my' },
                 { label: 'Filipino', value: 'fil' },
+                { label: 'English (another name)', value: 'en' },
               ],
             },
             { name: 'name', type: 'text', required: true },
@@ -67,16 +68,21 @@ export const Events: CollectionConfig = {
       ],
     },
     { name: 'regions', type: 'select', hasMany: true, required: true, options: REGIONS.map((r) => ({ label: r, value: r })),
-      admin: { description: 'The communities it concerns. A U.S. law is tagged with the groups it affected: the Chinese Exclusion Act is China.' } },
+      admin: { description: 'The communities it concerns. A U.S. law is tagged with the groups it affected: the Chinese Exclusion Act is China. Choose United States when it concerns Asian Americans as a whole.' } },
     { name: 'importance', type: 'select', defaultValue: 'notable', options: [{ label: 'Major', value: 'major' }, { label: 'Notable', value: 'notable' }] },
-    { name: 'summary', type: 'textarea', required: true, maxLength: 400, admin: { description: 'One or two neutral sentences.' } },
+    { name: 'summary', type: 'textarea', required: true, maxLength: 700, admin: { description: 'Two or three neutral sentences.' } },
     {
       name: 'sources',
       type: 'array',
       admin: { description: 'At least one is required before publishing.' },
       fields: [
-        { name: 'citation', type: 'text', required: true },
-        { name: 'url', type: 'text' },
+        {
+          name: 'citation',
+          type: 'text',
+          required: true,
+          admin: { description: 'Put [square brackets] around the words to link and *asterisks* around a book or journal title: Kim, Michael. (2022). [Colonial Korea]. *Oxford Research Encyclopedia of Asian History*.' },
+        },
+        { name: 'url', type: 'text', label: 'Web address' },
       ],
     },
     { name: 'startYear', type: 'number', index: true, admin: { position: 'sidebar', readOnly: true } },

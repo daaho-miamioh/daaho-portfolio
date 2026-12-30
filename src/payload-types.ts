@@ -229,9 +229,25 @@ export interface Item {
   subjects?: (number | Subject)[] | null;
   genres?: (number | Genre)[] | null;
   /**
-   * Asian countries this item concerns. Set from its title, description and places on import; correct it here.
+   * Countries this item concerns. Set from its title, description and places on import; correct it here.
    */
-  regions?: ('China' | 'Japan' | 'Korea' | 'Philippines' | 'Thailand' | 'Burma' | 'Singapore')[] | null;
+  regions?:
+    | (
+        | 'China'
+        | 'Japan'
+        | 'Korea'
+        | 'Philippines'
+        | 'Thailand'
+        | 'Burma'
+        | 'Singapore'
+        | 'Vietnam'
+        | 'Laos'
+        | 'Cambodia'
+        | 'Bhutan'
+        | 'Nepal'
+        | 'United States'
+      )[]
+    | null;
   /**
    * Always shown, first. Only published ones appear publicly.
    */
@@ -647,7 +663,7 @@ export interface Event {
    */
   names?:
     | {
-        language: 'zh' | 'ja' | 'ko' | 'th' | 'my' | 'fil';
+        language: 'zh' | 'ja' | 'ko' | 'th' | 'my' | 'fil' | 'en';
         name: string;
         id?: string | null;
       }[]
@@ -661,12 +677,26 @@ export interface Event {
    */
   endDate?: string | null;
   /**
-   * The communities it concerns. A U.S. law is tagged with the groups it affected: the Chinese Exclusion Act is China.
+   * The communities it concerns. A U.S. law is tagged with the groups it affected: the Chinese Exclusion Act is China. Choose United States when it concerns Asian Americans as a whole.
    */
-  regions: ('China' | 'Japan' | 'Korea' | 'Philippines' | 'Thailand' | 'Burma' | 'Singapore')[];
+  regions: (
+    | 'China'
+    | 'Japan'
+    | 'Korea'
+    | 'Philippines'
+    | 'Thailand'
+    | 'Burma'
+    | 'Singapore'
+    | 'Vietnam'
+    | 'Laos'
+    | 'Cambodia'
+    | 'Bhutan'
+    | 'Nepal'
+    | 'United States'
+  )[];
   importance?: ('major' | 'notable') | null;
   /**
-   * One or two neutral sentences.
+   * Two or three neutral sentences.
    */
   summary: string;
   /**
@@ -674,6 +704,9 @@ export interface Event {
    */
   sources?:
     | {
+        /**
+         * Put [square brackets] around the words to link and *asterisks* around a book or journal title: Kim, Michael. (2022). [Colonial Korea]. *Oxford Research Encyclopedia of Asian History*.
+         */
         citation: string;
         url?: string | null;
         id?: string | null;

@@ -467,7 +467,9 @@ export default async function ItemPage({ params }: Params) {
                   }`
                 : audio
                   ? 'The recording was digitized from the original tape.'
-                  : 'The scans and catalog record come from the library.'}{' '}
+                  : archival.repository && !/Havighurst|Miami University/i.test(archival.repository)
+                    ? `The scans come from ${archival.repository}.`
+                    : 'The scans and catalog record come from the library.'}{' '}
               {peopleParts.length > 0 && (
                 <>
                   The {listed(peopleParts)} {were(peopleParts)} written by library and project

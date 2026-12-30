@@ -12,7 +12,7 @@ export const metadata: Metadata = { title: 'Timeline' }
 
 export default async function TimelinePage() {
   const { payload, user, draft, access } = await getViewer()
-  const events = (await payload.find({ collection: 'events', pagination: false, depth: 0, draft, sort: 'startDate', ...access })).docs as Event[]
+  const events = (await payload.find({ collection: 'events', pagination: false, depth: 0, draft, sort: ['startDate', 'id'], ...access })).docs as Event[]
   const items = (
     await payload.find({
       collection: 'items',
@@ -47,11 +47,20 @@ export default async function TimelinePage() {
   return (
     <>
       <h1>Timeline</h1>
-      <p className="lede">
-        The collection&rsquo;s documents by decade, alongside events in East Asian and Asian American history. Event
-        summaries are drafted with AI and published only after project staff have checked them against the sources
-        listed.
-      </p>
+      <div className="timeline-intro">
+        <p>
+          This timeline organizes DAAHO&rsquo;s archival materials by decade alongside selected historical events that
+          provide context for the collection. As the collection expands, the timeline will evolve to reflect additional
+          histories, communities, and experiences relevant to Asian American life in Ohio.
+        </p>
+        <p>
+          The events selected for inclusion illuminate the political, social, cultural, educational, and legal
+          circumstances surrounding the people, communities, and institutions represented in the collection.
+          Collectively, they provide a framework for understanding the historical relationships among international
+          affairs, educational exchange, immigration, citizenship, and community formation. Event summaries are drafted
+          with AI and published only after project staff have checked them against the sources listed.
+        </p>
+      </div>
       {decades.length === 0 && <p className="empty">Nothing to show yet.</p>}
       <ol className="timeline" role="list">
         {decades.map((d) => {

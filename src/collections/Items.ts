@@ -213,7 +213,7 @@ export const Items: CollectionConfig = {
             },
             { name: 'places', type: 'relationship', relationTo: 'places', hasMany: true },
             { name: 'subjects', type: 'relationship', relationTo: 'subjects', hasMany: true },
-            { name: 'genres', type: 'relationship', relationTo: 'genres', hasMany: true },
+            { name: 'genres', label: 'Genre', type: 'relationship', relationTo: 'genres', hasMany: true },
           ],
         },
         {
@@ -225,7 +225,7 @@ export const Items: CollectionConfig = {
               type: 'select',
               hasMany: true,
               options: REGIONS.map((r) => ({ label: r, value: r })),
-              admin: { description: 'Asian countries this item concerns. Set from its title, description and places on import; correct it here.' },
+              admin: { description: 'Countries this item concerns. Set from its title, description and places on import; correct it here.' },
             },
             {
               name: 'contextEvents',

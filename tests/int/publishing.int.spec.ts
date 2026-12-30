@@ -106,7 +106,7 @@ describe('publishing rules', () => {
       const fresh = await draftItem({ rights: 'In copyright' })
       await expect(
         payload.update({ collection: 'items', id: fresh.id, data: { _status: 'published' }, overrideAccess: true, context: { maintenance: true } }),
-      ).rejects.toThrow(/Before publishing/)
+      ).rejects.toThrow(/Before making it public/)
     } finally {
       await payload.updateGlobal({ slug: 'settings', data: { allowUnreviewedPublishing: !!before.allowUnreviewedPublishing } })
     }
@@ -130,7 +130,7 @@ describe('publishing rules', () => {
     const item = await draftItem({ review: ALL_CHECKED, rights: 'In copyright' })
     await expect(
       payload.update({ collection: 'items', id: item.id, data: { _status: 'published' }, user: contributor, overrideAccess: false }),
-    ).rejects.toThrow(/cannot publish/)
+    ).rejects.toThrow(/cannot make an item public/)
   })
 
   it('records who reviewed the item and when', async () => {

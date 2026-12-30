@@ -67,15 +67,16 @@ concern (**Context** tab on each item; `/timeline` for all of them). They live i
 contexts** collection.
 
 ```bash
-pnpm import:events      # load data/context-events.json as drafts (create-only)
+pnpm import:events      # load data/context-events.json as drafts (create-only; REPLACE=1 updates unreviewed entries)
 pnpm backfill:regions   # set regions on items that have none, from title, description and places
 ```
 
-`data/context-events.json` is a starter set of 33 events drafted with AI. **None is public until an
+`data/context-events.json` holds 33 events, 1909–1972: AI drafts rewritten and sourced by project staff
+("Timeline Research", December 2026). **None is public until an
 editor marks it Reviewed and adds at least one source** — AI gets dates, numbers and names wrong,
 and these sit beside archival documents. To add more, generate entries in the same JSON shape (see
-the header of `src/scripts/import-events.ts`) and run `pnpm import:events` again; existing events
-are never overwritten.
+the header of `src/scripts/import-events.ts`) and run `pnpm import:events` again. Existing events are
+left alone unless `REPLACE=1` is set, and public or reviewed ones always are.
 
 ## Reviewing duplicate people
 
